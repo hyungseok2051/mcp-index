@@ -1,0 +1,11 @@
+# generated site — GitHub Actions builds it and deploys dist/ as a Pages artifact
+dist/
+
+# python
+__pycache__/
+*.py[cod]
+
+# os / editor
+.DS_Store
+.idea/
+.vscode/
