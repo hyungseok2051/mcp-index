@@ -1,0 +1,9 @@
+{
+  "name": "MCP Index",
+  "tagline": "Every MCP server, measured weekly.",
+  "base_url": "https://hyungseok2051.github.io",
+  "base_path": "/mcp-index",
+  "repo": "https://github.com/hyungseok2051/mcp-index",
+  "contact_email": "hyungseok2051@users.noreply.github.com",
+  "probe_timeout": 6
+}
