@@ -1,0 +1,28 @@
+[
+  {
+    "name": "io.github.hyungseok2051/korea-data-mcp",
+    "title": "Korea Data MCP",
+    "description": "Korean public data for AI agents: K-pop chart positions, K-Startup grant notices, Ministry of Land real-estate transaction records and Korea Tourism Organization search results. Four tools answer without a licence; bulk export, grant matching and region-by-region comparison are metered with a Polar licence key.",
+    "version": "1.0.0",
+    "website": "https://mcpize.com/mcp/korea-data-mcp",
+    "remotes": [
+      {
+        "type": "streamable-http",
+        "url": "https://korea-data-mcp.mcpize.run/mcp",
+        "headers": ["Authorization"],
+        "has_secret": true
+      }
+    ],
+    "packages": [],
+    "repository": "https://github.com/hyungseok2051/korea-data-mcp",
+    "github": "hyungseok2051/korea-data-mcp",
+    "category": "legal-gov",
+    "tags": ["korea", "public-data", "real-estate", "tourism", "startup-grants", "remote"],
+    "published": "2026-12-08T01:40:00+00:00",
+    "updated": "2026-12-08T01:40:00+00:00",
+    "curated": true,
+    "operator": true,
+    "featured": true,
+    "quality": {"indexable": true, "reasons": []}
+  }
+]

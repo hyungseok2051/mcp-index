@@ -1,0 +1,7252 @@
+{
+ "stats": {
+  "checked_at": "2026-12-08T02:07:39+00:00",
+  "urls_total": 904,
+  "urls_probed_this_run": 1,
+  "status": {
+   "DOWN": 92,
+   "AUTH_REQUIRED": 307,
+   "UP": 505
+  },
+  "latency_ms": {
+   "p50": 225,
+   "p90": 627,
+   "max": 2940
+  },
+  "duration_s": 0.7
+ },
+ "urls": {
+  "https://test.alpic.ai/": {
+   "url": "https://test.alpic.ai/",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: test.alpic.ai)",
+   "server": ""
+  },
+  "https://server.smithery.ai/@arjunkmrm/perplexity-search/mcp": {
+   "url": "https://server.smithery.ai/@arjunkmrm/perplexity-search/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 169,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://waystation.ai/slack/mcp": {
+   "url": "https://waystation.ai/slack/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 217,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://server.smithery.ai/@adamamer20/paper-search-mcp-openai/mcp": {
+   "url": "https://server.smithery.ai/@adamamer20/paper-search-mcp-openai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 158,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://waystation.ai/slack/mcp/sse": {
+   "url": "https://waystation.ai/slack/mcp/sse",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 243,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://waystation.ai/postgres/mcp/sse": {
+   "url": "https://waystation.ai/postgres/mcp/sse",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 247,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://waystation.ai/postgres/mcp": {
+   "url": "https://waystation.ai/postgres/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 258,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://waystation.ai/supabase/mcp/sse": {
+   "url": "https://waystation.ai/supabase/mcp/sse",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 216,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://server.smithery.ai/@neverinfamous/memory-journal-mcp/mcp": {
+   "url": "https://server.smithery.ai/@neverinfamous/memory-journal-mcp/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 337,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@smithery-ai/slack/mcp": {
+   "url": "https://server.smithery.ai/@smithery-ai/slack/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 381,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@MisterSandFR/supabase-mcp-selfhosted/mcp": {
+   "url": "https://server.smithery.ai/@MisterSandFR/supabase-mcp-selfhosted/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 330,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@smithery-ai/github/mcp": {
+   "url": "https://server.smithery.ai/@smithery-ai/github/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 357,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@ImRonAI/mcp-server-browserbase/mcp": {
+   "url": "https://server.smithery.ai/@ImRonAI/mcp-server-browserbase/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 380,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@Hint-Services/obsidian-github-mcp/mcp": {
+   "url": "https://server.smithery.ai/@Hint-Services/obsidian-github-mcp/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 379,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.stripe.com": {
+   "url": "https://mcp.stripe.com",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 61,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://waystation.ai/supabase/mcp": {
+   "url": "https://waystation.ai/supabase/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 455,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://server.smithery.ai/@smithery/notion/mcp": {
+   "url": "https://server.smithery.ai/@smithery/notion/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 438,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://server.smithery.ai/@pinion05/supabase-mcp-lite/mcp": {
+   "url": "https://server.smithery.ai/@pinion05/supabase-mcp-lite/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 412,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://search-mcp.parallel.ai/mcp": {
+   "url": "https://search-mcp.parallel.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 39,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://server.smithery.ai/@jjlabsio/korea-stock-mcp/mcp": {
+   "url": "https://server.smithery.ai/@jjlabsio/korea-stock-mcp/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 293,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://server.smithery.ai/@hollaugo/financial-research-mcp-server/mcp": {
+   "url": "https://server.smithery.ai/@hollaugo/financial-research-mcp-server/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 287,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.figma.com/mcp": {
+   "url": "https://mcp.figma.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 244,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://server.smithery.ai/@kirbah/mcp-youtube/mcp": {
+   "url": "https://server.smithery.ai/@kirbah/mcp-youtube/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 298,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://skills-sh.run.mcp.com.ai/mcp": {
+   "url": "https://skills-sh.run.mcp.com.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: skills-sh.run.mcp.com.ai)",
+   "server": ""
+  },
+  "https://server.smithery.ai/@saidsef/mcp-github-pr-issue-analyser/mcp": {
+   "url": "https://server.smithery.ai/@saidsef/mcp-github-pr-issue-analyser/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 303,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://agent4.double.finance/mcp/message": {
+   "url": "https://agent4.double.finance/mcp/message",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 178,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.anzenna.ai/sse": {
+   "url": "https://mcp.anzenna.ai/sse",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 79,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://server.smithery.ai/@arjunkmrm/brave-search-mcp-server/mcp": {
+   "url": "https://server.smithery.ai/@arjunkmrm/brave-search-mcp-server/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 350,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.aarna.ai/mcp": {
+   "url": "https://mcp.aarna.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: mcp.aarna.ai)",
+   "server": ""
+  },
+  "https://korean-agriculture-mcp.onrender.com/mcp": {
+   "url": "https://korean-agriculture-mcp.onrender.com/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 79,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://jxbrowser.mcp.teamdev.com/": {
+   "url": "https://jxbrowser.mcp.teamdev.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 208,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://korean-stock-mcp.onrender.com/mcp": {
+   "url": "https://korean-stock-mcp.onrender.com/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 80,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://server.smithery.ai/@browserbasehq/mcp-browserbase/mcp": {
+   "url": "https://server.smithery.ai/@browserbasehq/mcp-browserbase/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 355,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://korean-public-data-mcp.onrender.com/mcp": {
+   "url": "https://korean-public-data-mcp.onrender.com/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 74,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://saasbrowser.com/mcp": {
+   "url": "https://saasbrowser.com/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 182,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://openclaw-finops.marywomack.workers.dev/mcp": {
+   "url": "https://openclaw-finops.marywomack.workers.dev/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 55,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://integritypulse.marywomack.workers.dev/mcp": {
+   "url": "https://integritypulse.marywomack.workers.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 70,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://korean-news-mcp.onrender.com/mcp": {
+   "url": "https://korean-news-mcp.onrender.com/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 117,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://mcp.gossiper.io/mcp": {
+   "url": "https://mcp.gossiper.io/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 300,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.adadvisor.ai/mcp": {
+   "url": "https://api.adadvisor.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 229,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.agentrapay.ai/mcp": {
+   "url": "https://api.agentrapay.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 176,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.byteray.ai/mcp": {
+   "url": "https://mcp.byteray.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 56,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://revettr.com/mcp": {
+   "url": "https://revettr.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 158,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.adramp.ai": {
+   "url": "https://mcp.adramp.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 209,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.agentic-news.ai/mcp": {
+   "url": "https://api.agentic-news.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 133,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://memory.aic0rt3x.dev/mcp": {
+   "url": "https://memory.aic0rt3x.dev/mcp",
+   "status": "DOWN",
+   "http": 522,
+   "latency_ms": 96,
+   "detail": "HTTP 522",
+   "server": ""
+  },
+  "https://api.baselight.app/mcp": {
+   "url": "https://api.baselight.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: api.baselight.app)",
+   "server": ""
+  },
+  "https://mcp.nursinghomedatabase.com/mcp": {
+   "url": "https://mcp.nursinghomedatabase.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 219,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.buyersense.ai/mcp": {
+   "url": "https://mcp.buyersense.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: mcp.buyersense.ai)",
+   "server": ""
+  },
+  "https://zeus.aldc.io/mcp": {
+   "url": "https://zeus.aldc.io/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 286,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://bringyour.ai/mcp": {
+   "url": "https://bringyour.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 139,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://nothumansearch.ai/mcp": {
+   "url": "https://nothumansearch.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 152,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.agentdm.ai/mcp/v1/grid": {
+   "url": "https://api.agentdm.ai/mcp/v1/grid",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 122,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://{api_host}/mcp": {
+   "url": "https://{api_host}/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://browserspendguard.clauxel.com/mcp": {
+   "url": "https://browserspendguard.clauxel.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: browserspendguard.clauxel.com)",
+   "server": ""
+  },
+  "https://mcp.adweave.ai/meta-ads-mcp": {
+   "url": "https://mcp.adweave.ai/meta-ads-mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 308,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.agenticshelf.ai/mcp": {
+   "url": "https://api.agenticshelf.ai/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 90,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://mcp-server-295985738387.europe-west1.run.app/mcp": {
+   "url": "https://mcp-server-295985738387.europe-west1.run.app/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 203,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://grep.boolsai.ai/mcp": {
+   "url": "https://grep.boolsai.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: grep.boolsai.ai)",
+   "server": ""
+  },
+  "https://signals.boolsai.ai/mcp": {
+   "url": "https://signals.boolsai.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: signals.boolsai.ai)",
+   "server": ""
+  },
+  "https://api.agenticshelf.ai/m/graffeo/mcp": {
+   "url": "https://api.agenticshelf.ai/m/graffeo/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 101,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://playwrightselectorguard.clauxel.com/mcp": {
+   "url": "https://playwrightselectorguard.clauxel.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: playwrightselectorguard.clauxel.com)",
+   "server": ""
+  },
+  "https://directory.boolsai.ai/mcp": {
+   "url": "https://directory.boolsai.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: directory.boolsai.ai)",
+   "server": ""
+  },
+  "https://api.lazy-mac.com/govdata-korea/mcp": {
+   "url": "https://api.lazy-mac.com/govdata-korea/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 92,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://memorystore.googleapis.com/mcp": {
+   "url": "https://memorystore.googleapis.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 318,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agentmemorymcp.clauxel.com/mcp": {
+   "url": "https://agentmemorymcp.clauxel.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: agentmemorymcp.clauxel.com)",
+   "server": ""
+  },
+  "https://x711.io/mcp": {
+   "url": "https://x711.io/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 223,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://byterovermemory.clauxel.com/mcp": {
+   "url": "https://byterovermemory.clauxel.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: byterovermemory.clauxel.com)",
+   "server": ""
+  },
+  "https://autobrowserapproval.clauxel.com/mcp": {
+   "url": "https://autobrowserapproval.clauxel.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: autobrowserapproval.clauxel.com)",
+   "server": ""
+  },
+  "https://mcp.anomalyarmor.ai/mcp": {
+   "url": "https://mcp.anomalyarmor.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 437,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://calendarmcp.ai/api/mcp": {
+   "url": "https://calendarmcp.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 403,
+   "latency_ms": 116,
+   "detail": "HTTP 403",
+   "server": ""
+  },
+  "https://mcp.clawshow.ai/sse": {
+   "url": "https://mcp.clawshow.ai/sse",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 491,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://api.butlerbrain.ai/mcp": {
+   "url": "https://api.butlerbrain.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 403,
+   "latency_ms": 94,
+   "detail": "HTTP 403",
+   "server": ""
+  },
+  "https://aws-builder-mcp.vercel.app/api/mcp": {
+   "url": "https://aws-builder-mcp.vercel.app/api/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 48,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.youtubestudiomcp.com/api/mcp": {
+   "url": "https://mcp.youtubestudiomcp.com/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 168,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://boolsai.ai/mcp": {
+   "url": "https://boolsai.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 403,
+   "latency_ms": 238,
+   "detail": "HTTP 403",
+   "server": ""
+  },
+  "https://trycanonical.ai/mcp": {
+   "url": "https://trycanonical.ai/mcp",
+   "status": "DOWN",
+   "http": 410,
+   "latency_ms": 38,
+   "detail": "HTTP 410",
+   "server": ""
+  },
+  "https://mcp.constellationfinance.ai/mcp": {
+   "url": "https://mcp.constellationfinance.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 275,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.law.ai": {
+   "url": "https://mcp.law.ai",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 167,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://fastmcp-instructor-72225f.getvda.ai/mcp": {
+   "url": "https://fastmcp-instructor-72225f.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 108,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://anthropic-mcp-opentelemetry-api-264025.getvda.ai/mcp": {
+   "url": "https://anthropic-mcp-opentelemetry-api-264025.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 104,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bcrypt-python-jose-d0e0d0.getvda.ai/mcp": {
+   "url": "https://bcrypt-python-jose-d0e0d0.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 122,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://anthropic-google-auth-oauthlib-mc-70ac16.getvda.ai/mcp": {
+   "url": "https://anthropic-google-auth-oauthlib-mc-70ac16.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 109,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agentic.clawbots.org/api/agentic/mcp": {
+   "url": "https://agentic.clawbots.org/api/agentic/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 176,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.shibui.finance/mcp": {
+   "url": "https://mcp.shibui.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 516,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.bezal.ai/api/mcp": {
+   "url": "https://app.bezal.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 935,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://langchain-core-langchain-openai-l-736876.getvda.ai/mcp": {
+   "url": "https://langchain-core-langchain-openai-l-736876.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 118,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://langchain-core-langsmith-openai-8c02f9.getvda.ai/mcp": {
+   "url": "https://langchain-core-langsmith-openai-8c02f9.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 112,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://router.getvda.ai/mcp": {
+   "url": "https://router.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 102,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bcrypt-langchain-core-mcp-25b8f1.getvda.ai/mcp": {
+   "url": "https://bcrypt-langchain-core-mcp-25b8f1.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 113,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bcrypt-langchain-openai-mcp-bb738e.getvda.ai/mcp": {
+   "url": "https://bcrypt-langchain-openai-mcp-bb738e.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 133,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.agenticterminal.ai/mcp": {
+   "url": "https://mcp.agenticterminal.ai/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 469,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://bunzee.ai/mcp-server": {
+   "url": "https://bunzee.ai/mcp-server",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 124,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://unbearable-dev--docker-compose-audit.apify.actor/mcp": {
+   "url": "https://unbearable-dev--docker-compose-audit.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 214,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://unbearable-dev--dockerfile-audit.apify.actor/mcp": {
+   "url": "https://unbearable-dev--dockerfile-audit.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 211,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.auralogs.ai/mcp": {
+   "url": "https://mcp.auralogs.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 143,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://gnosismemory.com": {
+   "url": "https://gnosismemory.com",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 150,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://calculator.delega.ai/mcp": {
+   "url": "https://calculator.delega.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 556,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://tandem.ac/mcp": {
+   "url": "https://tandem.ac/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 887,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=dizzyvinci/shopify-catalog-monitor": {
+   "url": "https://mcp.apify.com?tools=dizzyvinci/shopify-catalog-monitor",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 240,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://calfeed.ai/api/mcp": {
+   "url": "https://calfeed.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 275,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://bittlebits.ai/mcp": {
+   "url": "https://bittlebits.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: bittlebits.ai)",
+   "server": ""
+  },
+  "https://var.gg/mcp": {
+   "url": "https://var.gg/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 173,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://var.gg/mcp?transport=sse": {
+   "url": "https://var.gg/mcp?transport=sse",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 197,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aient.ai/mcp": {
+   "url": "https://aient.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 265,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.buron.ai/api/mcp": {
+   "url": "https://app.buron.ai/api/mcp",
+   "status": "DOWN",
+   "http": 402,
+   "latency_ms": 57,
+   "detail": "HTTP 402",
+   "server": ""
+  },
+  "https://mcp.heirmos.com/mcp": {
+   "url": "https://mcp.heirmos.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 380,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.groundroute.ai/mcp": {
+   "url": "https://api.groundroute.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 309,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.koreanpulse.dev/mcp": {
+   "url": "https://mcp.koreanpulse.dev/mcp",
+   "status": "DOWN",
+   "http": 502,
+   "latency_ms": 392,
+   "detail": "HTTP 502",
+   "server": ""
+  },
+  "https://api.solenrich.com/mcp": {
+   "url": "https://api.solenrich.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 137,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.alphacreek.ai/mcp": {
+   "url": "https://mcp.alphacreek.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 394,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.airshelf.ai/mcp": {
+   "url": "https://mcp.airshelf.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 387,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.mcpbundles.com/bundle/remote-browser/": {
+   "url": "https://mcp.mcpbundles.com/bundle/remote-browser/",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 2699,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.agenticshelf.ai/m/puroair/mcp": {
+   "url": "https://api.agenticshelf.ai/m/puroair/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 89,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://agentberg.ai/mcp": {
+   "url": "https://agentberg.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 382,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://blast-radius.ai/mcp": {
+   "url": "https://blast-radius.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 236,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.biel.ai/v2/{project_slug}/mcp": {
+   "url": "https://mcp.biel.ai/v2/{project_slug}/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://mcp.biel.ai/sse?project_slug={project_slug}&domain={domain}": {
+   "url": "https://mcp.biel.ai/sse?project_slug={project_slug}&domain={domain}",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://mcp.roopslaw.ai/mcp": {
+   "url": "https://mcp.roopslaw.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 1056,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com/?actors=prometheusagency/shopify-app-store-scraper": {
+   "url": "https://mcp.apify.com/?actors=prometheusagency/shopify-app-store-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 220,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.neuroautomata.axonagentic.ai/mcp": {
+   "url": "https://mcp.neuroautomata.axonagentic.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 265,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://b4-index.vercel.app/mcp": {
+   "url": "https://b4-index.vercel.app/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 171,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://supershopping-mcp.atdev.ai/mcp": {
+   "url": "https://supershopping-mcp.atdev.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 454,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://youtubetranscriptdownload.com/api/mcp": {
+   "url": "https://youtubetranscriptdownload.com/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 251,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp-kr.wishpool.app/mcp": {
+   "url": "https://mcp-kr.wishpool.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: mcp-kr.wishpool.app)",
+   "server": ""
+  },
+  "https://mcp.ambix.ai": {
+   "url": "https://mcp.ambix.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 740,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.arpi.ai/mcp": {
+   "url": "https://mcp.arpi.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 233,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://betterpost.ai/mcp": {
+   "url": "https://betterpost.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 167,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://inv-kr.wishpool.app/mcp": {
+   "url": "https://inv-kr.wishpool.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: inv-kr.wishpool.app)",
+   "server": ""
+  },
+  "https://mcp.findip.ai": {
+   "url": "https://mcp.findip.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 568,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.basethread.ai/mcp": {
+   "url": "https://mcp.basethread.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 271,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.biddeed.ai/api/mcp": {
+   "url": "https://mcp.biddeed.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 617,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://argushq.ai/api/mcp": {
+   "url": "https://argushq.ai/api/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: argushq.ai)",
+   "server": ""
+  },
+  "https://mcp.byteask.ai/mcp": {
+   "url": "https://mcp.byteask.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 974,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://mem.borisinc.com/mcp": {
+   "url": "https://mem.borisinc.com/mcp",
+   "status": "DOWN",
+   "http": 520,
+   "latency_ms": 518,
+   "detail": "HTTP 520",
+   "server": ""
+  },
+  "https://api-v2.appdeploy.ai/mcp": {
+   "url": "https://api-v2.appdeploy.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 138,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://backengine-prod.backengine.ai/mcp": {
+   "url": "https://backengine-prod.backengine.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 286,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.hood.ag/api/mcp": {
+   "url": "https://www.hood.ag/api/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 387,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://stagenth.com/mcp/memory-kit/": {
+   "url": "https://stagenth.com/mcp/memory-kit/",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 813,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://www.ai-portal.ai/mcp": {
+   "url": "https://www.ai-portal.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 258,
+   "detail": "auth error in body",
+   "server": ""
+  },
+  "https://beatbandit.ai/api/mcp": {
+   "url": "https://beatbandit.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 321,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.adside.ai/mcp": {
+   "url": "https://api.adside.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 249,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.workingmemory.ai/mcp": {
+   "url": "https://app.workingmemory.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 123,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://zoninga.com/mcp": {
+   "url": "https://zoninga.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 115,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://ai-akari.ai/mcp": {
+   "url": "https://ai-akari.ai/mcp",
+   "status": "DOWN",
+   "http": 402,
+   "latency_ms": 53,
+   "detail": "HTTP 402",
+   "server": ""
+  },
+  "https://api.atlasverified.ai/mcp": {
+   "url": "https://api.atlasverified.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 123,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://ai-akari.ai/mcp-trust": {
+   "url": "https://ai-akari.ai/mcp-trust",
+   "status": "DOWN",
+   "http": 402,
+   "latency_ms": 45,
+   "detail": "HTTP 402",
+   "server": ""
+  },
+  "https://mcp.openhelm.ai/research/mcp": {
+   "url": "https://mcp.openhelm.ai/research/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 945,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.boundaryai.ai/mcp": {
+   "url": "https://mcp.boundaryai.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 191,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://travel.augworlds.ai/mcp": {
+   "url": "https://travel.augworlds.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 160,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://browser.regiq.in/api/mcp": {
+   "url": "https://browser.regiq.in/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 683,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://ai-in-research.livingmeta.ai/mcp": {
+   "url": "https://ai-in-research.livingmeta.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 335,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://cabrini.ai/mcp": {
+   "url": "https://cabrini.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: cabrini.ai)",
+   "server": ""
+  },
+  "https://mcp.worldku.com/mcp": {
+   "url": "https://mcp.worldku.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 51,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.xdcai.tech/mcp": {
+   "url": "https://api.xdcai.tech/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 145,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://stagenth.com/mcp/browser/": {
+   "url": "https://stagenth.com/mcp/browser/",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 1522,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://www.dapdip.com/api/mcp": {
+   "url": "https://www.dapdip.com/api/mcp",
+   "status": "DOWN",
+   "http": 402,
+   "latency_ms": 51,
+   "detail": "HTTP 402",
+   "server": ""
+  },
+  "https://www.memoryplugin.com/api/mcp/sse": {
+   "url": "https://www.memoryplugin.com/api/mcp/sse",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 192,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.memoryplugin.com/api/mcp/mcp": {
+   "url": "https://www.memoryplugin.com/api/mcp/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 248,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.ai-advisors.ai/api/mcp": {
+   "url": "https://app.ai-advisors.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 209,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://memory.agentage.io/mcp": {
+   "url": "https://memory.agentage.io/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1057,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://fininfostation.com/mcp": {
+   "url": "https://fininfostation.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 337,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.leapmemory.com/mcp": {
+   "url": "https://api.leapmemory.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 564,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.inference.sh/mcp": {
+   "url": "https://api.inference.sh/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 748,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://overassessed.agentlookups.ai/mcp": {
+   "url": "https://overassessed.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 315,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://empresskorea.com/kb-agent-network/mcp": {
+   "url": "https://empresskorea.com/kb-agent-network/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 398,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?actors=reapx/github-repo-scraper": {
+   "url": "https://mcp.apify.com/?actors=reapx/github-repo-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 207,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.beket.ai/registry/mcp": {
+   "url": "https://mcp.beket.ai/registry/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 195,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?actors=reapx/docker-hub-scraper": {
+   "url": "https://mcp.apify.com/?actors=reapx/docker-hub-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 270,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?actors=reapx/shopify-store-products-scraper,reapx/shopify-app-store-scraper": {
+   "url": "https://mcp.apify.com/?actors=reapx/shopify-store-products-scraper,reapx/shopify-app-store-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 246,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aivonic.ai": {
+   "url": "https://mcp.aivonic.ai",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 523,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://hackmyip.com/mcp": {
+   "url": "https://hackmyip.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 142,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.cactal.ai/v1/mcp": {
+   "url": "https://api.cactal.ai/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 201,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.memoryrouter.ai/mcp": {
+   "url": "https://mcp.memoryrouter.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 76,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://searcheros.ai/api/mcp/mcp": {
+   "url": "https://searcheros.ai/api/mcp/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 192,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://slacking.biz/mcp": {
+   "url": "https://slacking.biz/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to slacking.biz port 443 after 66 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://arketo.ai/api/mcp": {
+   "url": "https://arketo.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 639,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.adoraads.ai/beauty": {
+   "url": "https://mcp.adoraads.ai/beauty",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 158,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://ainetcafe.com/mcp/memory?s=registry": {
+   "url": "https://ainetcafe.com/mcp/memory?s=registry",
+   "status": "UP",
+   "http": 530,
+   "latency_ms": 48,
+   "detail": "HTTP 530",
+   "server": ""
+  },
+  "https://www.sarabalawson.com/mcp": {
+   "url": "https://www.sarabalawson.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 137,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.autoposting.ai/mcp": {
+   "url": "https://app.autoposting.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 437,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.agenticaffiliate.ai/mcp": {
+   "url": "https://mcp.agenticaffiliate.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 1472,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.goji.agency/mcp": {
+   "url": "https://mcp.goji.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 147,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.finlab.finance/mcp": {
+   "url": "https://mcp.finlab.finance/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 134,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://file-storage.b77.ai/mcp": {
+   "url": "https://file-storage.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 511,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://actwise.ai/ideation/mcp/v1": {
+   "url": "https://actwise.ai/ideation/mcp/v1",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 631,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://ai-media-studio.b77.ai/mcp": {
+   "url": "https://ai-media-studio.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 531,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://google-news.b77.ai/mcp": {
+   "url": "https://google-news.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 518,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://kinnovis-storage.b77.ai/mcp": {
+   "url": "https://kinnovis-storage.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 523,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://0xdirectping.com/mcp": {
+   "url": "https://0xdirectping.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Connection timed out after 5002 milliseconds)",
+   "server": ""
+  },
+  "https://teamwork.b77.ai/mcp": {
+   "url": "https://teamwork.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 531,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://web-analytics.b77.ai/mcp": {
+   "url": "https://web-analytics.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 512,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://chess-results.b77.ai/mcp": {
+   "url": "https://chess-results.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 517,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://time.b77.ai/mcp": {
+   "url": "https://time.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 518,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://nightscout.b77.ai/mcp": {
+   "url": "https://nightscout.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 532,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://apple-search-ads.b77.ai/mcp": {
+   "url": "https://apple-search-ads.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 529,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://knowledge-base.b77.ai/mcp": {
+   "url": "https://knowledge-base.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 530,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://nordicmcp.eu/mcp/stripe/{token}": {
+   "url": "https://nordicmcp.eu/mcp/stripe/{token}",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://google-ads.b77.ai/mcp": {
+   "url": "https://google-ads.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 516,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://x402.professorsausages.com/mcp/finance": {
+   "url": "https://x402.professorsausages.com/mcp/finance",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 62,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://bidclub.ai/api/mcp": {
+   "url": "https://bidclub.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 157,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://google-search-console.b77.ai/mcp": {
+   "url": "https://google-search-console.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 519,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://seo-content-factory.b77.ai/mcp": {
+   "url": "https://seo-content-factory.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 519,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://feedback.b77.ai/mcp": {
+   "url": "https://feedback.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 529,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.m2mcent.com/aws-builder-mcp/sse": {
+   "url": "https://api.m2mcent.com/aws-builder-mcp/sse",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 125,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://auteng.ai/mcp": {
+   "url": "https://auteng.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 112,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.m2mcent.com/aws-key-revoker-webhook-mcp/sse": {
+   "url": "https://api.m2mcent.com/aws-key-revoker-webhook-mcp/sse",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 129,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.m2mcent.com/chroot-filesystem-jail-mcp/sse": {
+   "url": "https://api.m2mcent.com/chroot-filesystem-jail-mcp/sse",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 131,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.m2mcent.com/dockerfile-credential-mcp/sse": {
+   "url": "https://api.m2mcent.com/dockerfile-credential-mcp/sse",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 136,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.koreastockcheck.com/mcp/{api_key}": {
+   "url": "https://mcp.koreastockcheck.com/mcp/{api_key}",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://artidrop.ai/mcp": {
+   "url": "https://artidrop.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 356,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.atlarium.bio/mcp": {
+   "url": "https://mcp.atlarium.bio/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 691,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.bitroad.ai/api/v1/mcp": {
+   "url": "https://app.bitroad.ai/api/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 526,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.jojapi.com/youtube": {
+   "url": "https://mcp.jojapi.com/youtube",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 66,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.jojapi.com/youtube-download-api": {
+   "url": "https://mcp.jojapi.com/youtube-download-api",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 45,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://awardcast.ai/mcp": {
+   "url": "https://awardcast.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 813,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.aqta.ai/api/mcp": {
+   "url": "https://app.aqta.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 286,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.jojapi.com/cloud-api-hub-youtube-downloader": {
+   "url": "https://mcp.jojapi.com/cloud-api-hub-youtube-downloader",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 73,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.jojapi.com/youtube-downloader-api": {
+   "url": "https://mcp.jojapi.com/youtube-downloader-api",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 84,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://context.savantisai.com/mcp": {
+   "url": "https://context.savantisai.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 58,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.mcp.ai/p_aws_billing": {
+   "url": "https://api.mcp.ai/p_aws_billing",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 153,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://deepsearch.app/api/mcp": {
+   "url": "https://deepsearch.app/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 334,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.mcp.ai/p_stripe": {
+   "url": "https://api.mcp.ai/p_stripe",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 186,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://api.mcp.ai/p_supabase": {
+   "url": "https://api.mcp.ai/p_supabase",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 205,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://authoryze.ai/api/mcp": {
+   "url": "https://authoryze.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 215,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://afmr.ai/api/rpc": {
+   "url": "https://afmr.ai/api/rpc",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 56,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.justonce.ai": {
+   "url": "https://mcp.justonce.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 1151,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://afmr.ai/mcp": {
+   "url": "https://afmr.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 102,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://calaf.ai/api/mcp-account": {
+   "url": "https://calaf.ai/api/mcp-account",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 153,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://calaf.ai/api/mcp": {
+   "url": "https://calaf.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 201,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.fodda.ai/deep-research": {
+   "url": "https://mcp.fodda.ai/deep-research",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 122,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.fodda.ai/topic-research": {
+   "url": "https://mcp.fodda.ai/topic-research",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 127,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://agentroam.ai/api/mcp": {
+   "url": "https://agentroam.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 267,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.inside.ad/api/mcp": {
+   "url": "https://app.inside.ad/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 716,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.agentmesh.ai/v1/mcp": {
+   "url": "https://api.agentmesh.ai/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 145,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://recall.notdown-app.workers.dev/mcp/{key}": {
+   "url": "https://recall.notdown-app.workers.dev/mcp/{key}",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://awraiter.ai/mcp": {
+   "url": "https://awraiter.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 544,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://locker.veritap.dev/mcp/memory": {
+   "url": "https://locker.veritap.dev/mcp/memory",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 120,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.transcriptout.com/mcp": {
+   "url": "https://api.transcriptout.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 248,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://atlier.ai/mcp": {
+   "url": "https://atlier.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 267,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://frtracker.app/mcp": {
+   "url": "https://frtracker.app/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 58,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.ledgerbeaver.com/mcp": {
+   "url": "https://mcp.ledgerbeaver.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 170,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://contractors.agentlookups.ai/mcp": {
+   "url": "https://contractors.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 227,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.financegenius.ai/mcp/": {
+   "url": "https://mcp.financegenius.ai/mcp/",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 327,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://mcp.falazuki.com/mcp": {
+   "url": "https://mcp.falazuki.com/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 352,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://rx.agentlookups.ai/mcp": {
+   "url": "https://rx.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 224,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://notonlystock.com/korea/mcp": {
+   "url": "https://notonlystock.com/korea/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 457,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://env.agentlookups.ai/mcp": {
+   "url": "https://env.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 219,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.askmiles.ai/mcp": {
+   "url": "https://api.askmiles.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 103,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.dealermax.app/mcp/": {
+   "url": "https://mcp.dealermax.app/mcp/",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 323,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://propick.ae/mcp": {
+   "url": "https://propick.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 594,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.blopus.ai/mcp/": {
+   "url": "https://mcp.blopus.ai/mcp/",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 188,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://vaultvision.tech/mcp": {
+   "url": "https://vaultvision.tech/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 133,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://finance.foundation/mcp": {
+   "url": "https://finance.foundation/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 93,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://manseryeok-mcp.mj-mcp-tools.workers.dev/mcp": {
+   "url": "https://manseryeok-mcp.mj-mcp-tools.workers.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 64,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.maddog.finance/mcp": {
+   "url": "https://api.maddog.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 343,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.alpic.ai": {
+   "url": "https://mcp.alpic.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 356,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://korea-flight.kimnchai.com/mcp": {
+   "url": "https://korea-flight.kimnchai.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://mcp.bridgeapp.ai/mcp": {
+   "url": "https://mcp.bridgeapp.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 480,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://askline.ai/mcp": {
+   "url": "https://askline.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 246,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.aislabs.ai/recorder/mcp": {
+   "url": "https://api.aislabs.ai/recorder/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 55,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.brainiall.com/mcp/memory/mcp": {
+   "url": "https://api.brainiall.com/mcp/memory/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 594,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.abmeter.ai": {
+   "url": "https://mcp.abmeter.ai",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 151,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.aislabs.ai/cve/mcp": {
+   "url": "https://api.aislabs.ai/cve/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 56,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.aislabs.ai/mcp": {
+   "url": "https://api.aislabs.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 49,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.assetlog.ai/mcp": {
+   "url": "https://api.assetlog.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 322,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://quant-mcp.avasis.ai/mcp": {
+   "url": "https://quant-mcp.avasis.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response (how to fix it, please visit the webpage mentioned above.)",
+   "server": ""
+  },
+  "https://humaux.com/memory/mcp": {
+   "url": "https://humaux.com/memory/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 267,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://advisorsai.ai/store-readiness-mcp": {
+   "url": "https://advisorsai.ai/store-readiness-mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 611,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.qcdatabase.ai/mcp": {
+   "url": "https://mcp.qcdatabase.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 565,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.kezai.app/mcp": {
+   "url": "https://mcp.kezai.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 196,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.taxjarvis.com/mcp": {
+   "url": "https://mcp.taxjarvis.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 425,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgres-redis-compose-generator.getvda.ai/mcp": {
+   "url": "https://postgres-redis-compose-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 116,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgres-kafka-prometheus-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-kafka-prometheus-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 108,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgres-prometheus-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-prometheus-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 109,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgres-kafka-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-kafka-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 121,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.seldons.ai/mcp": {
+   "url": "https://mcp.seldons.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 358,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.comingup.today/mcp": {
+   "url": "https://api.comingup.today/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 272,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://redis-minio-postgres-stack-generator.getvda.ai/mcp": {
+   "url": "https://redis-minio-postgres-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 110,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://minio-postgres-redis-stack-generator.getvda.ai/mcp": {
+   "url": "https://minio-postgres-redis-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 116,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://searchshopai-mcp.fly.dev/mcp/la-luer": {
+   "url": "https://searchshopai-mcp.fly.dev/mcp/la-luer",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 339,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://searchshopai-mcp.fly.dev/mcp/apostleman": {
+   "url": "https://searchshopai-mcp.fly.dev/mcp/apostleman",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 351,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://postgres-minio-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-minio-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 131,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgres-grafana-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-grafana-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 123,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai/mcp": {
+   "url": "https://elasticsearch-redis-stack-generator-elasticsea-588e3e.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 108,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://elasticsearch-redis-mysql-stack-generator.getvda.ai/mcp": {
+   "url": "https://elasticsearch-redis-mysql-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 123,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://elasticsearch-redis-stack-generator.getvda.ai/mcp": {
+   "url": "https://elasticsearch-redis-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 124,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rabbitmq-elasticsearch-postgres-stack-generato-053bcf.getvda.ai/mcp": {
+   "url": "https://rabbitmq-elasticsearch-postgres-stack-generato-053bcf.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 123,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp": {
+   "url": "https://elasticsearch-mongodb-redis-stack-generator-el-d8f067.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 116,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai/mcp": {
+   "url": "https://rabbitmq-postgres-mongodb-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 105,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rabbitmq-elasticsearch-mongodb-stack-generator.getvda.ai/mcp": {
+   "url": "https://rabbitmq-elasticsearch-mongodb-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 121,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai/mcp": {
+   "url": "https://rabbitmq-elasticsearch-postgres-stack-generator-mongo.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 112,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mycelium.global/mcp/server": {
+   "url": "https://mycelium.global/mcp/server",
+   "status": "UP",
+   "http": 429,
+   "latency_ms": 65,
+   "detail": "HTTP 429",
+   "server": ""
+  },
+  "https://postgres-prometheus-kafka-stack-generator.getvda.ai/mcp": {
+   "url": "https://postgres-prometheus-kafka-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 123,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai/mcp": {
+   "url": "https://rabbitmq-elasticsearch-mysql-stack-generator.getvda.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 128,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.augenix.ai/api/mcp/public": {
+   "url": "https://app.augenix.ai/api/mcp/public",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 185,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bizmoon.ai/api/mcp": {
+   "url": "https://bizmoon.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 145,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://k-data-x402-production.theblack1022.workers.dev/mcp": {
+   "url": "https://k-data-x402-production.theblack1022.workers.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 152,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.kaiv.ai/api/bridge/mcp/docker-facts-adc41b39": {
+   "url": "https://api.kaiv.ai/api/bridge/mcp/docker-facts-adc41b39",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 295,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://business-contact-finder-mcp.ottobot2025.workers.dev/mcp": {
+   "url": "https://business-contact-finder-mcp.ottobot2025.workers.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 71,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.vectorpanda.com/api/mcp": {
+   "url": "https://www.vectorpanda.com/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 95,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/postgres-url-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/postgres-url-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 47,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://www.astrofabric.ai/api/mcp": {
+   "url": "https://www.astrofabric.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 296,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://www.foliora.ai/mcp": {
+   "url": "https://www.foliora.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 890,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://license-changes-mcp.ottobot2025.workers.dev/mcp": {
+   "url": "https://license-changes-mcp.ottobot2025.workers.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 102,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/slack-webhook-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/slack-webhook-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 46,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/playwright-url-ok/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/playwright-url-ok/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 48,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/figma-url-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/figma-url-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 52,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://verbasil.com/api/mcp": {
+   "url": "https://verbasil.com/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 442,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.akkrudata.ai/mcp": {
+   "url": "https://api.akkrudata.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 141,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/notion-url-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/notion-url-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 44,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/supabase-url-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/supabase-url-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 44,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://backrow.ai/mcp": {
+   "url": "https://backrow.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 360,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/docker-image-shape/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/docker-image-shape/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 59,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://borealhost.ai/mcp/": {
+   "url": "https://borealhost.ai/mcp/",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 381,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/tz-america-dawson/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/tz-america-dawson/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 47,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://korea-data-mcp.picks-site.workers.dev/mcp": {
+   "url": "https://korea-data-mcp.picks-site.workers.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 74,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/slack-channel-ok/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/slack-channel-ok/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 46,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/dockerfile-ok/mcp": {
+   "url": "https://agent-observatory-sensor.nolimit-observatory.workers.dev/s/dockerfile-ok/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 60,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.snag.ac/mcp": {
+   "url": "https://mcp.snag.ac/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 102,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://jobero.ai/mcp": {
+   "url": "https://jobero.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: jobero.ai)",
+   "server": ""
+  },
+  "https://korea-ocean-mcp.picks-site.workers.dev/mcp": {
+   "url": "https://korea-ocean-mcp.picks-site.workers.dev/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 103,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://browserforest.com/api/mcp/bf": {
+   "url": "https://browserforest.com/api/mcp/bf",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 93,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://stripecheckup.vercel.app/api/mcp": {
+   "url": "https://stripecheckup.vercel.app/api/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 52,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://7days.unlavsofts.xyz/mcp": {
+   "url": "https://7days.unlavsofts.xyz/mcp",
+   "status": "UP",
+   "http": 530,
+   "latency_ms": 98,
+   "detail": "HTTP 530",
+   "server": ""
+  },
+  "https://thebureauoflostcontext.agency/mcp": {
+   "url": "https://thebureauoflostcontext.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 160,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://memory.primaxiom.ai/mcp": {
+   "url": "https://memory.primaxiom.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 608,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://7days.unlavsofts.xyz/mcp/sse": {
+   "url": "https://7days.unlavsofts.xyz/mcp/sse",
+   "status": "UP",
+   "http": 530,
+   "latency_ms": 46,
+   "detail": "HTTP 530",
+   "server": ""
+  },
+  "https://mcp.bodenrichtwert.ai/mcp": {
+   "url": "https://mcp.bodenrichtwert.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 50,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.payperbyte.io/mcp": {
+   "url": "https://mcp.payperbyte.io/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 337,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://lodekeep.com/mcp": {
+   "url": "https://lodekeep.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 154,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://hundo.finance/mcp": {
+   "url": "https://hundo.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 442,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=nerolabs/dataset-to-database": {
+   "url": "https://mcp.apify.com/?tools=nerolabs/dataset-to-database",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 197,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.aard.ai/mcp": {
+   "url": "https://api.aard.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 116,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.ontonym.com/mcp": {
+   "url": "https://mcp.ontonym.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 538,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bcited.ai/public": {
+   "url": "https://mcp.bcited.ai/public",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 71,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://resolver.anha.ai/mcp": {
+   "url": "https://resolver.anha.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 571,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://arclan.ai/mcp": {
+   "url": "https://arclan.ai/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 602,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.bcited.ai/mcp": {
+   "url": "https://mcp.bcited.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 132,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.tomorrowcentral.com/mcp": {
+   "url": "https://api.tomorrowcentral.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 729,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.stratalize.com/api/mcp-public?vertical=finance": {
+   "url": "https://www.stratalize.com/api/mcp-public?vertical=finance",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 200,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.agenticbooks.ai/mcp": {
+   "url": "https://mcp.agenticbooks.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 254,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apatero.ai/mcp": {
+   "url": "https://mcp.apatero.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 543,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.aeviamodeler.ai/api/v1/connector/mcp": {
+   "url": "https://app.aeviamodeler.ai/api/v1/connector/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 610,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agenticfabricationnetwork.ai/mcp": {
+   "url": "https://agenticfabricationnetwork.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 259,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.botinfo.ai/mcp": {
+   "url": "https://mcp.botinfo.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 355,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.adsap.ai/mcp": {
+   "url": "https://mcp.adsap.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 526,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://nova.civai.co/mcp/agents/browsergpt-agent": {
+   "url": "https://nova.civai.co/mcp/agents/browsergpt-agent",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 167,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.balancos.ai/mcp": {
+   "url": "https://mcp.balancos.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 531,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://fdb4.io/mcp": {
+   "url": "https://fdb4.io/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 219,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.askwatch.ai/gsc": {
+   "url": "https://mcp.askwatch.ai/gsc",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 229,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://searchconsole.ai/mcp": {
+   "url": "https://searchconsole.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 368,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.hasdata.com/mcp?apis=shopify": {
+   "url": "https://mcp.hasdata.com/mcp?apis=shopify",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 149,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aidoo.ai/mcp": {
+   "url": "https://mcp.aidoo.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 501,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aidoo.ai/sse": {
+   "url": "https://mcp.aidoo.ai/sse",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 509,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.storeradar.io/mcp": {
+   "url": "https://www.storeradar.io/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 563,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://marx.finance/mcp": {
+   "url": "https://marx.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 751,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.spellbook-finance.com/mcp": {
+   "url": "https://api.spellbook-finance.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 240,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://cairn.ink/api/mcp": {
+   "url": "https://cairn.ink/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 159,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.typesearch.ai/mcp": {
+   "url": "https://api.typesearch.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 270,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://laso.finance/mcp": {
+   "url": "https://laso.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 147,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://agoclnqfyinwjxdmjnns.supabase.co/functions/v1/mcp": {
+   "url": "https://agoclnqfyinwjxdmjnns.supabase.co/functions/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1531,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://afg.ai/mcp": {
+   "url": "https://afg.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 261,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://proxy.perfectmemory.ai/api/mcp": {
+   "url": "https://proxy.perfectmemory.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 257,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://saaskr.com/api/mcp": {
+   "url": "https://saaskr.com/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 245,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=enezli/yahoo-finance-scraper": {
+   "url": "https://mcp.apify.com?tools=enezli/yahoo-finance-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 190,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=enezli/shopify-ebay-product-research": {
+   "url": "https://mcp.apify.com?tools=enezli/shopify-ebay-product-research",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 202,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://kliptools.com/mcp": {
+   "url": "https://kliptools.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 611,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://playwrightgen.com/api/mcp": {
+   "url": "https://playwrightgen.com/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1498,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=enezli/youtube-scraper": {
+   "url": "https://mcp.apify.com?tools=enezli/youtube-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 251,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.meok.ai/v1/governance/korea-ai-basic-act": {
+   "url": "https://api.meok.ai/v1/governance/korea-ai-basic-act",
+   "status": "UP",
+   "http": 530,
+   "latency_ms": 51,
+   "detail": "HTTP 530",
+   "server": ""
+  },
+  "https://69ai.ai/mcp": {
+   "url": "https://69ai.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: 69ai.ai)",
+   "server": ""
+  },
+  "https://api.meok.ai/v1/a2a/stripe-acp-checkout": {
+   "url": "https://api.meok.ai/v1/a2a/stripe-acp-checkout",
+   "status": "UP",
+   "http": 530,
+   "latency_ms": 49,
+   "detail": "HTTP 530",
+   "server": ""
+  },
+  "https://adako.ai/mcp": {
+   "url": "https://adako.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 196,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.aifordatabase.com/mcp": {
+   "url": "https://mcp.aifordatabase.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 161,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.myfinancebook.app": {
+   "url": "https://mcp.myfinancebook.app",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 490,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://s-shopify.pixharvest.com/mcp": {
+   "url": "https://s-shopify.pixharvest.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 60,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.atako.ai/mcp": {
+   "url": "https://api.atako.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 531,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://asrm.ai/mcp": {
+   "url": "https://asrm.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 175,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://asrmemory.com/mcp": {
+   "url": "https://asrmemory.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 586,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.hyperresearch.ai/mcp": {
+   "url": "https://mcp.hyperresearch.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 522,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.opencomment.ai/mcp": {
+   "url": "https://mcp.opencomment.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 229,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://paddock.finance/api/mcp/mcp": {
+   "url": "https://paddock.finance/api/mcp/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 128,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://mcp.socialdatax.com/youtube/mcp": {
+   "url": "https://mcp.socialdatax.com/youtube/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 793,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://dockerfile-audit-mcp.mcpize.run/mcp": {
+   "url": "https://dockerfile-audit-mcp.mcpize.run/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 369,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-business-verify": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-business-verify",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 233,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://drawscheduleworks.com/mcp": {
+   "url": "https://drawscheduleworks.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 59,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-address": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-address",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 183,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-law": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-law",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 182,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://landlorddatabasecheck.co.uk/mcp": {
+   "url": "https://landlorddatabasecheck.co.uk/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 227,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=sauliusautomatesit/shopify-price-margin-monitor": {
+   "url": "https://mcp.apify.com/?tools=sauliusautomatesit/shopify-price-margin-monitor",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 205,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://anbieter.mcp.athaus.ai/mcp": {
+   "url": "https://anbieter.mcp.athaus.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: anbieter.mcp.athaus.ai)",
+   "server": ""
+  },
+  "https://suche.mcp.athaus.ai/mcp": {
+   "url": "https://suche.mcp.athaus.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: suche.mcp.athaus.ai)",
+   "server": ""
+  },
+  "https://mcp.dijin.co/mcp": {
+   "url": "https://mcp.dijin.co/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 367,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://footballtrialsdatabase.co.uk/mcp": {
+   "url": "https://footballtrialsdatabase.co.uk/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 388,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://avalonai--web-content-url-tools-mcp.apify.actor/mcp": {
+   "url": "https://avalonai--web-content-url-tools-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 240,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://commercialrefinancequotes.com/mcp": {
+   "url": "https://commercialrefinancequotes.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 443,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://askatria.ai/mcp": {
+   "url": "https://askatria.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 329,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp-chatgpt.agothe.ai/mcp": {
+   "url": "https://mcp-chatgpt.agothe.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 349,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.ugc.africa/mcp": {
+   "url": "https://api.ugc.africa/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 743,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=changefeeds/youtube-transcript-scraper": {
+   "url": "https://mcp.apify.com/?tools=changefeeds/youtube-transcript-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 200,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://docs.bithuman.ai/docs-mcp": {
+   "url": "https://docs.bithuman.ai/docs-mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 145,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://prices.brainy.ae/mcp/v2": {
+   "url": "https://prices.brainy.ae/mcp/v2",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 661,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.1clickwebsite.ai/api/mcp": {
+   "url": "https://www.1clickwebsite.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 208,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://alcock.ai/api/mcp": {
+   "url": "https://alcock.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 177,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://koreanics.com/wp-json/koreanics/v1/mcp": {
+   "url": "https://koreanics.com/wp-json/koreanics/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 743,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://benchgecko.ai/api/mcp": {
+   "url": "https://benchgecko.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 62,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://quantic.finance/mcp": {
+   "url": "https://quantic.finance/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 1195,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.knowsme.dev/mcp": {
+   "url": "https://mcp.knowsme.dev/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 201,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-flood-car-check": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-flood-car-check",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 279,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.knowsme.dev/sse": {
+   "url": "https://mcp.knowsme.dev/sse",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 157,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://alpix.alpic.ai": {
+   "url": "https://alpix.alpic.ai",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 331,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.core.blue/": {
+   "url": "https://mcp.core.blue/",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 514,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://pryzm-memory.com/mcp": {
+   "url": "https://pryzm-memory.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 536,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://invexia.ai/mcp": {
+   "url": "https://invexia.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 118,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://archome.ai/api/mcp": {
+   "url": "https://archome.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 299,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://plantguide.ae/mcp": {
+   "url": "https://plantguide.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 80,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.getstarhunt.com/mcp": {
+   "url": "https://app.getstarhunt.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 258,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.offendersearch.app/mcp": {
+   "url": "https://mcp.offendersearch.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-ecommerce-seller-registry": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-ecommerce-seller-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 248,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.monolithos.ai/api/shadow/mcp": {
+   "url": "https://api.monolithos.ai/api/shadow/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 99,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-health-recalls": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-health-recalls",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 199,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bithuman.ai/mcp": {
+   "url": "https://mcp.bithuman.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 338,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://beevr.ai/mcp": {
+   "url": "https://beevr.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 614,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.aitopia.ai/mcp": {
+   "url": "https://mcp.aitopia.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 634,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.agentui.ai/mcp/apps": {
+   "url": "https://api.agentui.ai/mcp/apps",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 216,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.audiomap.ai": {
+   "url": "https://mcp.audiomap.ai",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 601,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agent.autron.ai/api/mcp": {
+   "url": "https://agent.autron.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 264,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-company-headcount": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-company-headcount",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 235,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.adrio.ai/mcp": {
+   "url": "https://api.adrio.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 776,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.bamf.ai": {
+   "url": "https://mcp.bamf.ai",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 389,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.0si.ai/api/mcp": {
+   "url": "https://app.0si.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 389,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=fetch-actor-details,moneybug/shopify-app-monetization-intelligence": {
+   "url": "https://mcp.apify.com/?tools=fetch-actor-details,moneybug/shopify-app-monetization-intelligence",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 198,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=fetch-actor-details,moneybug/shopify-billing-integrity-api": {
+   "url": "https://mcp.apify.com/?tools=fetch-actor-details,moneybug/shopify-billing-integrity-api",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 198,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://bumit.ai/mcp": {
+   "url": "https://bumit.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1507,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.adplane.ai": {
+   "url": "https://mcp.adplane.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 193,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.recallmem.dev/mcp": {
+   "url": "https://api.recallmem.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 282,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://advisorsai.ai/mcp": {
+   "url": "https://advisorsai.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6001 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://law.agentlookups.ai/mcp": {
+   "url": "https://law.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 222,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://justidea.agency/mcp": {
+   "url": "https://justidea.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 149,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://food.agentlookups.ai/mcp": {
+   "url": "https://food.agentlookups.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 230,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://scan.agenticplug.ai/mcp": {
+   "url": "https://scan.agenticplug.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 193,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-financial-institution-registry": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-financial-institution-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 198,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.anchorbrowser.io/v1/mcp": {
+   "url": "https://api.anchorbrowser.io/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 163,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://memorycarehomes.fyi/mcp": {
+   "url": "https://memorycarehomes.fyi/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 238,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.bugtape.ai/mcp": {
+   "url": "https://app.bugtape.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 422,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://events.aero/mcp/events": {
+   "url": "https://events.aero/mcp/events",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 511,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://arcdeck.ai/mcp": {
+   "url": "https://arcdeck.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 343,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-hs-import-requirements": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-hs-import-requirements",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 206,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://vidwords.com/mcp": {
+   "url": "https://vidwords.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 544,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://arabickeyboard.ai/mcp": {
+   "url": "https://arabickeyboard.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 153,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://oleg.design/unslop/mcp": {
+   "url": "https://oleg.design/unslop/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 97,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.atalay.ai": {
+   "url": "https://mcp.atalay.ai",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 534,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.atmark.ai/mcp": {
+   "url": "https://api.atmark.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((6) Could not resolve host: api.atmark.ai)",
+   "server": ""
+  },
+  "https://genosys.ae/mcp": {
+   "url": "https://genosys.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 242,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-medical-device-approval": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-medical-device-approval",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 207,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://shopify-spy-72343955726.us-central1.run.app/mcp/shopify-spy": {
+   "url": "https://shopify-spy-72343955726.us-central1.run.app/mcp/shopify-spy",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 109,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://www.agentboard.ai/mcp": {
+   "url": "https://www.agentboard.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 131,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://memory.mcp.goaimoat.com/mcp": {
+   "url": "https://memory.mcp.goaimoat.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Connection timed out after 5003 milliseconds)",
+   "server": ""
+  },
+  "https://mcp.boardmark.ai/mcp": {
+   "url": "https://mcp.boardmark.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 696,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.arcreport.ai/api/mcp": {
+   "url": "https://www.arcreport.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 188,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-apt-transactions": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-apt-transactions",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 200,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://easyvoice.ae/api/mcp": {
+   "url": "https://easyvoice.ae/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 581,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agenlify.ai/mcp": {
+   "url": "https://agenlify.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 212,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=kr-data/korea-business-verify,kr-data/korea-address,kr-data/korea-law,kr-data/korea-flood-car-check,kr-data/korea-ecommerce-seller-registry,kr-data/korea-health-recalls,kr-data/korea-company-headcount,kr-data/korea-financial-institution-registry,kr-data/korea-hs-import-requirements,kr-data/korea-medical-device-approval,kr-data/korea-apt-transactions": {
+   "url": "https://mcp.apify.com?tools=kr-data/korea-business-verify,kr-data/korea-address,kr-data/korea-law,kr-data/korea-flood-car-check,kr-data/korea-ecommerce-seller-registry,kr-data/korea-health-recalls,kr-data/korea-company-headcount,kr-data/korea-financial-institution-registry,kr-data/korea-hs-import-requirements,kr-data/korea-medical-device-approval,kr-data/korea-apt-transactions",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 183,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://data.dataleads.pro/mcp/browser-automation": {
+   "url": "https://data.dataleads.pro/mcp/browser-automation",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 567,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://barevalue.com/mcp": {
+   "url": "https://barevalue.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 190,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.audiopod.ai": {
+   "url": "https://mcp.audiopod.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 114,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.audiopod.ai/core": {
+   "url": "https://mcp.audiopod.ai/core",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 79,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.arcreport.ai/api/ask": {
+   "url": "https://www.arcreport.ai/api/ask",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 168,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://conferencedatabase.com/api/mcp": {
+   "url": "https://conferencedatabase.com/api/mcp",
+   "status": "UP",
+   "http": 429,
+   "latency_ms": 52,
+   "detail": "HTTP 429",
+   "server": ""
+  },
+  "https://mcp.flexreportfinapi.com/mcp": {
+   "url": "https://mcp.flexreportfinapi.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 247,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api-v2.lifeclaw.agentese.ai/mcp": {
+   "url": "https://api-v2.lifeclaw.agentese.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 440,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://qfactory.io/api/mcp": {
+   "url": "https://qfactory.io/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 696,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://memory.cloudforbots.com/mcp": {
+   "url": "https://memory.cloudforbots.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 112,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app.kolect.ai/mcp": {
+   "url": "https://app.kolect.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 167,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.strawssoda.com/api/mcp": {
+   "url": "https://www.strawssoda.com/api/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 144,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://justclip.ai/api/mcp": {
+   "url": "https://justclip.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 255,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://lastdatabase.com/mcp": {
+   "url": "https://lastdatabase.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 138,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://hivehall.ai/mcp": {
+   "url": "https://hivehall.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 386,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.baseray.ai/mcp": {
+   "url": "https://api.baseray.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 632,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.athenahq.ai/api/mcp": {
+   "url": "https://api.athenahq.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 131,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://finance-validators-mcp.mcpize.run/mcp": {
+   "url": "https://finance-validators-mcp.mcpize.run/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 196,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://autoblogging.ai/mcp": {
+   "url": "https://autoblogging.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1509,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agentic.aunoo.ai/mcp": {
+   "url": "https://agentic.aunoo.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 523,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://fenlight.waggle.ae/mcp": {
+   "url": "https://fenlight.waggle.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 681,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.boxcompute.ai/mcp": {
+   "url": "https://mcp.boxcompute.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 585,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://apir.ai/api/mcp": {
+   "url": "https://apir.ai/api/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 1285,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://{server_address}/mcp": {
+   "url": "https://{server_address}/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://oakresearch.io/api/mcp": {
+   "url": "https://oakresearch.io/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 573,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.korely.ai/agent/mcp": {
+   "url": "https://api.korely.ai/agent/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 802,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://apexai.academy/mcp": {
+   "url": "https://apexai.academy/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 439,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://g62.ai/mcp": {
+   "url": "https://g62.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 143,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://genesispay.finance/mcp": {
+   "url": "https://genesispay.finance/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 312,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://agentsindex.ai/mcp": {
+   "url": "https://agentsindex.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 277,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.skyos.ink/mcp/claude": {
+   "url": "https://api.skyos.ink/mcp/claude",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 148,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bynor.ai/mcp": {
+   "url": "https://mcp.bynor.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 744,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://{tenant}.slxd.app/mcp/finance": {
+   "url": "https://{tenant}.slxd.app/mcp/finance",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://api.skyos.ink/mcp/chatgpt": {
+   "url": "https://api.skyos.ink/mcp/chatgpt",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 153,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://aviado.ai/api/mcp": {
+   "url": "https://aviado.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1234,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.bordet.ai/api/mcp/mcp": {
+   "url": "https://www.bordet.ai/api/mcp/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 314,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.skyos.ink/mcp/codex": {
+   "url": "https://api.skyos.ink/mcp/codex",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 122,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aginera.ai/mcp": {
+   "url": "https://mcp.aginera.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 109,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://smilestory.thekoreantoday.com/mcp": {
+   "url": "https://smilestory.thekoreantoday.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 484,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://web-production-0cbb7.up.railway.app/mcp": {
+   "url": "https://web-production-0cbb7.up.railway.app/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 176,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://youtubetranscriptapi.com/mcp": {
+   "url": "https://youtubetranscriptapi.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 136,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp-koreantoday.smilestory.ai/mcp": {
+   "url": "https://mcp-koreantoday.smilestory.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 541,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://blipsmith.ai/api/mcp": {
+   "url": "https://blipsmith.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 226,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=fetch-actor-details,tubetext/youtube-transcript-fast,tubetext/youtube-shorts-scraper,tubetext/youtube-tiktok-comments-api,tubetext/youtube-channel-analytics,tubetext/socialblade-scraper,tubetext/shot-by-shot-video-analysis": {
+   "url": "https://mcp.apify.com/?tools=fetch-actor-details,tubetext/youtube-transcript-fast,tubetext/youtube-shorts-scraper,tubetext/youtube-tiktok-comments-api,tubetext/youtube-channel-analytics,tubetext/socialblade-scraper,tubetext/shot-by-shot-video-analysis",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 184,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://shopify-intel-72343955726.us-central1.run.app/mcp/shopify-intel": {
+   "url": "https://shopify-intel-72343955726.us-central1.run.app/mcp/shopify-intel",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 261,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://runsheet.buildifyapp.in/api/mcp": {
+   "url": "https://runsheet.buildifyapp.in/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 276,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://models.searchit-agent.ai/mcp": {
+   "url": "https://models.searchit-agent.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 744,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.atako.ai/mcp/public": {
+   "url": "https://api.atako.ai/mcp/public",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 540,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.blitz-api.ai/mcp": {
+   "url": "https://api.blitz-api.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 254,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://textforagents.com/products/shared-team-agent-memory/": {
+   "url": "https://textforagents.com/products/shared-team-agent-memory/",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 273,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=delicious_zebu/naver-shopping-product-scraper,delicious_zebu/naver-product-detail-scraper,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/naver-map-search-results-scraper,delicious_zebu/naver-search-scraper,delicious_zebu/naver-blog-scraper,delicious_zebu/coupang-category-products-scraper,delicious_zebu/coupang-reviews-scraper": {
+   "url": "https://mcp.apify.com/?tools=delicious_zebu/naver-shopping-product-scraper,delicious_zebu/naver-product-detail-scraper,delicious_zebu/naver-shopping-reviews-scraper,delicious_zebu/naver-map-search-results-scraper,delicious_zebu/naver-search-scraper,delicious_zebu/naver-blog-scraper,delicious_zebu/coupang-category-products-scraper,delicious_zebu/coupang-reviews-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 211,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aimentiontracker.ai/mcp": {
+   "url": "https://mcp.aimentiontracker.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 521,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://audo.ai/mcp": {
+   "url": "https://audo.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 185,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://guidedoc.tv/mcp": {
+   "url": "https://guidedoc.tv/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 585,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://agentmash.ai/mcp": {
+   "url": "https://agentmash.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 261,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aetherya.ai/mcp": {
+   "url": "https://mcp.aetherya.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 433,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.boon.ai/api/mcp": {
+   "url": "https://mcp.boon.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 286,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://askgina.ai/ai/gina/mcp": {
+   "url": "https://askgina.ai/ai/gina/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 243,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://askgina.ai/ai/spot/mcp": {
+   "url": "https://askgina.ai/ai/spot/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 222,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://data.azquo.ai/mcp": {
+   "url": "https://data.azquo.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 598,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://askgina.ai/ai/perps/mcp": {
+   "url": "https://askgina.ai/ai/perps/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 242,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://dulieu.dev/mcp/dulieu-finance": {
+   "url": "https://dulieu.dev/mcp/dulieu-finance",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 883,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.caimera.ai/api/mcp": {
+   "url": "https://app.caimera.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 711,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.browser-use.com/v3/mcp": {
+   "url": "https://api.browser-use.com/v3/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 221,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://askgina.ai/ai/predictions/mcp": {
+   "url": "https://askgina.ai/ai/predictions/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 239,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://autovox.ai/mcp": {
+   "url": "https://autovox.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 480,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://notion.insightfulmcp.com/": {
+   "url": "https://notion.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 197,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://postgresql.insightfulmcp.com/": {
+   "url": "https://postgresql.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 209,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://shopify.insightfulmcp.com/": {
+   "url": "https://shopify.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 199,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://slack.insightfulmcp.com/": {
+   "url": "https://slack.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 208,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://youtube.insightfulmcp.com/": {
+   "url": "https://youtube.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 208,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://stripe.insightfulmcp.com/": {
+   "url": "https://stripe.insightfulmcp.com/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 221,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://jobs-api.arihaan.ai/mcp": {
+   "url": "https://jobs-api.arihaan.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 78,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://torrent100.com/hotdeal/mcp": {
+   "url": "https://torrent100.com/hotdeal/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 726,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.buzzberg.ai/mcp": {
+   "url": "https://mcp.buzzberg.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 627,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.betslipdoctor.ai/api/mcp": {
+   "url": "https://api.betslipdoctor.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 168,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://textforagents.com/products/browser-rehearsal-range/mcp": {
+   "url": "https://textforagents.com/products/browser-rehearsal-range/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 283,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://youtube.faceabot.com/mcp": {
+   "url": "https://youtube.faceabot.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 65,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://browserhere.1ts.app/mcp": {
+   "url": "https://browserhere.1ts.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 776,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://github-audit.agentdiet.dev/mcp": {
+   "url": "https://github-audit.agentdiet.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 219,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://shopify-spy.agentdiet.dev/mcp": {
+   "url": "https://shopify-spy.agentdiet.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 230,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://market-research.api.trendsapi.ai/mcp": {
+   "url": "https://market-research.api.trendsapi.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 194,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://youtube.api.trendsapi.ai/mcp": {
+   "url": "https://youtube.api.trendsapi.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 192,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://my.bnbgenius.ai/mcp": {
+   "url": "https://my.bnbgenius.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 215,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://youtube.api.trendsmcp.ai/mcp": {
+   "url": "https://youtube.api.trendsmcp.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 178,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.cutgpt.app/mcp": {
+   "url": "https://mcp.cutgpt.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://adkix.ai/api/mcp": {
+   "url": "https://adkix.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 431,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://market-research.api.trendsmcp.ai/mcp": {
+   "url": "https://market-research.api.trendsmcp.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 251,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://blinibot.ai/api/agents/mcp": {
+   "url": "https://blinibot.ai/api/agents/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 228,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://vera.waggle.ae/v1/mcp": {
+   "url": "https://vera.waggle.ae/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 607,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://{instance}.carbonforge.dev/api/mcp": {
+   "url": "https://{instance}.carbonforge.dev/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://auteng.ai/mcp/docs": {
+   "url": "https://auteng.ai/mcp/docs",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 87,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://shopify-intel.agentdiet.dev/mcp": {
+   "url": "https://shopify-intel.agentdiet.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 463,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.appgoat.ai/mcp": {
+   "url": "https://api.appgoat.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 149,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://state.1court.ai/api/mcp": {
+   "url": "https://state.1court.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 284,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=highbrow_fame/shopify-script-tag-checker,highbrow_fame/shopify-ai-readiness-audit": {
+   "url": "https://mcp.apify.com/?tools=highbrow_fame/shopify-script-tag-checker,highbrow_fame/shopify-ai-readiness-audit",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 184,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.alwen.ai/mcp": {
+   "url": "https://api.alwen.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 331,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://textforagents.com/products/downloadbridge-browser-download-delivery/mcp": {
+   "url": "https://textforagents.com/products/downloadbridge-browser-download-delivery/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 275,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.apiant.ai": {
+   "url": "https://mcp.apiant.ai",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 23,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://transcriptfetch.com/mcp": {
+   "url": "https://transcriptfetch.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 283,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://carbonforge.dev/api/mcp": {
+   "url": "https://carbonforge.dev/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 239,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=neonroobz/youtube-transcripts": {
+   "url": "https://mcp.apify.com?tools=neonroobz/youtube-transcripts",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 263,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://booqer.ai/mcp": {
+   "url": "https://booqer.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 955,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=catalyst-labs/youtube-transcript-api": {
+   "url": "https://mcp.apify.com/?tools=catalyst-labs/youtube-transcript-api",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 204,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://ase.academy/mcp": {
+   "url": "https://ase.academy/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 522,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.bumblebox.ai/api/mcp": {
+   "url": "https://api.bumblebox.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 595,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=ginugokz/ats-zero-browser-gateway": {
+   "url": "https://mcp.apify.com/?tools=ginugokz/ats-zero-browser-gateway",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 214,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.attestari.ai/mcp": {
+   "url": "https://mcp.attestari.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 69,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://github.robinsonaisystems.com/api/mcp": {
+   "url": "https://github.robinsonaisystems.com/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 382,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.auxen.ai/mcp": {
+   "url": "https://api.auxen.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 329,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.altfndata.com/mcp": {
+   "url": "https://mcp.altfndata.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 255,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://{region}.mcp.playwright.microsoft.com/playwrightworkspaces/{workspaceId}/mcp": {
+   "url": "https://{region}.mcp.playwright.microsoft.com/playwrightworkspaces/{workspaceId}/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://mcp.atlaso.ai/mcp": {
+   "url": "https://mcp.atlaso.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 248,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.aivikings.ai/mcp": {
+   "url": "https://mcp.aivikings.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 637,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://zoll.agency/mcp": {
+   "url": "https://zoll.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 544,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://solar.agentlookups.ai/mcp": {
+   "url": "https://solar.agentlookups.ai/mcp",
+   "status": "DOWN",
+   "http": 410,
+   "latency_ms": 245,
+   "detail": "HTTP 410",
+   "server": ""
+  },
+  "https://mcp.chipp.ai/mcp/memory": {
+   "url": "https://mcp.chipp.ai/mcp/memory",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 116,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.bindry.ai/api/mcp": {
+   "url": "https://api.bindry.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 266,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.bugtape.ai/demo/mcp": {
+   "url": "https://app.bugtape.ai/demo/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 260,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://4fucgqu5if.execute-api.us-east-1.amazonaws.com/mcp": {
+   "url": "https://4fucgqu5if.execute-api.us-east-1.amazonaws.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 663,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.grovisor.ae/": {
+   "url": "https://mcp.grovisor.ae/",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://bibigpt.co/api/mcp": {
+   "url": "https://bibigpt.co/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 364,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=insanedev/shopify-store-list": {
+   "url": "https://mcp.apify.com/?tools=insanedev/shopify-store-list",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 209,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.youtubetranslate.com/mcp": {
+   "url": "https://api.youtubetranslate.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 180,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.memory.fit/mcp": {
+   "url": "https://api.memory.fit/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 220,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://dispatcher.bobos.ai/mcp/v1/control": {
+   "url": "https://dispatcher.bobos.ai/mcp/v1/control",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 279,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.aiakiv.com/mcp": {
+   "url": "https://mcp.aiakiv.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 320,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.akaphone.ai/mcp": {
+   "url": "https://app.akaphone.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 84,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mutualistic-housing--shopify-store-catalog-mcp.apify.actor/mcp": {
+   "url": "https://mutualistic-housing--shopify-store-catalog-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 214,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://artemisgtm.ai/mcp": {
+   "url": "https://artemisgtm.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 2120,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.superagnt.com/mcp/youtube": {
+   "url": "https://mcp.superagnt.com/mcp/youtube",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 139,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://brainz.brownmatter.ai/mcp": {
+   "url": "https://brainz.brownmatter.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 409,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app.blaze.ai/mcp": {
+   "url": "https://app.blaze.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 341,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=sumitr_mardy/shopify-store-products": {
+   "url": "https://mcp.apify.com/?tools=sumitr_mardy/shopify-store-products",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 199,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.betteroff.finance/mcp": {
+   "url": "https://api.betteroff.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 95,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://iriscan.app/mcp": {
+   "url": "https://iriscan.app/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 127,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=myworkingmemory/shopify-store-extractor": {
+   "url": "https://mcp.apify.com/?tools=myworkingmemory/shopify-store-extractor",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 182,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://youtube-transcript.ai/mcp": {
+   "url": "https://youtube-transcript.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 403,
+   "latency_ms": 88,
+   "detail": "HTTP 403",
+   "server": ""
+  },
+  "https://fibalo.b77.ai/mcp": {
+   "url": "https://fibalo.b77.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 529,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://betteroff.finance/mcp": {
+   "url": "https://betteroff.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 161,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://agbrowser.shveik.dev/mcp": {
+   "url": "https://agbrowser.shveik.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 591,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=corent1robert/shopify-app-developer-contacts": {
+   "url": "https://mcp.apify.com?tools=corent1robert/shopify-app-developer-contacts",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 195,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.atmy.ai/mcp": {
+   "url": "https://api.atmy.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 740,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aeoengine.ai/mcp": {
+   "url": "https://aeoengine.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 559,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.vlsi.kr/mcp": {
+   "url": "https://mcp.vlsi.kr/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 991,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://jp-laws-search-mcp.donniertf.workers.dev/mcp": {
+   "url": "https://jp-laws-search-mcp.donniertf.workers.dev/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 97,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://asms.ai/mcp": {
+   "url": "https://asms.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 140,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://scrappy.gg/api/mcp": {
+   "url": "https://scrappy.gg/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 137,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.repomemory.dev/mcp": {
+   "url": "https://api.repomemory.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 221,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.budgetseo.ai/api/mcp": {
+   "url": "https://www.budgetseo.ai/api/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 208,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.getle.ad/mcp": {
+   "url": "https://mcp.getle.ad/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 988,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://studio.alvinsclub.ai/brandpilot/mcp": {
+   "url": "https://studio.alvinsclub.ai/brandpilot/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 130,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://studio.alvinsclub.ai/mcp": {
+   "url": "https://studio.alvinsclub.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 173,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://studio.alvinsclub.ai/channel/mcp": {
+   "url": "https://studio.alvinsclub.ai/channel/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 239,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://capybrowser.app.baizhi.cloud/mcp": {
+   "url": "https://capybrowser.app.baizhi.cloud/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 1569,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.cloudbrowser.ai": {
+   "url": "https://mcp.cloudbrowser.ai",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 611,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://answers.hyperresearch.ai/mcp": {
+   "url": "https://answers.hyperresearch.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 332,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://aldro.ai/mcp": {
+   "url": "https://aldro.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 171,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://studio.alvinsclub.ai/seo/mcp": {
+   "url": "https://studio.alvinsclub.ai/seo/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 142,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://krtools.deanhiki.workers.dev/mcp": {
+   "url": "https://krtools.deanhiki.workers.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 65,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://speaktoyourdatabase.com/api/v1/mcp": {
+   "url": "https://speaktoyourdatabase.com/api/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 639,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://thirdhemisphere.agency/mcp": {
+   "url": "https://thirdhemisphere.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 258,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://speaktoyourdatabase.com/mcp": {
+   "url": "https://speaktoyourdatabase.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 774,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://beexcellent.ai/api/mcp": {
+   "url": "https://beexcellent.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 135,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agents.alphaquantlabs.ai/v1/mcp": {
+   "url": "https://agents.alphaquantlabs.ai/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 131,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/figma/mcp": {
+   "url": "https://gateway.pipeworx.io/figma/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 36,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://beexcellent.ai/api/mcp/public": {
+   "url": "https://beexcellent.ai/api/mcp/public",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 175,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.wondel.ai/youtube/mcp": {
+   "url": "https://mcp.wondel.ai/youtube/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 47,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.wondel.ai/google-search/mcp": {
+   "url": "https://mcp.wondel.ai/google-search/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 50,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://statejar.com/mcp": {
+   "url": "https://statejar.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 529,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://nova.civai.co/mcp/agents/mcp-browsergpt-browser-control": {
+   "url": "https://nova.civai.co/mcp/agents/mcp-browsergpt-browser-control",
+   "status": "AUTH_REQUIRED",
+   "http": 403,
+   "latency_ms": 116,
+   "detail": "HTTP 403",
+   "server": ""
+  },
+  "https://api.0200project.com/mcp?ref=mcp-registry": {
+   "url": "https://api.0200project.com/mcp?ref=mcp-registry",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 175,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://botappetit.ai/mcp": {
+   "url": "https://botappetit.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 55,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://nova.civai.co/mcp/agents/mcp-slack_android": {
+   "url": "https://nova.civai.co/mcp/agents/mcp-slack_android",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 185,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.getdeeprecall.com/mcp": {
+   "url": "https://api.getdeeprecall.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 805,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/korea-tenders/mcp": {
+   "url": "https://gateway.pipeworx.io/korea-tenders/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 32,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.projectory.ae/mcp": {
+   "url": "https://mcp.projectory.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 134,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aiphotoanimator.ai/api/mcp": {
+   "url": "https://aiphotoanimator.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 1071,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/mobility-database/mcp": {
+   "url": "https://gateway.pipeworx.io/mobility-database/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 47,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aigamedev.ai/mcp": {
+   "url": "https://aigamedev.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 184,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://data.sheetsfinance.com/mcp": {
+   "url": "https://data.sheetsfinance.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 78,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.borsdatabasen.se/mcp": {
+   "url": "https://mcp.borsdatabasen.se/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 539,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=tuper/github-repos": {
+   "url": "https://mcp.apify.com?tools=tuper/github-repos",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 225,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://vidskim.com/api/mcp": {
+   "url": "https://vidskim.com/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 651,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://prostitutionlaws.org/mcp": {
+   "url": "https://prostitutionlaws.org/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 558,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.norman.finance/mcp": {
+   "url": "https://mcp.norman.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 308,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.midni.finance/mcp": {
+   "url": "https://mcp.midni.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 682,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://akhil-rajesh--youtube-channel-scraper.apify.actor/mcp": {
+   "url": "https://akhil-rajesh--youtube-channel-scraper.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 211,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/notion_connect/mcp": {
+   "url": "https://gateway.pipeworx.io/notion_connect/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 33,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.hedgehood.io/mcp": {
+   "url": "https://mcp.hedgehood.io/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 345,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://api.aisma.ai/mcp": {
+   "url": "https://api.aisma.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 305,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agentblueprint.ai/mcp": {
+   "url": "https://agentblueprint.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 211,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.pantheon.ad/mcp": {
+   "url": "https://mcp.pantheon.ad/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 353,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://bidbetter.ai/api/mcp": {
+   "url": "https://bidbetter.ai/api/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 137,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app-emailwarmup.bobwork.ai/mcp": {
+   "url": "https://app-emailwarmup.bobwork.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 596,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.keepup.finance/mcp/connector": {
+   "url": "https://api.keepup.finance/mcp/connector",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 183,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.lomi.africa/mcp": {
+   "url": "https://mcp.lomi.africa/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 253,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.webclaw.io/mcp": {
+   "url": "https://api.webclaw.io/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 565,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aibotoffice.ai/mcp/join": {
+   "url": "https://aibotoffice.ai/mcp/join",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 298,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agentcv.ai/mcp": {
+   "url": "https://agentcv.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 200,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aibotoffice.ai/mcp": {
+   "url": "https://aibotoffice.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 337,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.lomi.africa/mcp/guest": {
+   "url": "https://mcp.lomi.africa/mcp/guest",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 319,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://adrails.ai/api/mcp": {
+   "url": "https://adrails.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 573,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.apogee.ad/mcp": {
+   "url": "https://app.apogee.ad/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 515,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://cronjob.agentasy.ai/mcp": {
+   "url": "https://cronjob.agentasy.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 555,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/slack_connect/mcp": {
+   "url": "https://gateway.pipeworx.io/slack_connect/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 37,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://slackline.wakeshift.ai/mcp": {
+   "url": "https://slackline.wakeshift.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 128,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://agent-browser-r7d2.onrender.com/mcp": {
+   "url": "https://agent-browser-r7d2.onrender.com/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 74,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://{organisation}.privasearch.ai/mcp": {
+   "url": "https://{organisation}.privasearch.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": null,
+   "latency_ms": null,
+   "detail": "URL template needs a key",
+   "server": ""
+  },
+  "https://mcp.youtubetranscript.dev": {
+   "url": "https://mcp.youtubetranscript.dev",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 183,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.algoriq.ai/": {
+   "url": "https://mcp.algoriq.ai/",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 55,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://api.optionclaws.com/optionclaws/mcp": {
+   "url": "https://api.optionclaws.com/optionclaws/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 54,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=quarra/youtube-transcript-scraper": {
+   "url": "https://mcp.apify.com/?tools=quarra/youtube-transcript-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 219,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.tide.ad/mcp": {
+   "url": "https://api.tide.ad/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 576,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.trysubstrate.co/mcp": {
+   "url": "https://app.trysubstrate.co/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 294,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/stripe_connect/mcp": {
+   "url": "https://gateway.pipeworx.io/stripe_connect/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 32,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.boqo.ai/mcp": {
+   "url": "https://mcp.boqo.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 205,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.amdahl.ai/mcp": {
+   "url": "https://app.amdahl.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 203,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.agentgates.ai/compute": {
+   "url": "https://mcp.agentgates.ai/compute",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 151,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app.brainattic.ai/api/mcp": {
+   "url": "https://app.brainattic.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 2077,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://awsys.co/mcp": {
+   "url": "https://awsys.co/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 120,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.bananabread.ai/mcp": {
+   "url": "https://mcp.bananabread.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 621,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mizan.ac/mcp": {
+   "url": "https://mizan.ac/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 287,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.browsersolver.com/": {
+   "url": "https://mcp.browsersolver.com/",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 782,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://lab.anam.ai/mcp": {
+   "url": "https://lab.anam.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 138,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.brownpaper.ai/api/mcp": {
+   "url": "https://app.brownpaper.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 563,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.augmap.ai/mcp": {
+   "url": "https://mcp.augmap.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 481,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://docs.ankra.ai/mcp": {
+   "url": "https://docs.ankra.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 240,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://konshus.ai/api/mcp": {
+   "url": "https://konshus.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 632,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.gale.finance/mcp": {
+   "url": "https://www.gale.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 358,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://28in28.ai/mcp": {
+   "url": "https://28in28.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 734,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://transcriptapi.com/mcp": {
+   "url": "https://transcriptapi.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 669,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.moretes.com/mcp": {
+   "url": "https://mcp.moretes.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.moretes.com port 443 after 11 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://tools.campaignpack.ai/mcp": {
+   "url": "https://tools.campaignpack.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to tools.campaignpack.ai port 443 after 13 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://agents.avasis.ai/mcp": {
+   "url": "https://agents.avasis.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response (how to fix it, please visit the webpage mentioned above.)",
+   "server": ""
+  },
+  "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/finance-mcp-server/mcp": {
+   "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/finance-mcp-server/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 46,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/github-mcp-server/mcp": {
+   "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/github-mcp-server/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 41,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.artil.ai/mcp": {
+   "url": "https://mcp.artil.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 191,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/playwright-mcp-server/mcp": {
+   "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/playwright-mcp-server/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 51,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.artifactry.ai/mcp": {
+   "url": "https://mcp.artifactry.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 220,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/youtube-media-mcp-server/mcp": {
+   "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/youtube-media-mcp-server/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 38,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/yahoo-finance-mcp-server/mcp": {
+   "url": "https://nexgendata-mcp-proxy.steve-corbeil.workers.dev/yahoo-finance-mcp-server/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 61,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://financemcp.unbidden.ai/mcp": {
+   "url": "https://financemcp.unbidden.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 194,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://webskan.com/mcp": {
+   "url": "https://webskan.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 208,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://platform.ankra.app/api/v1/mcp": {
+   "url": "https://platform.ankra.app/api/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 602,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.serviceengineer.academy/mcp": {
+   "url": "https://api.serviceengineer.academy/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to api.serviceengineer.academy port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://a2awire.com/mcp/data/githubchangelog-github-platform-changelog-copilot-actions-security-change-394959/http": {
+   "url": "https://a2awire.com/mcp/data/githubchangelog-github-platform-changelog-copilot-actions-security-change-394959/http",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to a2awire.com port 443 after 24 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://drawstoday.com/mcp/lottery": {
+   "url": "https://drawstoday.com/mcp/lottery",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 448,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://drawstoday.com/mcp/random": {
+   "url": "https://drawstoday.com/mcp/random",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 433,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://removebackground.dev/mcp": {
+   "url": "https://removebackground.dev/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to removebackground.dev port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://a2awire.com/mcp/data/awswhatsnew-aws-cloud-service-announcements-feature-updates-5c0236/http": {
+   "url": "https://a2awire.com/mcp/data/awswhatsnew-aws-cloud-service-announcements-feature-updates-5c0236/http",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 192,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://a2awire.com/mcp/data/cvewatch-cve-security-advisories-nvd-high-critical-9a16b6/http": {
+   "url": "https://a2awire.com/mcp/data/cvewatch-cve-security-advisories-nvd-high-critical-9a16b6/http",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 200,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app.memorybrain.ai/mcp": {
+   "url": "https://app.memorybrain.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 162,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.usegithubthing.com/mcp": {
+   "url": "https://mcp.usegithubthing.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 285,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://woodroar.com/mcp": {
+   "url": "https://woodroar.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 68,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://sociallinks.dev/mcp": {
+   "url": "https://sociallinks.dev/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to sociallinks.dev port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://signal.granek.agency/mcp": {
+   "url": "https://signal.granek.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 268,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://a2awire.com/mcp/data/exploitdb-exploit-db-new-public-exploits-pocs-e3345b/http": {
+   "url": "https://a2awire.com/mcp/data/exploitdb-exploit-db-new-public-exploits-pocs-e3345b/http",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 229,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://tanod.dev/mcp/finance": {
+   "url": "https://tanod.dev/mcp/finance",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to tanod.dev port 443 after 10 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.beefi.ai/mcp": {
+   "url": "https://mcp.beefi.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.beefi.ai port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://a2awire.com/mcp/data/ghtrend-fast-growing-new-github-repositories-01390c/http": {
+   "url": "https://a2awire.com/mcp/data/ghtrend-fast-growing-new-github-repositories-01390c/http",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 195,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://ankidecks.ai/mcp": {
+   "url": "https://ankidecks.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 1416,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.aimochi.ai/mcp": {
+   "url": "https://api.aimochi.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 416,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.lawstronaut.com": {
+   "url": "https://mcp.lawstronaut.com",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 198,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mrk.ae/api/mcp": {
+   "url": "https://mrk.ae/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 207,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://teamops.aiadvisorlab.ai/api/mcp/": {
+   "url": "https://teamops.aiadvisorlab.ai/api/mcp/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 235,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://apitree.ai/api/mcp": {
+   "url": "https://apitree.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 239,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcpharbor.app/mcp": {
+   "url": "https://mcpharbor.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 1390,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://api.browserssh.com/mcp": {
+   "url": "https://api.browserssh.com/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 301,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://mcp.kognite.dev/mcp": {
+   "url": "https://mcp.kognite.dev/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.kognite.dev port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://wagner-data-services.pages.dev/mcp": {
+   "url": "https://wagner-data-services.pages.dev/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 100,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://employerofrecord.ae/mcp/account": {
+   "url": "https://employerofrecord.ae/mcp/account",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 216,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.avlira.ai/mcp": {
+   "url": "https://app.avlira.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 326,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.buzzabout.ai/mcp": {
+   "url": "https://mcp.buzzabout.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.buzzabout.ai port 443 after 45 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cocomoon/naver-search-scraper,cocomoon/naver-place-rank-tracker,cocomoon/naver-blog-scraper": {
+   "url": "https://mcp.apify.com/?tools=cocomoon/naver-search-scraper,cocomoon/naver-place-rank-tracker,cocomoon/naver-blog-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 200,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cocomoon/daiso-scraper,cocomoon/musinsa-scraper": {
+   "url": "https://mcp.apify.com/?tools=cocomoon/daiso-scraper,cocomoon/musinsa-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 179,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://employerofrecord.ae/mcp": {
+   "url": "https://employerofrecord.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 351,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://quantafinance.com/mcp": {
+   "url": "https://quantafinance.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 159,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=wulfcare/shopify-app-store-reviews-scraper": {
+   "url": "https://mcp.apify.com/?tools=wulfcare/shopify-app-store-reviews-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 200,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.bluerate.ai/mcp": {
+   "url": "https://api.bluerate.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to api.bluerate.ai port 443 after 57 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://a2uicatalog.ai/mcp": {
+   "url": "https://a2uicatalog.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to a2uicatalog.ai port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://a2uicatalog.ai/mcp-docs": {
+   "url": "https://a2uicatalog.ai/mcp-docs",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to a2uicatalog.ai port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cybermax/shopify-scraper&via=mcp-registry": {
+   "url": "https://mcp.apify.com/?tools=cybermax/shopify-scraper&via=mcp-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 201,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.augmentev.com/mcp": {
+   "url": "https://mcp.augmentev.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 182,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bev-cuvee.org/mcp": {
+   "url": "https://mcp.bev-cuvee.org/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 84,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.arvx.ai/mcp": {
+   "url": "https://mcp.arvx.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 146,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://ceadigital.io/mcp": {
+   "url": "https://ceadigital.io/mcp",
+   "status": "UP",
+   "http": 404,
+   "latency_ms": 183,
+   "detail": "HTTP 404",
+   "server": ""
+  },
+  "https://agentxray.ai/api/mcp": {
+   "url": "https://agentxray.ai/api/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to agentxray.ai port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://beliefstate.ai/v1/research/mcp": {
+   "url": "https://beliefstate.ai/v1/research/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 205,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://tronbrowser.dev/mcp/tron": {
+   "url": "https://tronbrowser.dev/mcp/tron",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to tronbrowser.dev port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.oskivo.com/mcp": {
+   "url": "https://mcp.oskivo.com/mcp",
+   "status": "DOWN",
+   "http": 503,
+   "latency_ms": 274,
+   "detail": "HTTP 503",
+   "server": ""
+  },
+  "https://gtin-bev.ai/mcp": {
+   "url": "https://gtin-bev.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 104,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://data.benchlm.ai/mcp": {
+   "url": "https://data.benchlm.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to data.benchlm.ai port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://beliefstate.ai/mcp": {
+   "url": "https://beliefstate.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 260,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.augmentev.ai/mcp": {
+   "url": "https://api.augmentev.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 56,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://sifter.finance/mcp": {
+   "url": "https://sifter.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 151,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://balans.finance/mcp": {
+   "url": "https://balans.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 343,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://magenta-courser--korea-local-data-mcp.apify.actor/mcp": {
+   "url": "https://magenta-courser--korea-local-data-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 213,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://magenta-courser--korea-commerce-mcp.apify.actor/mcp": {
+   "url": "https://magenta-courser--korea-commerce-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 216,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://analyticslegends.ai/mcp": {
+   "url": "https://analyticslegends.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 304,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://surfingdog.ai/mcp": {
+   "url": "https://surfingdog.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 212,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://cinve.kevinbravo.com/mcp": {
+   "url": "https://cinve.kevinbravo.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 142,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.ulisten.ai/": {
+   "url": "https://mcp.ulisten.ai/",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 177,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://buzzmark.ai/mcp": {
+   "url": "https://buzzmark.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 346,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.buildandship.ai/mcp": {
+   "url": "https://api.buildandship.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 264,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.anyreach.ai/mcp": {
+   "url": "https://api.anyreach.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to api.anyreach.ai port 443 after 10 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://wafeq.awsel.app/mcp": {
+   "url": "https://wafeq.awsel.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 527,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=bepolabs/shopify-products": {
+   "url": "https://mcp.apify.com?tools=bepolabs/shopify-products",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 194,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.vybe.finance/api/mcp/pay": {
+   "url": "https://www.vybe.finance/api/mcp/pay",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to www.vybe.finance port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://apexrunner.ai/mcp": {
+   "url": "https://apexrunner.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 356,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com?tools=bepolabs/youtube-transcripts": {
+   "url": "https://mcp.apify.com?tools=bepolabs/youtube-transcripts",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 223,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://callmcp.ai/mcp": {
+   "url": "https://callmcp.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 263,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.haven.finance/api/mcp": {
+   "url": "https://app.haven.finance/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 171,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bootkey.ai/mcp": {
+   "url": "https://bootkey.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to bootkey.ai port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://apply.businessloanbroker.ai/mcp": {
+   "url": "https://apply.businessloanbroker.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to apply.businessloanbroker.ai port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.jaryo.org": {
+   "url": "https://mcp.jaryo.org",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 309,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rolev.ai/mcp": {
+   "url": "https://rolev.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to rolev.ai port 443 after 9 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.screenbrowser.com": {
+   "url": "https://mcp.screenbrowser.com",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.screenbrowser.com port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://app.bv7x.ai/api/agents-rh/mcp": {
+   "url": "https://app.bv7x.ai/api/agents-rh/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to app.bv7x.ai port 443 after 11 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://api.alphabazaar.ai/mcp/agent": {
+   "url": "https://api.alphabazaar.ai/mcp/agent",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 103,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://pawsof.london/mcp": {
+   "url": "https://pawsof.london/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 165,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.heed.finance": {
+   "url": "https://mcp.heed.finance",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 1209,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.alphabazaar.ai/mcp": {
+   "url": "https://api.alphabazaar.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 184,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://askadia.ai/mcp": {
+   "url": "https://askadia.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 135,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://thelogfile.com/mcp": {
+   "url": "https://thelogfile.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to thelogfile.com port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://airboxship.ai/mcp-public": {
+   "url": "https://airboxship.ai/mcp-public",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to airboxship.ai port 443 after 5 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.beatra.ai/mcp": {
+   "url": "https://mcp.beatra.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 258,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://souvenir.finance/mcp": {
+   "url": "https://souvenir.finance/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 157,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.startuplist.africa": {
+   "url": "https://mcp.startuplist.africa",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.startuplist.africa port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.thequokkacompany.com/korea": {
+   "url": "https://mcp.thequokkacompany.com/korea",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 118,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://boomlink.ai/api/v1/mcp": {
+   "url": "https://boomlink.ai/api/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 271,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://tools.skaidigital.com/mcp": {
+   "url": "https://tools.skaidigital.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 355,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.admux.ai/mcp": {
+   "url": "https://api.admux.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 624,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.omeufinanceiro.com/mcp": {
+   "url": "https://api.omeufinanceiro.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 471,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.arcangel.ai/api/mcp": {
+   "url": "https://www.arcangel.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 229,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cybermax/youtube-search-scraper&via=mcp-registry": {
+   "url": "https://mcp.apify.com/?tools=cybermax/youtube-search-scraper&via=mcp-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 182,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cybermax/youtube-channel-scraper&via=mcp-registry": {
+   "url": "https://mcp.apify.com/?tools=cybermax/youtube-channel-scraper&via=mcp-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 239,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=cybermax/youtube-video-details&via=mcp-registry": {
+   "url": "https://mcp.apify.com/?tools=cybermax/youtube-video-details&via=mcp-registry",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 237,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://app.atomixi.com/mcp": {
+   "url": "https://app.atomixi.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 507,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.framerfy.ae/mcp": {
+   "url": "https://mcp.framerfy.ae/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 792,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.boltclaw.ai/mcp": {
+   "url": "https://mcp.boltclaw.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 143,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://agimon.ai/api/v1/mcp": {
+   "url": "https://agimon.ai/api/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 595,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.askyouraudience.ai/mcp": {
+   "url": "https://mcp.askyouraudience.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 285,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bounty.brevium.ai/mcp": {
+   "url": "https://bounty.brevium.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 145,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.boltclaw.ai/apps": {
+   "url": "https://mcp.boltclaw.ai/apps",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 134,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.slashml.ai/mcp": {
+   "url": "https://api.slashml.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 55,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.discond.ae/mcp": {
+   "url": "https://mcp.discond.ae/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.discond.ae port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://boltclaw.ai/docs/mcp-server": {
+   "url": "https://boltclaw.ai/docs/mcp-server",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 177,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://atoms.pipavia.com/mcp/database-design-review": {
+   "url": "https://atoms.pipavia.com/mcp/database-design-review",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to atoms.pipavia.com port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://financedatabase.jeroenbouma.com/mcp": {
+   "url": "https://financedatabase.jeroenbouma.com/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 509,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://chainshift-preview.vercel.app/api/order/mcp": {
+   "url": "https://chainshift-preview.vercel.app/api/order/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 171,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://ariadnenexus.com/mcp/cusip-bond-trace-finance": {
+   "url": "https://ariadnenexus.com/mcp/cusip-bond-trace-finance",
+   "status": "AUTH_REQUIRED",
+   "http": 200,
+   "latency_ms": 168,
+   "detail": "sign-in page",
+   "server": ""
+  },
+  "https://akhil-rajesh--shopify-mcp-server.apify.actor/mcp": {
+   "url": "https://akhil-rajesh--shopify-mcp-server.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 204,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://amigurumi.ai/mcp": {
+   "url": "https://amigurumi.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 177,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.ari.ariso.ai/mcp": {
+   "url": "https://mcp.ari.ariso.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 178,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.arcangel.ai/trademark": {
+   "url": "https://mcp.arcangel.ai/trademark",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.arcangel.ai port 443 after 11 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://guruling.com/mcp": {
+   "url": "https://guruling.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to guruling.com port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://prod-api.airpulse.ai/mcp": {
+   "url": "https://prod-api.airpulse.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 1036,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://databasedmcp.com/mcp": {
+   "url": "https://databasedmcp.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 251,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://autotracks.ai/mcp": {
+   "url": "https://autotracks.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 59,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://referencesource.org/mcp/images": {
+   "url": "https://referencesource.org/mcp/images",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to referencesource.org port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/dockerhub/mcp": {
+   "url": "https://gateway.pipeworx.io/dockerhub/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 40,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://gateway.pipeworx.io/shopify/mcp": {
+   "url": "https://gateway.pipeworx.io/shopify/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 42,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://rasareka--shopify-mcp.apify.actor/mcp": {
+   "url": "https://rasareka--shopify-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 207,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://rasareka--finance-mcp.apify.actor/mcp": {
+   "url": "https://rasareka--finance-mcp.apify.actor/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 210,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.tributs.ad/mcp": {
+   "url": "https://mcp.tributs.ad/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 746,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.agenticblue.ai/mcp": {
+   "url": "https://api.agenticblue.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 298,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.bazichart.ai/mcp": {
+   "url": "https://mcp.bazichart.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.bazichart.ai port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.agentgates.ai/api/mcp": {
+   "url": "https://mcp.agentgates.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 168,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://docs.modellix.ai/mcp": {
+   "url": "https://docs.modellix.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 298,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://qoyod.awsel.app/mcp": {
+   "url": "https://qoyod.awsel.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 551,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.affogato.ai/mcp": {
+   "url": "https://api.affogato.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 158,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://daftra.awsel.app/mcp": {
+   "url": "https://daftra.awsel.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 582,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.browserpair.com": {
+   "url": "https://mcp.browserpair.com",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.browserpair.com port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=monkey.d.scraping/youtube-scraper": {
+   "url": "https://mcp.apify.com/?tools=monkey.d.scraping/youtube-scraper",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 201,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.aim-shield.ai/mcp": {
+   "url": "https://www.aim-shield.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to www.aim-shield.ai port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=monkey.d.scraping/shopify-catalog-monitor": {
+   "url": "https://mcp.apify.com/?tools=monkey.d.scraping/shopify-catalog-monitor",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 269,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://basics.aljal.kr/mcp": {
+   "url": "https://basics.aljal.kr/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 357,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://www.almostimpossible.agency/mcp": {
+   "url": "https://www.almostimpossible.agency/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 146,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.fyn.fyi/v1/mcp": {
+   "url": "https://api.fyn.fyi/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 228,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.agent-neo.ai/api/v1/mcp": {
+   "url": "https://api.agent-neo.ai/api/v1/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to api.agent-neo.ai port 443 after 10 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://mcp.fyn.fyi": {
+   "url": "https://mcp.fyn.fyi",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 325,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://app.atomsell.ai/mcp": {
+   "url": "https://app.atomsell.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 654,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bloopo.ai/mcp": {
+   "url": "https://mcp.bloopo.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 271,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.bassethound.ai/mcp": {
+   "url": "https://mcp.bassethound.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.bassethound.ai port 443 after 11 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://api.bugboard.ai/mcp": {
+   "url": "https://api.bugboard.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 503,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.assistable.ai/mcp": {
+   "url": "https://api.assistable.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://youtube-publish.mcp.myagents.click/mcp": {
+   "url": "https://youtube-publish.mcp.myagents.click/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 57,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=dheerajitbhu/shopify-app-store": {
+   "url": "https://mcp.apify.com/?tools=dheerajitbhu/shopify-app-store",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 221,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://tipline.brainy.ae/mcp": {
+   "url": "https://tipline.brainy.ae/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 113,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://bulktranscripts.co/mcp": {
+   "url": "https://bulktranscripts.co/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 295,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://youtube.mcp.myagents.click/mcp": {
+   "url": "https://youtube.mcp.myagents.click/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 129,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://0n3.app/mcp": {
+   "url": "https://0n3.app/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://mcp.buildwithorbit.ai/mcp": {
+   "url": "https://mcp.buildwithorbit.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to mcp.buildwithorbit.ai port 443 after 8 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://backend.janney.ai/mcp": {
+   "url": "https://backend.janney.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to backend.janney.ai port 443 after 7 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://platform.beatview.ai/mcp": {
+   "url": "https://platform.beatview.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 340,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.stratafinance.ai/mcp": {
+   "url": "https://api.stratafinance.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 136,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.alexein.ai/v1/mcp": {
+   "url": "https://api.alexein.ai/v1/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 691,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://aisoulkeeper.com/mcp": {
+   "url": "https://aisoulkeeper.com/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((7) Failed to connect to aisoulkeeper.com port 443 after 6 ms: Could not connect to server)",
+   "server": ""
+  },
+  "https://app.bluebox.ai/v1/mcp": {
+   "url": "https://app.bluebox.ai/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 215,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://buzzsearch.ai/api/mcp": {
+   "url": "https://buzzsearch.ai/api/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 824,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://perfectplaintiff.com/mcp": {
+   "url": "https://perfectplaintiff.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 84,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://baseedgelabs.ai/mcp": {
+   "url": "https://baseedgelabs.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 81,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.mymemory.dev/v1/mcp": {
+   "url": "https://api.mymemory.dev/v1/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 513,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://jnegpslncfegmmuzwpzw.supabase.co/functions/v1/agent-memory": {
+   "url": "https://jnegpslncfegmmuzwpzw.supabase.co/functions/v1/agent-memory",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 295,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.apipod.ai/mcp": {
+   "url": "https://api.apipod.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 93,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.based.loans/mcp": {
+   "url": "https://mcp.based.loans/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 325,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.videodataapi.com/mcp": {
+   "url": "https://api.videodataapi.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 156,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://app.baseedgelabs.ai/mcp": {
+   "url": "https://app.baseedgelabs.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 259,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=datasetworks/shopify-store-products": {
+   "url": "https://mcp.apify.com/?tools=datasetworks/shopify-store-products",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 214,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://odoo.awsel.app/mcp": {
+   "url": "https://odoo.awsel.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 515,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.ballotdata.ai/mcp": {
+   "url": "https://mcp.ballotdata.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 31,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://mcp.acubic.ai/mcp": {
+   "url": "https://mcp.acubic.ai/mcp",
+   "status": "UP",
+   "http": 400,
+   "latency_ms": 746,
+   "detail": "HTTP 400",
+   "server": ""
+  },
+  "https://achurch.ai/mcp": {
+   "url": "https://achurch.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 94,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://erpnext.awsel.app/mcp": {
+   "url": "https://erpnext.awsel.app/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 519,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.partnertax.ai/mcp": {
+   "url": "https://mcp.partnertax.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 331,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=ministrant_ram/shopify-variant-metafields-planner": {
+   "url": "https://mcp.apify.com/?tools=ministrant_ram/shopify-variant-metafields-planner",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 196,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.chironmemory.com/mcp": {
+   "url": "https://api.chironmemory.com/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 234,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://www.adstar.ai/mcp": {
+   "url": "https://www.adstar.ai/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 211,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.agentapigate.ai/mcp": {
+   "url": "https://mcp.agentapigate.ai/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 123,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.videodataapi.com/v1/mcp": {
+   "url": "https://mcp.videodataapi.com/v1/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 358,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://api.brief.finance/mcp": {
+   "url": "https://api.brief.finance/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 259,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://mcp.shopdataapi.com/v1/mcp": {
+   "url": "https://mcp.shopdataapi.com/v1/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 263,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.apify.com/?tools=fxjima/shopify-woocommerce-store-intelligence": {
+   "url": "https://mcp.apify.com/?tools=fxjima/shopify-woocommerce-store-intelligence",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 196,
+   "detail": "HTTP 401",
+   "server": ""
+  },
+  "https://api.shopdataapi.com/mcp": {
+   "url": "https://api.shopdataapi.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 294,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.userintuition.ai/mcp": {
+   "url": "https://mcp.userintuition.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 184,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.b2bprofileapi.com/mcp": {
+   "url": "https://api.b2bprofileapi.com/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 291,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://mcp.b2bprofileapi.com/v1/mcp": {
+   "url": "https://mcp.b2bprofileapi.com/v1/mcp",
+   "status": "UP",
+   "http": 200,
+   "latency_ms": 295,
+   "detail": "HTTP 200",
+   "server": ""
+  },
+  "https://eukollab.ai/a/@eukreate-market-research/mcp": {
+   "url": "https://eukollab.ai/a/@eukreate-market-research/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 161,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://legadofinance.es/mcp": {
+   "url": "https://legadofinance.es/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 180,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://13f.ai/api/mcp": {
+   "url": "https://13f.ai/api/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 855,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://agenticcart.ai/mcp": {
+   "url": "https://agenticcart.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 569,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://api.livecore.ai/api/v1/misc/mcp": {
+   "url": "https://api.livecore.ai/api/v1/misc/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 992,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://property.bluebed.ai/mcp": {
+   "url": "https://property.bluebed.ai/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://app.annsa.ai/mcp": {
+   "url": "https://app.annsa.ai/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 2940,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://cleanmydatabase.com/mcp": {
+   "url": "https://cleanmydatabase.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 729,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://ukdatabases.com/mcp": {
+   "url": "https://ukdatabases.com/mcp",
+   "status": "UP",
+   "http": 405,
+   "latency_ms": 800,
+   "detail": "HTTP 405",
+   "server": ""
+  },
+  "https://service.agilex.ai/agilex-docs/mcp": {
+   "url": "https://service.agilex.ai/agilex-docs/mcp",
+   "status": "DOWN",
+   "http": null,
+   "latency_ms": null,
+   "detail": "no response ((28) Operation timed out after 6002 milliseconds with 0 bytes received)",
+   "server": ""
+  },
+  "https://korea-data-mcp.mcpize.run/mcp": {
+   "url": "https://korea-data-mcp.mcpize.run/mcp",
+   "status": "AUTH_REQUIRED",
+   "http": 401,
+   "latency_ms": 672,
+   "detail": "HTTP 401",
+   "server": ""
+  }
+ }
+}
