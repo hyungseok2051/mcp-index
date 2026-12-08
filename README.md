@@ -6,8 +6,9 @@ GitHub activity and per-client install snippets.
 
 - **$0 to run.** No database, no server, no paid API. Python 3.12 standard library + `curl` at build
   time; plain HTML/CSS/JS at runtime.
-- **Working pages:** home with instant search, 900+ server pages, 18 category pages, 10 collections,
-  8 client setup guides, 40 comparisons, 6 guides, split sitemap, RSS feed.
+- **Working pages:** home with instant search, 900+ server pages, category pages, 10 collections,
+  8 client setup guides, 14 comparisons, 31 long-form guides and reviews, a client-side
+  **config builder & validator**, split sitemap, RSS feed.
 - **Honest by construction:** a listing is not an endorsement; the status badge carries the timestamp
   of the check it came from; thin or stale entries are `noindex` and kept out of the sitemap.
 
@@ -16,7 +17,9 @@ GitHub activity and per-client install snippets.
 ```
 site/
   config.json                 site name, base URL, repo link (edit this first)
-  assets/style.css, app.js    the entire front end (~13 KB + 5 KB)
+  assets/style.css, app.js    the entire front end (~16 KB + 8 KB)
+  assets/tool.js              config builder & validator (client-side only, no network)
+  ads.txt.template            comments-only ads.txt template (build.py copies it to dist/ads.txt)
   data/servers.json           normalized registry snapshot (committed)
   data/probe.json             last probe results, per URL (committed)
   data/github.json            cached repo metadata (committed)
@@ -26,6 +29,8 @@ site/
   scripts/probe.py            GET every remote endpoint -> data/probe.json
   scripts/build.py            data -> dist/
   scripts/check.py            post-build verification
+  scripts/content.py          client copy, category blurbs, the original six guides
+  scripts/guides_extra.py     the 25 long-form guides and reviews
   .github/workflows/refresh.yml   weekly ingest + probe + build + deploy
   dist/                       generated site (regenerate any time)
 ```
@@ -116,9 +121,25 @@ reachable for humans and are excluded from `sitemap.xml`.
   links on `/submit/` and `/privacy/`.
 - Replace the operator note in `data/curated.json` / `/about/` if you do not want your own server
   listed.
-- The design doc's monetisation step (AdSense, paid verified/featured slots) is **not** wired in;
-  `/submit/` describes the model without charging anything. Add AdSense only after the site has
-  30–50 indexed pages and a month of operation, and keep the status badge unsellable.
+- `/ads.txt` is generated as a comments-only template. AdSense reads ads.txt from the **domain root**,
+  so a project site at `/<repo>/` also needs the same line served at `https://<user>.github.io/ads.txt`.
+
+## AdSense readiness
+
+- **Content:** 31 editorial guides and reviews (25 added for depth), all original prose, 460–790 words
+  each, in `scripts/guides_extra.py`; plus the config builder page, which carries ~700 words of
+  explanatory copy around the tool.
+- **Tool:** `/tools/config-builder/` validates and generates `claude_desktop_config.json`,
+  `.mcp.json`, `.cursor/mcp.json`, `.vscode/mcp.json`, Windsurf and Cline configs. 100%
+  client-side JavaScript, no fetch, no analytics; checked in `scripts/_test_tool.py` and
+  `scripts/_test_tool_dom.py`.
+- **Policy pages:** `/about`, `/methodology`, `/privacy`, `/terms`, `/submit` (contact + how listings
+  work), all linked from the footer and present in the sitemap.
+- **`noindex, follow` on every thin or filter page:** server pages that fail the indexing gate, the
+  full table (`/servers/`), `/new/`, `/compare/`, category pages under 12 servers and collections under
+  8 members. Those pages stay reachable for humans but out of the index and out of the sitemap.
+- **Advertising disclosure** is written into `/privacy` and `/terms` (Google AdSense cookies, opt-out
+  link) so the policy text does not have to be rewritten after approval.
 
 ## Known limits
 

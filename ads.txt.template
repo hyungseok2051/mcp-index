@@ -1,0 +1,17 @@
+# ads.txt — Authorized Digital Sellers
+#
+# Template shipped with MCP Index. Nothing is authorised to sell inventory here yet, which is why every
+# line below is a comment: a file with only comments is valid and means "no authorised sellers
+# declared".
+#
+# When AdSense approves this site:
+#   1. copy the publisher id from AdSense → Account → Account information (ca-pub-XXXXXXXXXXXXXXXX)
+#   2. uncomment the google.com line and replace PUBLISHER_ID with it
+#   3. rebuild (python3 scripts/build.py) and deploy
+#
+# NOTE: ads.txt is read from the ROOT of the domain, not from a subdirectory. This site is served from
+# https://hyungseok2051.github.io/mcp-index/, so this file is a ready template but only takes effect
+# once the same line is served at https://hyungseok2051.github.io/ads.txt — i.e. copied to the root of
+# the hyungseok2051.github.io repository (or merged into the ads.txt already there).
+#
+# google.com, PUBLISHER_ID, DIRECT, f08c47fec0942fa0
