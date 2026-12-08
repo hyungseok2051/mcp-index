@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T02:40:13+00:00",
+ "generated_at": "2026-12-08T07:48:34+00:00",
  "source": "registry.modelcontextprotocol.io/v0/servers",
  "fetched_entries": 1743,
  "unique_servers": 900,
@@ -47,7 +47,7 @@
      "short-description"
     ]
    },
-   "age_days": 454.505142037176
+   "age_days": 454.71926495253473
   },
   {
    "id": "ai-waystation/postgres",
@@ -92,7 +92,7 @@
      "short-description"
     ]
    },
-   "age_days": 454.4958836823611
+   "age_days": 454.7100066073958
   },
   {
    "id": "ai-waystation/supabase",
@@ -137,7 +137,7 @@
      "short-description"
     ]
    },
-   "age_days": 454.4958757861342
+   "age_days": 454.7099985960532
   },
   {
    "id": "ai-alpic-test/test-mcp-server",
@@ -176,7 +176,7 @@
      "short-description"
     ]
    },
-   "age_days": 453.52952015650465
+   "age_days": 453.74364322892364
   },
   {
    "id": "ai-smithery/arjunkmrm-perplexity-search",
@@ -217,7 +217,7 @@
      "short-description"
     ]
    },
-   "age_days": 453.5283231268287
+   "age_days": 453.74244596859955
   },
   {
    "id": "ai-smithery/smithery-ai-github",
@@ -256,7 +256,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 453.34584367053236
+   "age_days": 453.55996667122685
   },
   {
    "id": "ai-smithery/smithery-notion",
@@ -295,7 +295,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 453.3425288849074
+   "age_days": 453.55665181624994
   },
   {
    "id": "ai-smithery/smithery-ai-slack",
@@ -334,7 +334,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 453.23862499739585
+   "age_days": 453.4527479133218
   },
   {
    "id": "ai-smithery/hint-services-obsidian-github-mcp",
@@ -373,7 +373,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 449.4719612487384
+   "age_days": 449.68608425142367
   },
   {
    "id": "ai-smithery/neverinfamous-memory-journal-mcp",
@@ -412,7 +412,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 448.9589348685301
+   "age_days": 449.17305770045135
   },
   {
    "id": "ai-smithery/imronai-mcp-server-browserbase",
@@ -451,7 +451,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 447.85741209136575
+   "age_days": 448.0715349737384
   },
   {
    "id": "ai-smithery/pinion05-supabase-mcp-lite",
@@ -492,7 +492,7 @@
      "short-description"
     ]
    },
-   "age_days": 446.71781787797454
+   "age_days": 446.9319406880208
   },
   {
    "id": "ai-smithery/adamamer20-paper-search-mcp-openai",
@@ -531,7 +531,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 445.6796076418981
+   "age_days": 445.8937304840856
   },
   {
    "id": "ai-smithery/mistersandfr-supabase-mcp-selfhosted",
@@ -570,7 +570,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 445.4987001343172
+   "age_days": 445.712822944537
   },
   {
    "id": "ai-smithery/jjlabsio-korea-stock-mcp",
@@ -610,7 +610,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 444.7350096445718
+   "age_days": 444.949132554375
   },
   {
    "id": "ai-smithery/hollaugo-financial-research-mcp-server",
@@ -649,7 +649,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 434.4050841657408
+   "age_days": 434.61920700712966
   },
   {
    "id": "ai-smithery/arjunkmrm-brave-search-mcp-server",
@@ -689,7 +689,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 431.8335122468055
+   "age_days": 432.0476350887616
   },
   {
    "id": "ai-smithery/kirbah-mcp-youtube",
@@ -728,7 +728,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 429.4223972230208
+   "age_days": 429.63652002714116
   },
   {
    "id": "ai-smithery/saidsef-mcp-github-pr-issue-analyser",
@@ -767,7 +767,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 428.4875570080903
+   "age_days": 428.7016800096643
   },
   {
    "id": "com-figma-mcp/mcp",
@@ -805,7 +805,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 417.3745009886227
+   "age_days": 417.58862392634256
   },
   {
    "id": "ai-smithery/browserbasehq-mcp-browserbase",
@@ -844,7 +844,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 417.2006638621875
+   "age_days": 417.4147867443519
   },
   {
    "id": "finance-double-agent4/knowledge-base",
@@ -881,7 +881,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 416.3807757262037
+   "age_days": 416.5948985810532
   },
   {
    "id": "com-stripe/mcp",
@@ -921,7 +921,7 @@
      "generic-title"
     ]
    },
-   "age_days": 405.19022448105324
+   "age_days": 405.4043472891203
   },
   {
    "id": "io-github-teamdev-ip/jxbrowser-mcp",
@@ -961,7 +961,7 @@
      "short-description"
     ]
    },
-   "age_days": 343.46898900775466
+   "age_days": 343.68311187875
   },
   {
    "id": "ai-gossiper/shopify-admin-mcp",
@@ -1010,7 +1010,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 335.34689495550924
+   "age_days": 335.56101774166666
   },
   {
    "id": "ai-parallel/search-mcp",
@@ -1049,7 +1049,7 @@
      "short-description"
     ]
    },
-   "age_days": 332.64206187856485
+   "age_days": 332.8561847225463
   },
   {
    "id": "ai-com-mcp/skills-search",
@@ -1086,7 +1086,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 306.57886591657405
+   "age_days": 306.7929887650578
   },
   {
    "id": "ai-auteng/mcp",
@@ -1122,7 +1122,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 304.390171860706
+   "age_days": 304.6042949143171
   },
   {
    "id": "com-saasbrowser/saas-browser",
@@ -1159,7 +1159,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 293.89228843583334
+   "age_days": 294.10641131534726
   },
   {
    "id": "ai-anzenna/anzenna",
@@ -1198,7 +1198,7 @@
      "short-description"
     ]
    },
-   "age_days": 289.1154861321528
+   "age_days": 289.32960919967593
   },
   {
    "id": "io-github-0xdirectping/escrow",
@@ -1234,7 +1234,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 286.18111977569447
+   "age_days": 286.39524273032407
   },
   {
    "id": "ai-adadvisor/mcp-server",
@@ -1275,7 +1275,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 282.56274937346063
+   "age_days": 282.77687248068287
   },
   {
    "id": "ai-bezal/local-commerce",
@@ -1313,7 +1313,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 280.04995802607635
+   "age_days": 280.2640810662269
   },
   {
    "id": "io-github-songt-50/korean-agriculture-mcp",
@@ -1351,7 +1351,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 274.1148639882639
+   "age_days": 274.3289868918866
   },
   {
    "id": "io-github-songt-50/korean-stock-mcp",
@@ -1390,7 +1390,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 274.1147908078472
+   "age_days": 274.32891371061345
   },
   {
    "id": "io-github-songt-50/korean-news-mcp",
@@ -1429,7 +1429,7 @@
      "short-description"
     ]
    },
-   "age_days": 274.11384712069446
+   "age_days": 274.32797002376157
   },
   {
    "id": "io-github-songt-50/korean-public-data-mcp",
@@ -1470,7 +1470,7 @@
      "short-description"
     ]
    },
-   "age_days": 274.11377671074075
+   "age_days": 274.327899613669
   },
   {
    "id": "ai-aarna/atars-mcp",
@@ -1506,7 +1506,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 272.64600257572914
+   "age_days": 272.86012568341437
   },
   {
    "id": "io-analyticlabs/zeus-memory",
@@ -1545,7 +1545,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 263.1063085252662
+   "age_days": 263.3204313452199
   },
   {
    "id": "ai-adramp/google-ads",
@@ -1586,7 +1586,7 @@
      "short-description"
     ]
    },
-   "age_days": 262.64139965460646
+   "age_days": 262.85552275951386
   },
   {
    "id": "ai-agentrapay/agentra",
@@ -1622,7 +1622,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 260.35007134256944
+   "age_days": 260.56419442846067
   },
   {
    "id": "com-nursinghomedatabase/mcp",
@@ -1660,7 +1660,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 258.25958810381945
+   "age_days": 258.4737109935995
   },
   {
    "id": "io-github-alexanderlawson17/revettr-mcp",
@@ -1709,7 +1709,7 @@
      "short-description"
     ]
    },
-   "age_days": 253.2792923619097
+   "age_days": 253.4934151270139
   },
   {
    "id": "io-github-maryadawson-code/openclaw-finops",
@@ -1750,7 +1750,7 @@
      "short-description"
     ]
    },
-   "age_days": 251.41558049527777
+   "age_days": 251.62970325501158
   },
   {
    "id": "io-github-maryadawson-code/integritypulse",
@@ -1791,7 +1791,7 @@
      "short-description"
     ]
    },
-   "age_days": 251.1985403390972
+   "age_days": 251.41266309900465
   },
   {
    "id": "ai-agentic-news/mcp",
@@ -1829,7 +1829,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 245.33703943276618
+   "age_days": 245.5511625223264
   },
   {
    "id": "dev-aic0rt3x-memory/mcp",
@@ -1867,7 +1867,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 242.45267226278938
+   "age_days": 242.66679508567128
   },
   {
    "id": "io-github-jason2016/clawshow-mcp-server",
@@ -1906,7 +1906,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 242.30650712373844
+   "age_days": 242.52062988417822
   },
   {
    "id": "ai-adweave/meta-ads-mcp",
@@ -1946,7 +1946,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 241.41199135421297
+   "age_days": 241.62611445748843
   },
   {
    "id": "ai-artidrop/artidrop",
@@ -1982,7 +1982,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 234.94360044479168
+   "age_days": 235.15772350606483
   },
   {
    "id": "ai-anomalyarmor/armor-mcp",
@@ -2028,7 +2028,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 234.07542187236112
+   "age_days": 234.28954494076388
   },
   {
    "id": "ai-byteray/byteray-mcp",
@@ -2064,7 +2064,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 232.93129450184026
+   "age_days": 233.145417516794
   },
   {
    "id": "com-googleapis-memorystore/mcp",
@@ -2103,7 +2103,7 @@
      "generic-title"
     ]
    },
-   "age_days": 232.25413584793984
+   "age_days": 232.46825867488425
   },
   {
    "id": "ac-tandem/docs-mcp",
@@ -2140,7 +2140,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 229.23170458379627
+   "age_days": 229.44582770376155
   },
   {
    "id": "ai-bringyour/bringyour",
@@ -2178,7 +2178,7 @@
      "short-description"
     ]
    },
-   "age_days": 227.76702202055557
+   "age_days": 227.98114504570603
   },
   {
    "id": "ai-nothumansearch/search",
@@ -2214,7 +2214,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 224.0762296537847
+   "age_days": 224.2903524980671
   },
   {
    "id": "ai-bankee/inferventis-mcp",
@@ -2254,7 +2254,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 223.71936240649305
+   "age_days": 223.93348545107636
   },
   {
    "id": "ai-baselight/baselight",
@@ -2293,7 +2293,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 221.46315916221062
+   "age_days": 221.6772822057639
   },
   {
    "id": "ai-buyersense/buyersense",
@@ -2332,7 +2332,7 @@
      "short-description"
     ]
    },
-   "age_days": 218.70181747112267
+   "age_days": 218.91594049278936
   },
   {
    "id": "io-github-0580iris-lang/x711-gas-station",
@@ -2369,7 +2369,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 216.4812962341898
+   "age_days": 216.69541921592594
   },
   {
    "id": "ai-agenticshelf/mcp",
@@ -2406,7 +2406,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 215.42774118768517
+   "age_days": 215.6418642758796
   },
   {
    "id": "ai-agentdm/agentdm",
@@ -2444,7 +2444,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 212.01940836149308
+   "age_days": 212.2335314517477
   },
   {
    "id": "finance-shibui/data",
@@ -2481,7 +2481,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 209.55587980925924
+   "age_days": 209.7700026620486
   },
   {
    "id": "ai-agenticshelf/graffeo",
@@ -2517,7 +2517,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 207.25008505649305
+   "age_days": 207.46420814484952
   },
   {
    "id": "io-github-lazymac2x/govdata-korea",
@@ -2557,7 +2557,7 @@
      "short-description"
     ]
    },
-   "age_days": 205.61134641814814
+   "age_days": 205.8254693145602
   },
   {
    "id": "ai-autorfp/mcp",
@@ -2594,7 +2594,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 204.06323551255787
+   "age_days": 204.2773585641088
   },
   {
    "id": "com-clauxel-browserspendguard/browserspendguard-mcp",
@@ -2635,7 +2635,7 @@
      "short-description"
     ]
    },
-   "age_days": 202.95876112396994
+   "age_days": 203.17288400407406
   },
   {
    "id": "ai-boolsai/scan",
@@ -2671,7 +2671,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 202.54836870817132
+   "age_days": 202.76249173878472
   },
   {
    "id": "ai-boolsai/directory",
@@ -2708,7 +2708,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 202.5483605584375
+   "age_days": 202.76248358940973
   },
   {
    "id": "ai-boolsai/grep",
@@ -2744,7 +2744,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 202.5483517862384
+   "age_days": 202.76247481703703
   },
   {
    "id": "ai-boolsai/signals",
@@ -2780,7 +2780,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 202.5483436817477
+   "age_days": 202.7624667121875
   },
   {
    "id": "ai-agenticterminal/directory",
@@ -2818,7 +2818,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 202.4744444083449
+   "age_days": 202.688567496169
   },
   {
    "id": "com-clauxel-playwrightselectorguard/playwrightselectorguard-mcp",
@@ -2859,7 +2859,7 @@
      "short-description"
     ]
    },
-   "age_days": 202.33077725025464
+   "age_days": 202.54490016918982
   },
   {
    "id": "ai-calendarmcp/server",
@@ -2899,7 +2899,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 201.81330466953705
+   "age_days": 202.02742767929396
   },
   {
    "id": "com-clauxel-agentmemorymcp/agentmemorymcp-mcp",
@@ -2937,7 +2937,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 200.8427582114699
+   "age_days": 201.05688103953705
   },
   {
    "id": "ai-constellationfinance/constellation-finance-mcp",
@@ -2974,7 +2974,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 199.3431866504051
+   "age_days": 199.55730951474536
   },
   {
    "id": "com-youtubestudiomcp/youtube-studio",
@@ -3012,7 +3012,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 197.2894538195602
+   "age_days": 197.5035766135648
   },
   {
    "id": "ai-roopslaw/legalsearch",
@@ -3051,7 +3051,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 196.81187675858797
+   "age_days": 197.02599960178242
   },
   {
    "id": "com-clauxel-byterovermemory/byterovermemory-mcp",
@@ -3089,7 +3089,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 196.73853111574073
+   "age_days": 196.95265394363426
   },
   {
    "id": "com-clauxel-autobrowserapproval/autobrowserapproval-mcp",
@@ -3128,7 +3128,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 196.73748619973378
+   "age_days": 196.95160907997686
   },
   {
    "id": "ai-delega/aws-pricing-calculator",
@@ -3166,7 +3166,7 @@
      "short-description"
     ]
    },
-   "age_days": 196.41514852649303
+   "age_days": 196.6292712955787
   },
   {
    "id": "ai-butlerbrain/mcp",
@@ -3204,7 +3204,7 @@
      "generic-title"
     ]
    },
-   "age_days": 195.8383213477778
+   "age_days": 196.05244436969906
   },
   {
    "id": "io-github-evozim/aws-builder",
@@ -3245,7 +3245,7 @@
      "short-description"
     ]
    },
-   "age_days": 193.4276705111111
+   "age_days": 193.64179327548612
   },
   {
    "id": "ai-law/lawyer-search",
@@ -3290,7 +3290,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 192.43562355048613
+   "age_days": 192.64974639555555
   },
   {
    "id": "io-github-0xaxiom/axiom-agentic-tools",
@@ -3326,7 +3326,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 191.09021363953704
+   "age_days": 191.30433660578703
   },
   {
    "id": "ai-trycanonical/company-search",
@@ -3362,7 +3362,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.82589122931714
+   "age_days": 189.04001406917826
   },
   {
    "id": "io-github-mikerawsonnz/auth-token-service",
@@ -3401,7 +3401,7 @@
      "short-description"
     ]
    },
-   "age_days": 188.7629415816088
+   "age_days": 188.97706434100695
   },
   {
    "id": "io-github-mikerawsonnz/structured-output-agent",
@@ -3439,7 +3439,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.7626491188773
+   "age_days": 188.97677187679398
   },
   {
    "id": "io-github-mikerawsonnz/traced-llm-proxy",
@@ -3477,7 +3477,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.76264409831018
+   "age_days": 188.97676685604168
   },
   {
    "id": "io-github-mikerawsonnz/authenticated-multi-llm-agent",
@@ -3515,7 +3515,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.76263865475693
+   "age_days": 188.97676141364585
   },
   {
    "id": "io-github-mikerawsonnz/llm-orchestration-agent",
@@ -3553,7 +3553,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.76263373090276
+   "age_days": 188.97675648900463
   },
   {
    "id": "io-github-mikerawsonnz/llm-observability-orchestration",
@@ -3592,7 +3592,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.7626283455903
+   "age_days": 188.97675110395835
   },
   {
    "id": "io-github-mikerawsonnz/authenticated-llm-agent",
@@ -3630,7 +3630,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.76262327440972
+   "age_days": 188.97674603371527
   },
   {
    "id": "io-github-mikerawsonnz/authenticated-mcp-agent",
@@ -3668,7 +3668,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.7626184461111
+   "age_days": 188.97674120517362
   },
   {
    "id": "io-github-mikerawsonnz/gosce-portfolio-router",
@@ -3706,7 +3706,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.76261354158567
+   "age_days": 188.9767363003125
   },
   {
    "id": "ai-bittlebits/bittlebits",
@@ -3744,7 +3744,7 @@
      "short-description"
     ]
    },
-   "age_days": 188.42734526989582
+   "age_days": 188.6414683083449
   },
   {
    "id": "io-github-unbearabledev/docker-compose-audit",
@@ -3784,7 +3784,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.34318585405092
+   "age_days": 188.55730866910878
   },
   {
    "id": "io-github-unbearabledev/dockerfile-audit",
@@ -3824,7 +3824,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 188.34274035989583
+   "age_days": 188.5568631746875
   },
   {
    "id": "ai-bunzee/bunzee",
@@ -3861,7 +3861,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 186.05224828346064
+   "age_days": 186.26637130619213
   },
   {
    "id": "io-github-dizzyvinci/shopify-catalog-monitor",
@@ -3898,7 +3898,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 185.56993924427084
+   "age_days": 185.78406202175927
   },
   {
    "id": "ai-calfeed/calfeed",
@@ -3937,7 +3937,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 185.31928013226852
+   "age_days": 185.53340314116898
   },
   {
    "id": "com-gnosismemory/memory",
@@ -3973,7 +3973,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 181.261975313044
+   "age_days": 181.47609814047453
   },
   {
    "id": "ai-auralogs/auralogs",
@@ -4011,7 +4011,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 180.87226142601853
+   "age_days": 181.08638448003472
   },
   {
    "id": "com-heirmos/memory",
@@ -4049,7 +4049,7 @@
      "short-description"
     ]
    },
-   "age_days": 180.74104364565972
+   "age_days": 180.95516647219907
   },
   {
    "id": "io-github-whdrnr2583-cmd/koreanpulse",
@@ -4086,7 +4086,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 180.54996450225696
+   "age_days": 180.7640873963889
   },
   {
    "id": "ai-aient/mcp",
@@ -4124,7 +4124,7 @@
      "generic-title"
     ]
    },
-   "age_days": 179.66658930497687
+   "age_days": 179.88071238375
   },
   {
    "id": "ai-alphacreek/alphacreek-mcp",
@@ -4163,7 +4163,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 178.56875660670138
+   "age_days": 178.78287967971065
   },
   {
    "id": "gg-var/naming-memory",
@@ -4206,7 +4206,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 178.2720988726736
+   "age_days": 178.48622169354167
   },
   {
    "id": "ai-groundroute/web-search",
@@ -4243,7 +4243,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 176.31373233212963
+   "age_days": 176.5278551784722
   },
   {
    "id": "ai-airshelf/catalog",
@@ -4279,7 +4279,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 174.7139060766435
+   "age_days": 174.92802915373844
   },
   {
    "id": "com-mcpbundles/remote-browser",
@@ -4320,7 +4320,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 174.42848927668982
+   "age_days": 174.64261215649307
   },
   {
    "id": "ai-agentberg/agentberg",
@@ -4357,7 +4357,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 173.03513587677085
+   "age_days": 173.24925896770833
   },
   {
    "id": "ai-ambix/ambix",
@@ -4394,7 +4394,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 172.62477403266203
+   "age_days": 172.83889710375
   },
   {
    "id": "ai-byteask/embedded-docs",
@@ -4431,7 +4431,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 171.5711829679514
+   "age_days": 171.78530598337963
   },
   {
    "id": "ai-buron/buron",
@@ -4470,7 +4470,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 171.1807550622338
+   "age_days": 171.3948780846528
   },
   {
    "id": "io-github-0xsardius/solenrich",
@@ -4506,7 +4506,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 163.10669592515046
+   "age_days": 163.32081888688657
   },
   {
    "id": "app-dealermax/public-search",
@@ -4542,7 +4542,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 162.54800159916667
+   "age_days": 162.7621244363426
   },
   {
    "id": "ai-atdev/supershopping",
@@ -4581,7 +4581,7 @@
      "short-description"
     ]
    },
-   "age_days": 161.87726147925926
+   "age_days": 162.091384536875
   },
   {
    "id": "ai-blast-radius/blast-radius",
@@ -4619,7 +4619,7 @@
      "short-description"
     ]
    },
-   "age_days": 160.44446316519677
+   "age_days": 160.6585862031366
   },
   {
    "id": "ai-findip/patent-search",
@@ -4655,7 +4655,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 159.9934820967824
+   "age_days": 160.20760494483795
   },
   {
    "id": "ai-axonagentic/neuroautomata",
@@ -4692,7 +4692,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 159.32347324711805
+   "age_days": 159.5375962957986
   },
   {
    "id": "io-github-prometheusagency/shopify-app-store-scraper",
@@ -4733,7 +4733,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 158.85417410211807
+   "age_days": 159.06829688303242
   },
   {
    "id": "ai-agenticshelf/puroair",
@@ -4769,7 +4769,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 158.41158836697915
+   "age_days": 158.62571145502315
   },
   {
    "id": "ai-biddeed/biddeed-mcp",
@@ -4807,7 +4807,7 @@
      "short-description"
     ]
    },
-   "age_days": 157.56922546009258
+   "age_days": 157.78334849974536
   },
   {
    "id": "ai-benroberts/b4-index",
@@ -4845,7 +4845,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 157.11636006476851
+   "age_days": 157.33048310560184
   },
   {
    "id": "io-github-minjikim89/korean-saju-calculator",
@@ -4882,7 +4882,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 156.52327393702546
+   "age_days": 156.73739683302082
   },
   {
    "id": "com-youtubetranscriptdownload/transcripts",
@@ -4921,7 +4921,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 155.80027509445603
+   "age_days": 156.01439788814815
   },
   {
    "id": "ai-biel/biel-ai",
@@ -4964,7 +4964,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 155.46099096950232
+   "age_days": 155.67511400885417
   },
   {
    "id": "com-stagenth/browser",
@@ -5004,7 +5004,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 155.45234542369212
+   "age_days": 155.6664683023264
   },
   {
    "id": "com-stagenth/memory-kit",
@@ -5043,7 +5043,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 155.45225161618055
+   "age_days": 155.66637444018517
   },
   {
    "id": "io-github-kimnchai/korea-flight-mcp",
@@ -5080,7 +5080,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 155.16212614925925
+   "age_days": 155.3762490487153
   },
   {
    "id": "com-borisinc/memory",
@@ -5116,7 +5116,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 154.50891806324074
+   "age_days": 154.72304089127314
   },
   {
    "id": "ai-arpi/arpi-mcp",
@@ -5152,7 +5152,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 152.91539422758103
+   "age_days": 153.12951728944444
   },
   {
    "id": "ai-betterpost/server",
@@ -5188,7 +5188,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 152.5358897117361
+   "age_days": 152.75001275219907
   },
   {
    "id": "app-wishpool/korea-payments-mcp",
@@ -5226,7 +5226,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 152.48604372106482
+   "age_days": 152.70016662965278
   },
   {
    "id": "ai-basethread/basethread",
@@ -5262,7 +5262,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 152.36286292127315
+   "age_days": 152.57698596457178
   },
   {
    "id": "ag-hood/name-service",
@@ -5298,7 +5298,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 150.9042494295023
+   "age_days": 151.1183725421991
   },
   {
    "id": "app-wishpool/korea-invoice-mcp",
@@ -5336,7 +5336,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 150.77390320341433
+   "age_days": 150.98802611221066
   },
   {
    "id": "ai-backengine/backengine-mcp",
@@ -5373,7 +5373,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 150.69181846201388
+   "age_days": 150.90594150776622
   },
   {
    "id": "ai-openhelm/deep-research",
@@ -5411,7 +5411,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 149.30993416314814
+   "age_days": 149.52405700726854
   },
   {
    "id": "com-humaux/memory",
@@ -5448,7 +5448,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 148.6444254473264
+   "age_days": 148.85854827369215
   },
   {
    "id": "ai-argushq/enforcement-database",
@@ -5485,7 +5485,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 148.25545587302085
+   "age_days": 148.4695789360301
   },
   {
    "id": "ai-appdeploy/deploy-app",
@@ -5522,7 +5522,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 147.5912875523611
+   "age_days": 147.80541061813656
   },
   {
    "id": "ai-ai-portal/ai-portal",
@@ -5559,7 +5559,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 147.48108427180554
+   "age_days": 147.69520735105326
   },
   {
    "id": "ai-beatbandit/beatbandit",
@@ -5595,7 +5595,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 147.44821090226853
+   "age_days": 147.662333945
   },
   {
    "id": "ai-searchshop-www/la-luer",
@@ -5631,7 +5631,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 144.71102946313655
+   "age_days": 144.92515230571757
   },
   {
    "id": "ai-searchshop/apostleman",
@@ -5667,7 +5667,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 144.6809518992014
+   "age_days": 144.8950747416088
   },
   {
    "id": "io-github-shreyas-profile/browser-mcp",
@@ -5707,7 +5707,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 144.38063003846065
+   "age_days": 144.59475290996528
   },
   {
    "id": "ai-adside/adside",
@@ -5745,7 +5745,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 144.2857133699537
+   "age_days": 144.49983647456017
   },
   {
    "id": "io-agentage/memory",
@@ -5781,7 +5781,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 144.13706605266205
+   "age_days": 144.35118887297455
   },
   {
    "id": "ai-workingmemory/memory",
@@ -5817,7 +5817,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 143.7535182492014
+   "age_days": 143.96764108019676
   },
   {
    "id": "com-zoninga/finance",
@@ -5853,7 +5853,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 142.9863406352662
+   "age_days": 143.20046349266204
   },
   {
    "id": "ai-ai-akari/one-minute-akari",
@@ -5889,7 +5889,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 142.94358905780092
+   "age_days": 143.15771213734953
   },
   {
    "id": "ai-atlasverified/atlas-mcp",
@@ -5925,7 +5925,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 139.12291797613426
+   "age_days": 139.33704103311342
   },
   {
    "id": "ai-livingmeta/ai-in-research",
@@ -5961,7 +5961,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 138.7899975784954
+   "age_days": 139.00412042334492
   },
   {
    "id": "ai-ai-akari/agent-trust-receipt",
@@ -5999,7 +5999,7 @@
      "short-description"
     ]
    },
-   "age_days": 136.2857169312963
+   "age_days": 136.49984001101853
   },
   {
    "id": "ai-boundaryai/boundaryai",
@@ -6038,7 +6038,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 135.42936606032407
+   "age_days": 135.64348908777777
   },
   {
    "id": "ai-augworlds/travel-world",
@@ -6075,7 +6075,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 133.9245227978125
+   "age_days": 134.1386458521412
   },
   {
    "id": "ac-inference-sh/mcp",
@@ -6113,7 +6113,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 133.66345388950234
+   "age_days": 133.8775770109259
   },
   {
    "id": "ai-agenticaffiliate/affiliate-networks-mcp",
@@ -6158,7 +6158,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 131.80138166372686
+   "age_days": 132.01550475311342
   },
   {
    "id": "io-github-0xbeny/xdc-ai",
@@ -6195,7 +6195,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 131.61966677796295
+   "age_days": 131.83378973563657
   },
   {
    "id": "ai-cabrini/market-data",
@@ -6232,7 +6232,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 131.39402929363425
+   "age_days": 131.60815230754628
   },
   {
    "id": "com-worldku/memory",
@@ -6270,7 +6270,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 130.84902474434028
+   "age_days": 131.0631475675463
   },
   {
    "id": "com-memoryplugin/memory",
@@ -6312,7 +6312,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 130.33471070435183
+   "age_days": 130.54883353003473
   },
   {
    "id": "com-leapmemory/memory",
@@ -6348,7 +6348,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 130.2396142371759
+   "age_days": 130.45373706329863
   },
   {
    "id": "com-dapdip/youtube-growth",
@@ -6385,7 +6385,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 129.14727365282408
+   "age_days": 129.36139645349536
   },
   {
    "id": "ai-ai-advisors/mcp",
@@ -6423,7 +6423,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 127.34649556186343
+   "age_days": 127.56061864175926
   },
   {
    "id": "com-fininfostation/tw-finance",
@@ -6460,7 +6460,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 126.74819737377315
+   "age_days": 126.96232023488426
   },
   {
    "id": "com-empresskorea/kbeauty-agent-commons",
@@ -6497,7 +6497,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 126.19448798880788
+   "age_days": 126.4086108963889
   },
   {
    "id": "ai-agentlookups/overassessed",
@@ -6533,7 +6533,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 125.05148373585646
+   "age_days": 125.26560682285879
   },
   {
    "id": "ai-aivonic/mcp",
@@ -6571,7 +6571,7 @@
      "generic-title"
     ]
    },
-   "age_days": 124.52265154770834
+   "age_days": 124.73677462333333
   },
   {
    "id": "ai-arketo/arketo",
@@ -6610,7 +6610,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 124.48398084582176
+   "age_days": 124.69810390809027
   },
   {
    "id": "dev-reapx/docker-containers",
@@ -6648,7 +6648,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 124.07635732951388
+   "age_days": 124.29048014695601
   },
   {
    "id": "dev-reapx/github-repos",
@@ -6687,7 +6687,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 124.07634588069445
+   "age_days": 124.29046886927084
   },
   {
    "id": "dev-reapx/shopify-stores",
@@ -6726,7 +6726,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 124.07630951959491
+   "age_days": 124.29043230241898
   },
   {
    "id": "ai-beket/audit",
@@ -6764,7 +6764,7 @@
      "short-description"
     ]
    },
-   "age_days": 124.06147728538194
+   "age_days": 124.27560032690972
   },
   {
    "id": "ai-cactal/cactal",
@@ -6800,7 +6800,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 123.03082004983797
+   "age_days": 123.24494306288194
   },
   {
    "id": "io-github-0xvibly/hackmyip-mcp",
@@ -6837,7 +6837,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 122.97168019077547
+   "age_days": 123.18580312945602
   },
   {
    "id": "ai-autoposting/autoposting",
@@ -6874,7 +6874,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 122.75746969728009
+   "age_days": 122.97159274896991
   },
   {
    "id": "ai-searcheros/searcher-os",
@@ -6911,7 +6911,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 122.45832608019677
+   "age_days": 122.67244892299769
   },
   {
    "id": "ai-agenticfabricationnetwork/ufp",
@@ -6947,7 +6947,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 122.34834311259259
+   "age_days": 122.56246620114582
   },
   {
    "id": "ai-memoryrouter/memoryrouter",
@@ -6984,7 +6984,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 121.92058204157408
+   "age_days": 122.13470487591435
   },
   {
    "id": "ai-adoraads/beauty",
@@ -7023,7 +7023,7 @@
      "short-description"
     ]
    },
-   "age_days": 121.367919180625
+   "age_days": 121.58204228598379
   },
   {
    "id": "com-sarabalawson/afromorphism",
@@ -7059,7 +7059,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 117.64447984084491
+   "age_days": 117.85860260645833
   },
   {
    "id": "io-github-th3slack3r/slacking-biz",
@@ -7096,7 +7096,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 116.66165726230325
+   "age_days": 116.87578017630787
   },
   {
    "id": "com-ainetcafe/netcafe-memory",
@@ -7132,7 +7132,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 116.64617972199075
+   "age_days": 116.86030255056713
   },
   {
    "id": "agency-goji/goji",
@@ -7169,7 +7169,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 116.56096911640047
+   "age_days": 116.77509222859955
   },
   {
    "id": "ai-actwise/ideation",
@@ -7205,7 +7205,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 115.93460114672455
+   "age_days": 116.14872425430556
   },
   {
    "id": "io-github-koreal6803/finlab-ai",
@@ -7243,7 +7243,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 115.42748059902777
+   "age_days": 115.64160349833332
   },
   {
    "id": "ai-b77/file-storage",
@@ -7282,7 +7282,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25162787998843
+   "age_days": 115.46575092737268
   },
   {
    "id": "ai-b77/ai-media-studio",
@@ -7321,7 +7321,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25162203677083
+   "age_days": 115.4657450847801
   },
   {
    "id": "ai-b77/google-news",
@@ -7360,7 +7360,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25160874361111
+   "age_days": 115.46573179075232
   },
   {
    "id": "ai-b77/kinnovis-storage",
@@ -7398,7 +7398,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25160294465279
+   "age_days": 115.46572599150463
   },
   {
    "id": "ai-b77/teamwork",
@@ -7434,7 +7434,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 115.25159720315973
+   "age_days": 115.46572024945601
   },
   {
    "id": "ai-b77/web-analytics",
@@ -7473,7 +7473,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25159134167825
+   "age_days": 115.46571438771991
   },
   {
    "id": "ai-b77/chess-results",
@@ -7511,7 +7511,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25158545387733
+   "age_days": 115.46570850158565
   },
   {
    "id": "ai-b77/nightscout",
@@ -7549,7 +7549,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25157971688658
+   "age_days": 115.46570276364582
   },
   {
    "id": "ai-b77/time",
@@ -7587,7 +7587,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25157361644676
+   "age_days": 115.46569666261574
   },
   {
    "id": "ai-b77/knowledge-base",
@@ -7626,7 +7626,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.2515669998264
+   "age_days": 115.46569004659722
   },
   {
    "id": "ai-b77/apple-search-ads",
@@ -7665,7 +7665,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25155859664352
+   "age_days": 115.46568164454861
   },
   {
    "id": "ai-b77/google-ads",
@@ -7703,7 +7703,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25155237373842
+   "age_days": 115.46567542100694
   },
   {
    "id": "ai-b77/google-search-console",
@@ -7742,7 +7742,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25154530443288
+   "age_days": 115.4656683513773
   },
   {
    "id": "ai-b77/seo-content-factory",
@@ -7780,7 +7780,7 @@
      "short-description"
     ]
    },
-   "age_days": 115.25153924462963
+   "age_days": 115.46566229109955
   },
   {
    "id": "ai-b77/feedback",
@@ -7816,7 +7816,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 115.25139161262733
+   "age_days": 115.46551466021991
   },
   {
    "id": "com-professorsausages/sausage-finance",
@@ -7856,7 +7856,7 @@
      "short-description"
     ]
    },
-   "age_days": 114.96584469972221
+   "age_days": 115.17996755906249
   },
   {
    "id": "ai-justonce/memory",
@@ -7892,7 +7892,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 113.51618614873843
+   "age_days": 113.73030898429397
   },
   {
    "id": "eu-nordicmcp/stripe",
@@ -7930,7 +7930,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 113.27297527758103
+   "age_days": 113.48709808546297
   },
   {
    "id": "ai-awardcast/federal-contracts",
@@ -7966,7 +7966,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 113.17210468269676
+   "age_days": 113.38622773222222
   },
   {
    "id": "bio-atlarium/habitat-database",
@@ -8003,7 +8003,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 113.10414925079861
+   "age_days": 113.31827214234953
   },
   {
    "id": "ai-bidclub/bidclub",
@@ -8040,7 +8040,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 112.69007060416666
+   "age_days": 112.90419364395834
   },
   {
    "id": "ai-bitroad/bitroad",
@@ -8077,7 +8077,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 112.3151820032639
+   "age_days": 112.52930504187499
   },
   {
    "id": "io-github-evozim/aws-builder-mcp",
@@ -8118,7 +8118,7 @@
      "short-description"
     ]
    },
-   "age_days": 112.19558299942129
+   "age_days": 112.40970576363426
   },
   {
    "id": "io-github-evozim/aws-key-revoker-webhook-mcp",
@@ -8159,7 +8159,7 @@
      "short-description"
     ]
    },
-   "age_days": 112.19557906307871
+   "age_days": 112.40970182712964
   },
   {
    "id": "io-github-evozim/chroot-filesystem-jail-mcp",
@@ -8200,7 +8200,7 @@
      "short-description"
     ]
    },
-   "age_days": 112.19527746591434
+   "age_days": 112.40940021997685
   },
   {
    "id": "io-github-evozim/dockerfile-credential-mcp",
@@ -8241,7 +8241,7 @@
      "short-description"
     ]
    },
-   "age_days": 112.1948085228125
+   "age_days": 112.40893133880786
   },
   {
    "id": "ai-aqta/seal",
@@ -8277,7 +8277,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 112.1717102443287
+   "age_days": 112.3858333095139
   },
   {
    "id": "ad-inside/inside-ads",
@@ -8315,7 +8315,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 111.23920513644677
+   "age_days": 111.45332825527778
   },
   {
    "id": "co-dijin/memory",
@@ -8351,7 +8351,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.82603706269676
+   "age_days": 111.04015989210649
   },
   {
    "id": "com-koreastockcheck/mcp",
@@ -8390,7 +8390,7 @@
      "generic-title"
     ]
    },
-   "age_days": 110.78558906030094
+   "age_days": 110.9997119668287
   },
   {
    "id": "app-deepsearch/deepsearch",
@@ -8426,7 +8426,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.4701049203125
+   "age_days": 110.68422775726852
   },
   {
    "id": "com-jojapi/youtube",
@@ -8463,7 +8463,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.35556706320602
+   "age_days": 110.56968986212964
   },
   {
    "id": "com-jojapi/youtube-download-api",
@@ -8501,7 +8501,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.35526503745369
+   "age_days": 110.56938783623843
   },
   {
    "id": "com-jojapi/youtube-downloader-api",
@@ -8538,7 +8538,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.35518841440972
+   "age_days": 110.56931121305556
   },
   {
    "id": "com-jojapi/cloud-api-hub-youtube-downloader",
@@ -8575,7 +8575,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 110.35408248070601
+   "age_days": 110.56820527978009
   },
   {
    "id": "com-savantisai/savantis-memory",
@@ -8612,7 +8612,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 109.53940215251158
+   "age_days": 109.75352497694445
   },
   {
    "id": "ai-awraiter/telegram",
@@ -8650,7 +8650,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 108.77406901856482
+   "age_days": 108.98819206777777
   },
   {
    "id": "io-github-mcp-dir/aws-billing-mcp",
@@ -8688,7 +8688,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 108.55475112863427
+   "age_days": 108.76887388819445
   },
   {
    "id": "io-github-mcp-dir/stripe-mcp",
@@ -8725,7 +8725,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 108.54565128039351
+   "age_days": 108.75977408631944
   },
   {
    "id": "io-github-mcp-dir/supabase-mcp",
@@ -8763,7 +8763,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 108.545474418831
+   "age_days": 108.75959722781249
   },
   {
    "id": "ai-authoryze/authoryze",
@@ -8801,7 +8801,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 108.23409676097221
+   "age_days": 108.44821981406248
   },
   {
    "id": "ai-calaf/seeds",
@@ -8838,7 +8838,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 107.98517731986112
+   "age_days": 108.19930033038193
   },
   {
    "id": "ai-calaf/calaf",
@@ -8876,7 +8876,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 107.8920957176273
+   "age_days": 108.10621872893519
   },
   {
    "id": "ai-agentroam/agentroam",
@@ -8912,7 +8912,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 107.86786757297453
+   "age_days": 108.08199065866897
   },
   {
    "id": "ai-afmr/discovery",
@@ -8954,7 +8954,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 107.42439991636574
+   "age_days": 107.63852301798612
   },
   {
    "id": "ai-fodda/deep-research",
@@ -8992,7 +8992,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 106.98841927604168
+   "age_days": 107.20254212399307
   },
   {
    "id": "ai-fodda/topic-research",
@@ -9032,7 +9032,7 @@
      "short-description"
     ]
    },
-   "age_days": 106.9884127591551
+   "age_days": 107.20253560694445
   },
   {
    "id": "com-transcriptout/youtube-transcript-and-youtube-search",
@@ -9070,7 +9070,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 106.80788808938657
+   "age_days": 107.02201088491898
   },
   {
    "id": "ai-atlier/project-desk",
@@ -9108,7 +9108,7 @@
      "short-description"
     ]
    },
-   "age_days": 106.42040655935185
+   "age_days": 106.63452961611111
   },
   {
    "id": "ai-agentmesh/mesh",
@@ -9146,7 +9146,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 106.29635573361112
+   "age_days": 106.51047881979167
   },
   {
    "id": "io-github-lichtsalz/korea-data",
@@ -9194,7 +9194,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 105.63243210164352
+   "age_days": 105.8465549978588
   },
   {
    "id": "dev-veritap/agent-memory",
@@ -9230,7 +9230,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 104.94184104520834
+   "age_days": 105.15596386689816
   },
   {
    "id": "ae-propick/propick",
@@ -9268,7 +9268,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 104.64116781574074
+   "age_days": 104.85529093019674
   },
   {
    "id": "com-falazuki/finance-br",
@@ -9306,7 +9306,7 @@
      "short-description"
     ]
    },
-   "age_days": 104.50683962177084
+   "age_days": 104.72096248335649
   },
   {
    "id": "dev-workers-notdown-app-recall/memory",
@@ -9343,7 +9343,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 104.32758297652778
+   "age_days": 104.54170579803241
   },
   {
    "id": "ai-financegenius/financegenius",
@@ -9380,7 +9380,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.98128272280093
+   "age_days": 104.19540558694443
   },
   {
    "id": "com-ledgerbeaver/finance",
@@ -9419,7 +9419,7 @@
      "short-description"
     ]
    },
-   "age_days": 103.92419833791666
+   "age_days": 104.13832119840276
   },
   {
    "id": "app-frtracker/regulatory-research",
@@ -9456,7 +9456,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.56237011585648
+   "age_days": 103.77649295260416
   },
   {
    "id": "finance-quantic/mcp",
@@ -9493,7 +9493,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.50875642616899
+   "age_days": 103.72287927908565
   },
   {
    "id": "ai-agentlookups/plumbline",
@@ -9529,7 +9529,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.35930890969908
+   "age_days": 103.57343199640047
   },
   {
    "id": "ai-agentlookups/counterscript",
@@ -9565,7 +9565,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.35930576622684
+   "age_days": 103.5734288538889
   },
   {
    "id": "ai-agentlookups/groundtruth",
@@ -9602,7 +9602,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.35930320248842
+   "age_days": 103.57342628964119
   },
   {
    "id": "com-brainiall/memory",
@@ -9638,7 +9638,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.31778570387732
+   "age_days": 103.53190853150463
   },
   {
    "id": "ai-askmiles/catalog",
@@ -9674,7 +9674,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.28721986755787
+   "age_days": 103.50134292716434
   },
   {
    "id": "ai-bridgeapp/bridgeapp",
@@ -9713,7 +9713,7 @@
      "short-description"
     ]
    },
-   "age_days": 103.2498242141088
+   "age_days": 103.46394723956018
   },
   {
    "id": "finance-maddog/mcp",
@@ -9753,7 +9753,7 @@
      "generic-title"
     ]
    },
-   "age_days": 103.1665448920486
+   "age_days": 103.38066774594908
   },
   {
    "id": "ai-blopus/search",
@@ -9791,7 +9791,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 103.04760368819443
+   "age_days": 103.26172672251157
   },
   {
    "id": "ai-alpic-mcp/alpic-mcp",
@@ -9836,7 +9836,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 102.76715400296295
+   "age_days": 102.9812770755324
   },
   {
    "id": "ai-alpic-alpix/alpix",
@@ -9879,7 +9879,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 102.76338336784723
+   "age_days": 102.97750644050926
   },
   {
    "id": "io-github-0xkayser/vaultvision",
@@ -9915,7 +9915,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 102.42508672969907
+   "age_days": 102.6392096764236
   },
   {
    "id": "foundation-finance/finance-foundation",
@@ -9953,7 +9953,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 101.62679676856482
+   "age_days": 101.84091962097222
   },
   {
    "id": "ai-advisorsai/store-readiness",
@@ -9989,7 +9989,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 101.54986076318288
+   "age_days": 101.76398386689814
   },
   {
    "id": "ai-askline/askline",
@@ -10028,7 +10028,7 @@
      "short-description"
     ]
    },
-   "age_days": 101.36050547711805
+   "age_days": 101.57462853684028
   },
   {
    "id": "ai-qcdatabase/mcp",
@@ -10065,7 +10065,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 101.14166184443286
+   "age_days": 101.3557847361227
   },
   {
    "id": "com-getstarhunt/github-developer-sourcing",
@@ -10101,7 +10101,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 100.42206163806713
+   "age_days": 100.63618463458334
   },
   {
    "id": "ai-assetlog/assetlog",
@@ -10137,7 +10137,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 100.38818477129631
+   "age_days": 100.60230782993055
   },
   {
    "id": "ai-abmeter/abmeter",
@@ -10173,7 +10173,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 100.09175988869214
+   "age_days": 100.3058829962037
   },
   {
    "id": "io-github-minsooparkk/korea-tax-law-mcp",
@@ -10211,7 +10211,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 99.94344202166667
+   "age_days": 100.1575649175
   },
   {
    "id": "app-offendersearch/offendersearch",
@@ -10247,7 +10247,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 99.36820752219907
+   "age_days": 99.58233035861112
   },
   {
    "id": "ai-aislabs/recorder",
@@ -10283,7 +10283,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 98.25684637420139
+   "age_days": 98.47096945070601
   },
   {
    "id": "ai-aislabs/cve",
@@ -10319,7 +10319,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 98.23621383194445
+   "age_days": 98.45033690884259
   },
   {
    "id": "ai-aislabs/gateway",
@@ -10355,7 +10355,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 98.18496532037037
+   "age_days": 98.39908839704862
   },
   {
    "id": "ai-avasis/quant-research",
@@ -10394,7 +10394,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 97.59757794763888
+   "age_days": 97.8117009975463
   },
   {
    "id": "ai-foliora/search",
@@ -10430,7 +10430,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 97.21857322038194
+   "age_days": 97.43269606789352
   },
   {
    "id": "ai-seldons/korea-business-trade",
@@ -10469,7 +10469,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 97.0524473209375
+   "age_days": 97.2665702311111
   },
   {
    "id": "app-kezai/memory",
@@ -10507,7 +10507,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 96.18254798357638
+   "age_days": 96.39667081430555
   },
   {
    "id": "io-github-fe-engineer-youtube/comingup-today",
@@ -10545,7 +10545,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 96.0169853021875
+   "age_days": 96.23110809167824
   },
   {
    "id": "ai-getvda/postgres-redis-compose-generator",
@@ -10584,7 +10584,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62517311185185
+   "age_days": 95.83929603798612
   },
   {
    "id": "ai-getvda/postgres-kafka-prometheus-stack-generator",
@@ -10624,7 +10624,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62509543167823
+   "age_days": 95.83921835832176
   },
   {
    "id": "ai-getvda/postgres-kafka-stack-generator",
@@ -10663,7 +10663,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62508379436343
+   "age_days": 95.83920672083333
   },
   {
    "id": "ai-getvda/postgres-prometheus-stack-generator",
@@ -10703,7 +10703,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62507847857638
+   "age_days": 95.83920140479167
   },
   {
    "id": "ai-getvda/redis-minio-postgres-stack-generator",
@@ -10742,7 +10742,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62506236128472
+   "age_days": 95.83918528685186
   },
   {
    "id": "ai-getvda/minio-postgres-redis-stack-generator",
@@ -10781,7 +10781,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62505723158564
+   "age_days": 95.83918015855323
   },
   {
    "id": "ai-getvda/postgres-minio-stack-generator",
@@ -10820,7 +10820,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62505202200231
+   "age_days": 95.83917494834492
   },
   {
    "id": "ai-getvda/postgres-grafana-stack-generator",
@@ -10860,7 +10860,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62504171258102
+   "age_days": 95.83916463936343
   },
   {
    "id": "ai-getvda/elasticsearch-redis-mysql-stack-generator",
@@ -10899,7 +10899,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62496048297454
+   "age_days": 95.83908333006944
   },
   {
    "id": "ai-getvda/elasticsearch-redis-stack-generator",
@@ -10938,7 +10938,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62495510501158
+   "age_days": 95.83907795197916
   },
   {
    "id": "ai-getvda/elasticsearch-redis-stack-generator-elasticsearch-elasticsearch",
@@ -10977,7 +10977,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62491837133102
+   "age_days": 95.83904121813657
   },
   {
    "id": "ai-getvda/rabbitmq-elasticsearch-postgres-stack-generator-elasticsearch-elasticsearch",
@@ -11014,7 +11014,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 95.6249127470602
+   "age_days": 95.83903567299768
   },
   {
    "id": "ai-getvda/elasticsearch-mongodb-redis-stack-generator-elasticsearch-elasticsearch",
@@ -11053,7 +11053,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62490793122684
+   "age_days": 95.83903077847222
   },
   {
    "id": "ai-getvda/rabbitmq-elasticsearch-mongodb-stack-generator",
@@ -11092,7 +11092,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62490236104166
+   "age_days": 95.83902520770833
   },
   {
    "id": "ai-getvda/rabbitmq-postgres-mongodb-stack-generator",
@@ -11131,7 +11131,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62489620878472
+   "age_days": 95.83901913447917
   },
   {
    "id": "ai-getvda/rabbitmq-elasticsearch-postgres-stack-generator-mongo",
@@ -11170,7 +11170,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62488969547454
+   "age_days": 95.83901262133102
   },
   {
    "id": "ai-getvda/rabbitmq-elasticsearch-mysql-stack-generator",
@@ -11209,7 +11209,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62486240773148
+   "age_days": 95.83898525424769
   },
   {
    "id": "ai-getvda/kafka-and-postgres-monitoring-stack",
@@ -11249,7 +11249,7 @@
      "short-description"
     ]
    },
-   "age_days": 95.62467972609954
+   "age_days": 95.838802653125
   },
   {
    "id": "ai-augenix/build",
@@ -11286,7 +11286,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 95.4568409958912
+   "age_days": 95.67096405081018
   },
   {
    "id": "global-mycelium/emissions-database",
@@ -11323,7 +11323,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 95.44112600042824
+   "age_days": 95.65524888918982
   },
   {
    "id": "com-verbasil/memory",
@@ -11359,7 +11359,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 94.63269321163195
+   "age_days": 94.84681603513889
   },
   {
    "id": "ai-kaiv/docker-facts",
@@ -11395,7 +11395,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 94.19322913781251
+   "age_days": 94.40735195556712
   },
   {
    "id": "ai-astrofabric/mcp",
@@ -11434,7 +11434,7 @@
      "generic-title"
     ]
    },
-   "age_days": 94.02913311427083
+   "age_days": 94.24325617241898
   },
   {
    "id": "ai-bizmoon/regulatory",
@@ -11470,7 +11470,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 93.36729569443287
+   "age_days": 93.5814187325926
   },
   {
    "id": "io-github-juh5ng/korea-stock-research-mcp",
@@ -11520,7 +11520,7 @@
      "short-description"
     ]
    },
-   "age_days": 93.04733818689814
+   "age_days": 93.26146108649306
   },
   {
    "id": "ai-advisorsai/service-navigator",
@@ -11556,7 +11556,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 92.3152054113773
+   "age_days": 92.5293285152662
   },
   {
    "id": "ai-borealhost/mcp",
@@ -11601,7 +11601,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 92.25537330612269
+   "age_days": 92.46949633484954
   },
   {
    "id": "ai-backrow/backrow",
@@ -11638,7 +11638,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 91.67196301413195
+   "age_days": 91.8860860596412
   },
   {
    "id": "ai-primaxiom-memory/reasongraph",
@@ -11676,7 +11676,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 91.61076020706018
+   "age_days": 91.82488304056713
   },
   {
    "id": "com-vectorpanda/database",
@@ -11715,7 +11715,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 91.33783785478009
+   "age_days": 91.55196074373842
   },
   {
    "id": "agency-ottobot/business-contact-finder",
@@ -11751,7 +11751,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 91.21992384332177
+   "age_days": 91.43404695447917
   },
   {
    "id": "agency-ottobot/contractor-license-changes",
@@ -11787,7 +11787,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 91.13210023961805
+   "age_days": 91.34622335078704
   },
   {
    "id": "ai-akkrudata/akkrudata",
@@ -11825,7 +11825,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 90.24807291531249
+   "age_days": 90.46219599043982
   },
   {
    "id": "io-github-sadri-dridi/postgres-url-shape",
@@ -11864,7 +11864,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.16015793756944
+   "age_days": 90.37428085715278
   },
   {
    "id": "io-github-sadri-dridi/slack-webhook-shape",
@@ -11902,7 +11902,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.16015188137732
+   "age_days": 90.37427479232639
   },
   {
    "id": "io-github-sadri-dridi/playwright-url-ok",
@@ -11941,7 +11941,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.15720267413195
+   "age_days": 90.37132559077546
   },
   {
    "id": "io-github-sadri-dridi/figma-url-shape",
@@ -11979,7 +11979,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.1571960454051
+   "age_days": 90.37131897858796
   },
   {
    "id": "io-github-sadri-dridi/notion-url-shape",
@@ -12017,7 +12017,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.1571854374537
+   "age_days": 90.37130836547453
   },
   {
    "id": "io-github-sadri-dridi/supabase-url-shape",
@@ -12057,7 +12057,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.15718316334491
+   "age_days": 90.37130597193287
   },
   {
    "id": "io-github-sadri-dridi/docker-image-shape",
@@ -12096,7 +12096,7 @@
      "short-description"
     ]
    },
-   "age_days": 90.15716491123843
+   "age_days": 90.37128772281251
   },
   {
    "id": "io-github-sean-park-funda/korea-data-mcp",
@@ -12134,7 +12134,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 90.01445447444445
+   "age_days": 90.22857736971065
   },
   {
    "id": "io-github-sadri-dridi/tz-america-dawson",
@@ -12173,7 +12173,7 @@
      "short-description"
     ]
    },
-   "age_days": 89.74523980462962
+   "age_days": 89.95936256024305
   },
   {
    "id": "ac-snag/snag",
@@ -12211,7 +12211,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 89.66968265310186
+   "age_days": 89.88380577359953
   },
   {
    "id": "io-github-sean-park-funda/korea-ocean-mcp",
@@ -12249,7 +12249,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 89.51093233813658
+   "age_days": 89.72505523325232
   },
   {
    "id": "io-github-sadri-dridi/dockerfile-ok",
@@ -12288,7 +12288,7 @@
      "short-description"
     ]
    },
-   "age_days": 89.27087350203705
+   "age_days": 89.48499631342592
   },
   {
    "id": "io-github-sadri-dridi/slack-channel-ok",
@@ -12326,7 +12326,7 @@
      "short-description"
     ]
    },
-   "age_days": 89.26582710570602
+   "age_days": 89.47995001682871
   },
   {
    "id": "finance-hundo/hundo",
@@ -12364,7 +12364,7 @@
      "short-description"
     ]
    },
-   "age_days": 88.54172878541667
+   "age_days": 88.75585163944444
   },
   {
    "id": "com-tomorrowcentral/aws-cloud-cost-sentinel",
@@ -12402,7 +12402,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 87.88908434788195
+   "age_days": 88.10320711324074
   },
   {
    "id": "com-browserforest/browser-forest",
@@ -12439,7 +12439,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 87.86084798510417
+   "age_days": 88.07497086607638
   },
   {
    "id": "com-ontonym/memory",
@@ -12475,7 +12475,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 87.5418590188773
+   "age_days": 87.75598184420139
   },
   {
    "id": "ai-jobero/job-search",
@@ -12515,7 +12515,7 @@
      "short-description"
     ]
    },
-   "age_days": 86.67619106133102
+   "age_days": 86.89031390679398
   },
   {
    "id": "ai-arclan/registry",
@@ -12551,7 +12551,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 86.44857697333333
+   "age_days": 86.66270003699074
   },
   {
    "id": "ai-anha/resolver",
@@ -12587,7 +12587,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.97512406594907
+   "age_days": 86.18924713599536
   },
   {
    "id": "io-github-0rkz/byte-protocol",
@@ -12632,7 +12632,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.94939459481482
+   "age_days": 86.16351756640046
   },
   {
    "id": "app-vercel-stripecheckup/stripecheckup",
@@ -12671,7 +12671,7 @@
      "short-description"
     ]
    },
-   "age_days": 85.9227335600463
+   "age_days": 86.13685636831019
   },
   {
    "id": "agency-thebureauoflostcontext/bureau-public",
@@ -12707,7 +12707,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.86914351571758
+   "age_days": 86.08326662659722
   },
   {
    "id": "io-github-ivansky1/shopify-csv-catalog-check",
@@ -12750,7 +12750,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.65292187582176
+   "age_days": 85.86704465748842
   },
   {
    "id": "com-lodekeep/memory",
@@ -12796,7 +12796,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.31708688269676
+   "age_days": 85.53120970851852
   },
   {
    "id": "io-github-nero-engine/dataset-to-database",
@@ -12836,7 +12836,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.19245812599537
+   "age_days": 85.40658101373843
   },
   {
    "id": "ai-bodenrichtwert/mcp",
@@ -12873,7 +12873,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 85.19124197149306
+   "age_days": 85.40536500371527
   },
   {
    "id": "ai-aard/aard",
@@ -12911,7 +12911,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 84.0011921431713
+   "age_days": 84.21531525100694
   },
   {
    "id": "ai-aeviamodeler/aevia",
@@ -12948,7 +12948,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 83.46093339055555
+   "age_days": 83.67505649304398
   },
   {
    "id": "ai-1325/mcp",
@@ -12984,7 +12984,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 83.05287005765047
+   "age_days": 83.26699316784722
   },
   {
    "id": "ai-apatero/studio",
@@ -13021,7 +13021,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 82.61596788238425
+   "age_days": 82.83009094975695
   },
   {
    "id": "io-github-dataleadspro/browser-automation",
@@ -13058,7 +13058,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 81.41826608219907
+   "age_days": 81.63238895802084
   },
   {
    "id": "ai-bcited/bcited",
@@ -13100,7 +13100,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 81.35560555534722
+   "age_days": 81.5697285982176
   },
   {
    "id": "com-stratalize/finance",
@@ -13138,7 +13138,7 @@
      "short-description"
     ]
    },
-   "age_days": 80.4582347546412
+   "age_days": 80.67235761283565
   },
   {
    "id": "ai-adsap/adsap",
@@ -13174,7 +13174,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 79.60192027599537
+   "age_days": 79.81604338063657
   },
   {
    "id": "ai-balancos/mcp",
@@ -13211,7 +13211,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 79.24733770847223
+   "age_days": 79.46146075362269
   },
   {
    "id": "com-playwrightgen/playwrightgen",
@@ -13250,7 +13250,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 78.53587334229167
+   "age_days": 78.74999626086806
   },
   {
    "id": "ai-agenticbooks/books",
@@ -13287,7 +13287,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 78.46257749260417
+   "age_days": 78.67670058151622
   },
   {
    "id": "ai-botinfo/robot-market-data",
@@ -13325,7 +13325,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 78.24215856825231
+   "age_days": 78.45628159664352
   },
   {
    "id": "co-civai-nova/browsergpt-agent",
@@ -13364,7 +13364,7 @@
      "short-description"
     ]
    },
-   "age_days": 77.97440299778935
+   "age_days": 78.18852587949074
   },
   {
    "id": "finance-marx/marx-finance",
@@ -13402,7 +13402,7 @@
      "short-description"
     ]
    },
-   "age_days": 77.18728568172455
+   "age_days": 77.40140853552083
   },
   {
    "id": "io-fdb4/football-database-and-results",
@@ -13441,7 +13441,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 76.49032082827546
+   "age_days": 76.70444371689815
   },
   {
    "id": "ai-aidoo/aidoo",
@@ -13484,7 +13484,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 76.40586858414352
+   "age_days": 76.61999166288194
   },
   {
    "id": "ai-askwatch/gsc",
@@ -13525,7 +13525,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 76.40145836980324
+   "age_days": 76.61558142929398
   },
   {
    "id": "ai-searchconsole/searchconsole-ai",
@@ -13562,7 +13562,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 76.33521107869213
+   "age_days": 76.54933392167824
   },
   {
    "id": "io-storeradar/shopify-store-database",
@@ -13600,7 +13600,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 76.21467828866898
+   "age_days": 76.42880117315973
   },
   {
    "id": "com-goaimoat/brand-intel-memory",
@@ -13638,7 +13638,7 @@
      "short-description"
     ]
    },
-   "age_days": 74.93033534065972
+   "age_days": 75.14445816788194
   },
   {
    "id": "com-hasdata/shopify",
@@ -13693,7 +13693,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 74.51321421712963
+   "age_days": 74.72733700243056
   },
   {
    "id": "com-spellbook-finance/mcp",
@@ -13730,7 +13730,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 74.1421819517824
+   "age_days": 74.35630481011573
   },
   {
    "id": "com-kliptools/youtube-subtitles",
@@ -13769,7 +13769,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 73.88091733898148
+   "age_days": 74.09504013752314
   },
   {
    "id": "ai-typesearch/news",
@@ -13809,7 +13809,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 73.36093425313658
+   "age_days": 73.57505709288195
   },
   {
    "id": "ink-cairn/memory",
@@ -13847,7 +13847,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 73.34626325351853
+   "age_days": 73.56038607413196
   },
   {
    "id": "finance-laso/laso-finance",
@@ -13885,7 +13885,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 73.12658887503473
+   "age_days": 73.34071172891204
   },
   {
    "id": "ai-afg/afg",
@@ -13922,7 +13922,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 73.10615320267361
+   "age_days": 73.32027630461806
   },
   {
    "id": "ai-perfectmemory/perfect-memory",
@@ -13959,7 +13959,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 72.98286914431714
+   "age_days": 73.19699197805555
   },
   {
    "id": "com-saaskr/korean-saas-directory",
@@ -13996,7 +13996,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 72.9602230151389
+   "age_days": 73.1743459211574
   },
   {
    "id": "com-ranovam/shopify-ebay-product-research",
@@ -14036,7 +14036,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.7374237867824
+   "age_days": 70.95154657115741
   },
   {
    "id": "com-ranovam/yahoo-finance-scraper",
@@ -14076,7 +14076,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.73707694851852
+   "age_days": 70.95119980729167
   },
   {
    "id": "com-ranovam/youtube-scraper",
@@ -14116,7 +14116,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.73697060765046
+   "age_days": 70.95109340458333
   },
   {
    "id": "app-myfinancebook/myfinancebook",
@@ -14152,7 +14152,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.6373843791551
+   "age_days": 70.85150724233796
   },
   {
    "id": "ai-atako/mcp",
@@ -14197,7 +14197,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.56153403240741
+   "age_days": 70.77565709047454
   },
   {
    "id": "ai-adako/ads",
@@ -14233,7 +14233,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.25174717211806
+   "age_days": 70.46587027928241
   },
   {
    "id": "com-52choujiang/youtube-insights",
@@ -14272,7 +14272,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 70.01313513807871
+   "age_days": 70.22725793905093
   },
   {
    "id": "com-asrmemory/asr",
@@ -14309,7 +14309,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 69.52520712623843
+   "age_days": 69.73932995453703
   },
   {
    "id": "io-github-csoai-org/korea-ai-basic-act-mcp",
@@ -14356,7 +14356,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 69.45090335611111
+   "age_days": 69.66502626077546
   },
   {
    "id": "io-github-csoai-org/meok-stripe-acp-checkout-mcp",
@@ -14402,7 +14402,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 69.44605404945601
+   "age_days": 69.66017685690973
   },
   {
    "id": "ai-69ai/69ai",
@@ -14438,7 +14438,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 69.43207294608796
+   "age_days": 69.64619605482639
   },
   {
    "id": "tv-guidedoc/documentary-database",
@@ -14476,7 +14476,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 68.64815136621527
+   "age_days": 68.86227424958334
   },
   {
    "id": "ai-hyperresearch/hyperresearch",
@@ -14512,7 +14512,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 68.54491033392361
+   "age_days": 68.75903317957176
   },
   {
    "id": "com-aifordatabase/aifordatabase",
@@ -14549,7 +14549,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 68.36033939202547
+   "age_days": 68.57446228296297
   },
   {
    "id": "io-github-contentforge-press/shopify-intel",
@@ -14595,7 +14595,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 67.35445018258102
+   "age_days": 67.56857296140046
   },
   {
    "id": "ai-asrm/asrm",
@@ -14631,7 +14631,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 67.19220716443287
+   "age_days": 67.40633022328704
   },
   {
    "id": "io-github-tylerscomic-lab/dockerfile-audit-mcp",
@@ -14669,7 +14669,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 67.13846744269676
+   "age_days": 67.35259025384259
   },
   {
    "id": "io-github-02inf/opencomment-ai",
@@ -14706,7 +14706,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 66.90812982542825
+   "age_days": 67.12225280826388
   },
   {
    "id": "io-github-kr-data-api/korea-business-verify",
@@ -14744,7 +14744,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 66.8245287262963
+   "age_days": 67.03865162487268
   },
   {
    "id": "finance-paddock/paddock",
@@ -14783,7 +14783,7 @@
      "short-description"
     ]
    },
-   "age_days": 66.41441351706018
+   "age_days": 66.62853637010416
   },
   {
    "id": "io-github-kr-data-api/korea-address",
@@ -14821,7 +14821,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 66.00942729097221
+   "age_days": 66.22355019008101
   },
   {
    "id": "io-github-kr-data-api/korea-law",
@@ -14859,7 +14859,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 66.00927298674769
+   "age_days": 66.22339588399306
   },
   {
    "id": "uk-co-footballtrialsdatabase/site",
@@ -14897,7 +14897,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.62266924761575
+   "age_days": 65.83679213079861
   },
   {
    "id": "uk-co-landlorddatabasecheck/site",
@@ -14935,7 +14935,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.61494664353009
+   "age_days": 65.82906952649306
   },
   {
    "id": "com-commercialrefinancequotes/site",
@@ -14973,7 +14973,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.581253428125
+   "age_days": 65.79537628997686
   },
   {
    "id": "com-drawscheduleworks/site",
@@ -15011,7 +15011,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.57864580334491
+   "age_days": 65.79276857023147
   },
   {
    "id": "io-github-saulius876-lgtm/shopify-price-monitor",
@@ -15048,7 +15048,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.56670406815972
+   "age_days": 65.78082683951389
   },
   {
    "id": "ai-avaloncompany/web-content-url-tools",
@@ -15086,7 +15086,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.52121555481482
+   "age_days": 65.7353386055787
   },
   {
    "id": "africa-ugc/ugc",
@@ -15125,7 +15125,7 @@
      "short-description"
     ]
    },
-   "age_days": 65.4250546870486
+   "age_days": 65.63917779993055
   },
   {
    "id": "app-cutgpt/research",
@@ -15161,7 +15161,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.35073861280092
+   "age_days": 65.56486145011574
   },
   {
    "id": "ai-athaus/makler",
@@ -15197,7 +15197,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.33737896722222
+   "age_days": 65.55150202453703
   },
   {
    "id": "ai-athaus/immobiliensuche",
@@ -15233,7 +15233,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.33736533847222
+   "age_days": 65.55148839591435
   },
   {
    "id": "ae-brainy/grocery-prices",
@@ -15270,7 +15270,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 65.00720806645833
+   "age_days": 65.22133118319445
   },
   {
    "id": "com-koreanics/korea-law-acts-and-bills",
@@ -15308,7 +15308,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 64.60285077043982
+   "age_days": 64.81697367730324
   },
   {
    "id": "ai-askatria/atria",
@@ -15344,7 +15344,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 64.48494718016204
+   "age_days": 64.69907024077546
   },
   {
    "id": "ai-auteng/docs",
@@ -15381,7 +15381,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 64.31855174289352
+   "age_days": 64.5326747966088
   },
   {
    "id": "ai-agothe-mcp-chatgpt/agent-contract-preflight",
@@ -15417,7 +15417,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.988248784722224
+   "age_days": 64.20237186502315
   },
   {
    "id": "io-github-skyblueballykid/youtube-transcript",
@@ -15457,7 +15457,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.82130774998842
+   "age_days": 64.03543053846064
   },
   {
    "id": "ai-1clickwebsite/mcp",
@@ -15493,7 +15493,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.71436487623843
+   "age_days": 63.92848798577547
   },
   {
    "id": "ai-bithuman/docs",
@@ -15529,7 +15529,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.66654128236111
+   "age_days": 63.88066432116898
   },
   {
    "id": "ai-alcock/arena",
@@ -15567,7 +15567,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.66423753568287
+   "age_days": 63.878360610520836
   },
   {
    "id": "ai-bumit/verify-business",
@@ -15603,7 +15603,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.660593178043975
+   "age_days": 63.8747162008912
   },
   {
    "id": "blue-core/memory",
@@ -15639,7 +15639,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.5104307068287
+   "age_days": 63.724553537002315
   },
   {
    "id": "ai-benchgecko/benchgecko",
@@ -15676,7 +15676,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.452965115613424
+   "age_days": 63.66708815663195
   },
   {
    "id": "com-pryzm-memory/memory",
@@ -15713,7 +15713,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.062969760138884
+   "age_days": 63.27709258508102
   },
   {
    "id": "ae-grovisor/grotax",
@@ -15749,7 +15749,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 63.06248801400462
+   "age_days": 63.27661112913194
   },
   {
    "id": "io-github-kr-data-api/korea-flood-car-check",
@@ -15786,7 +15786,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.83546504966435
+   "age_days": 63.04958794729166
   },
   {
    "id": "dev-knowsme/memory",
@@ -15829,7 +15829,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.54595569615741
+   "age_days": 62.76007851890046
   },
   {
    "id": "ai-archome/archome",
@@ -15865,7 +15865,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.48529104265046
+   "age_days": 62.69941410637731
   },
   {
    "id": "ai-aitopia/aitopia",
@@ -15903,7 +15903,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.429342814432864
+   "age_days": 62.643465890474545
   },
   {
    "id": "ai-beevr/beevr",
@@ -15939,7 +15939,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.29305431929399
+   "age_days": 62.50717736142361
   },
   {
    "id": "ai-invexia/research",
@@ -15975,7 +15975,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 62.268404825960644
+   "age_days": 62.482527671296296
   },
   {
    "id": "ae-plantguide/dubai-gardening",
@@ -16011,7 +16011,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 61.746917316446755
+   "age_days": 61.961040431203706
   },
   {
    "id": "ai-adrio/adrio",
@@ -16048,7 +16048,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 61.631947482685185
+   "age_days": 61.84607058746528
   },
   {
    "id": "io-github-kr-data-api/korea-ecommerce-seller-registry",
@@ -16086,7 +16086,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 61.54070941001157
+   "age_days": 61.754832307962964
   },
   {
    "id": "ai-audiomap/audiomap",
@@ -16122,7 +16122,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 61.32542256425926
+   "age_days": 61.53954561995371
   },
   {
    "id": "ai-bithuman/characters",
@@ -16158,7 +16158,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 60.9443639674537
+   "age_days": 61.15848700637732
   },
   {
    "id": "io-github-kr-data-api/korea-health-recalls",
@@ -16196,7 +16196,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 60.539258344548614
+   "age_days": 60.753381242013894
   },
   {
    "id": "ai-monolithos/cloud-memory",
@@ -16232,7 +16232,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 60.392010370601845
+   "age_days": 60.60613320474537
   },
   {
    "id": "ai-autron/autron",
@@ -16270,7 +16270,7 @@
      "short-description"
     ]
    },
-   "age_days": 60.372551676342596
+   "age_days": 60.58667472715278
   },
   {
    "id": "ai-agentui/apps",
@@ -16306,7 +16306,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 60.19748533157408
+   "age_days": 60.41160841658565
   },
   {
    "id": "ai-bamf/bamf",
@@ -16343,7 +16343,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 60.16338411890047
+   "age_days": 60.37750716385416
   },
   {
    "id": "ai-0si/disclosures",
@@ -16381,7 +16381,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.830653070555556
+   "age_days": 60.04477618091435
   },
   {
    "id": "io-github-kr-data-api/korea-company-headcount",
@@ -16418,7 +16418,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.53868022277778
+   "age_days": 59.752803121134264
   },
   {
    "id": "io-github-kurious8282/moneybug-shopify-monetization-intelligence",
@@ -16456,7 +16456,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.475032042037036
+   "age_days": 59.6891548159838
   },
   {
    "id": "io-github-kurious8282/moneybug-shopify-billing-integrity",
@@ -16495,7 +16495,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.47473264730324
+   "age_days": 59.68885542293982
   },
   {
    "id": "dev-recallmem/memory",
@@ -16532,7 +16532,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.35715887384259
+   "age_days": 59.57128169589121
   },
   {
    "id": "ai-adplane/google-ads",
@@ -16568,7 +16568,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.34565967657407
+   "age_days": 59.55978278180555
   },
   {
    "id": "ai-agentlookups/groundrules",
@@ -16604,7 +16604,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.298768068275464
+   "age_days": 59.51289115560185
   },
   {
    "id": "ai-agentlookups/spoon-scout",
@@ -16640,7 +16640,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.29875990425926
+   "age_days": 59.51288299077546
   },
   {
    "id": "aero-events/events",
@@ -16676,7 +16676,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.23188260245371
+   "age_days": 59.4460057160301
   },
   {
    "id": "com-vidwords/youtube",
@@ -16713,7 +16713,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.166698297731486
+   "age_days": 59.38082109210649
   },
   {
    "id": "ai-agenticplug/agent-ready-report",
@@ -16749,7 +16749,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.16182792159722
+   "age_days": 59.37595101001157
   },
   {
    "id": "agency-justidea/justidea-agency",
@@ -16786,7 +16786,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 59.08911158759259
+   "age_days": 59.303234699282406
   },
   {
    "id": "ai-bugtape/bugtape",
@@ -16822,7 +16822,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 58.94400132039352
+   "age_days": 59.15812434469907
   },
   {
    "id": "ai-atalay/mcp",
@@ -16859,7 +16859,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 58.57987271856481
+   "age_days": 58.79399577636575
   },
   {
    "id": "io-github-kr-data-api/korea-financial-institution-registry",
@@ -16897,7 +16897,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 58.53953844608796
+   "age_days": 58.75366134390046
   },
   {
    "id": "fyi-memorycarehomes/memorycarehomes",
@@ -16935,7 +16935,7 @@
      "short-description"
     ]
    },
-   "age_days": 58.227955147962966
+   "age_days": 58.44207796898148
   },
   {
    "id": "ai-arcdeck/arcdeck",
@@ -16971,7 +16971,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.699231497708325
+   "age_days": 57.91335456170138
   },
   {
    "id": "io-anchorbrowser/anchor-browser",
@@ -17008,7 +17008,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.69011670528935
+   "age_days": 57.904239582662036
   },
   {
    "id": "ai-boardmark/boardmark",
@@ -17044,7 +17044,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.686784113530095
+   "age_days": 57.90090714657408
   },
   {
    "id": "io-github-kr-data-api/korea-hs-import-requirements",
@@ -17081,7 +17081,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.537081191435185
+   "age_days": 57.75120408885417
   },
   {
    "id": "ai-autoblogging/autoblogging",
@@ -17118,7 +17118,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.409004155590274
+   "age_days": 57.62312720803241
   },
   {
    "id": "ae-easyvoice/tts",
@@ -17159,7 +17159,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.328022494212966
+   "age_days": 57.54214561005787
   },
   {
    "id": "ai-arabickeyboard/name-calligraphy",
@@ -17195,7 +17195,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 57.11652333771991
+   "age_days": 57.3306464024537
   },
   {
    "id": "ae-genosys/genosys",
@@ -17232,7 +17232,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 56.71267838123843
+   "age_days": 56.92680149650463
   },
   {
    "id": "io-github-0design/qfactory",
@@ -17268,7 +17268,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 56.66374337053241
+   "age_days": 56.87786634581018
   },
   {
    "id": "io-github-0design/unslop",
@@ -17304,7 +17304,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 56.66368012708334
+   "age_days": 56.8778031018287
   },
   {
    "id": "io-github-kr-data-api/korea-medical-device-approval",
@@ -17342,7 +17342,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 56.53948396248842
+   "age_days": 56.75360685936342
   },
   {
    "id": "ai-agentboard/agentboard",
@@ -17378,7 +17378,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 56.45460757225695
+   "age_days": 56.66873066285879
   },
   {
    "id": "ai-atmark/atmark",
@@ -17418,7 +17418,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.97998679368056
+   "age_days": 56.19410985026621
   },
   {
    "id": "ai-apir/verify",
@@ -17454,7 +17454,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.90707393637731
+   "age_days": 56.12119700304399
   },
   {
    "id": "io-github-robertoyanguas-ops/shopify-spy-mcp",
@@ -17491,7 +17491,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.68293480725695
+   "age_days": 55.89705757877315
   },
   {
    "id": "ai-arcreport/mcp",
@@ -17528,7 +17528,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.62340090383102
+   "age_days": 55.83752396728009
   },
   {
    "id": "ai-agenlify/catalog",
@@ -17564,7 +17564,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.43769946090278
+   "age_days": 55.65182256238426
   },
   {
    "id": "ai-agentese-lifeclaw/lifeclaw",
@@ -17602,7 +17602,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.138426709282406
+   "age_days": 55.35254979936342
   },
   {
    "id": "io-github-kr-data-api/korea-apt-transactions",
@@ -17639,7 +17639,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.0955509225
+   "age_days": 55.309673821284726
   },
   {
    "id": "io-github-kr-data-api/korea-data",
@@ -17678,7 +17678,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 55.09550901414352
+   "age_days": 55.30963191228009
   },
   {
    "id": "io-github-quietnotion/barevalue",
@@ -17724,7 +17724,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.736458238981484
+   "age_days": 54.950581167129634
   },
   {
    "id": "com-flexreportfinapi/flexreport-finance",
@@ -17760,7 +17760,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.54946616136574
+   "age_days": 54.76358902230324
   },
   {
    "id": "ai-arcreport/ask",
@@ -17798,7 +17798,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.5109921108449
+   "age_days": 54.72511517444445
   },
   {
    "id": "ai-baseray/baseray",
@@ -17835,7 +17835,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.38031532945602
+   "age_days": 54.594438372881946
   },
   {
    "id": "ai-audiopod/audiopod",
@@ -17875,7 +17875,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.303368211157405
+   "age_days": 54.51749126646991
   },
   {
    "id": "ai-audiopod/audiopod-core",
@@ -17913,7 +17913,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.303109206724535
+   "age_days": 54.517232261874994
   },
   {
    "id": "ai-aviado/health",
@@ -17950,7 +17950,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.17230012074074
+   "age_days": 54.386423170520835
   },
   {
    "id": "ai-hivehall/shared-research",
@@ -17986,7 +17986,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.16771888472222
+   "age_days": 54.38184173096065
   },
   {
    "id": "com-conferencedatabase/conferencedb",
@@ -18023,7 +18023,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.1111285833912
+   "age_days": 54.32525147387731
   },
   {
    "id": "io-github-0xflacko/justclip",
@@ -18069,7 +18069,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 54.082233007650466
+   "age_days": 54.29635598585648
   },
   {
    "id": "ai-kolect-app/creator-search",
@@ -18108,7 +18108,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 53.56139258604167
+   "age_days": 53.77551543143519
   },
   {
    "id": "ai-korely/memory",
@@ -18146,7 +18146,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 53.460614080266204
+   "age_days": 53.67473691545139
   },
   {
    "id": "com-botrecipe/memory",
@@ -18182,7 +18182,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 53.33589824528936
+   "age_days": 53.55002107310185
   },
   {
    "id": "io-github-griffmurder/straws-site",
@@ -18219,7 +18219,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 53.03357300993055
+   "age_days": 53.247695773611106
   },
   {
    "id": "ae-waggle/fenlight",
@@ -18259,7 +18259,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.91974076225694
+   "age_days": 53.13386387655092
   },
   {
    "id": "io-github-lastdatabaseph/lastdatabase",
@@ -18297,7 +18297,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.7054675793287
+   "age_days": 52.919590465914354
   },
   {
    "id": "ai-boxcompute/boxcompute",
@@ -18335,7 +18335,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.683361170370375
+   "age_days": 52.89748419728009
   },
   {
    "id": "ai-aunoo/agentic",
@@ -18371,7 +18371,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.52356471391204
+   "age_days": 52.737687768067126
   },
   {
    "id": "io-github-0ak-research/oak-research",
@@ -18408,7 +18408,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.471526165914355
+   "age_days": 52.685649143472226
   },
   {
    "id": "ai-bynor/bynor",
@@ -18446,7 +18446,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.38297230790509
+   "age_days": 52.5970953241088
   },
   {
    "id": "ai-athenahq/mcp",
@@ -18482,7 +18482,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 52.18833495082176
+   "age_days": 52.40245800803241
   },
   {
    "id": "academy-apexai/apex-ai-academy",
@@ -18522,7 +18522,7 @@
      "short-description"
     ]
    },
-   "age_days": 51.96884919505787
+   "age_days": 52.18297231479166
   },
   {
    "id": "io-github-alex-dev-web-c-de/finance-validators-mcp",
@@ -18560,7 +18560,7 @@
      "short-description"
     ]
    },
-   "age_days": 51.83679401721065
+   "age_days": 52.05091686871528
   },
   {
    "id": "finance-genesispay/mcp",
@@ -18605,7 +18605,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.78071096424769
+   "age_days": 51.994833818680554
   },
   {
    "id": "ai-searchit-agent/models-catalog",
@@ -18642,7 +18642,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.735841390902785
+   "age_days": 51.94996423365741
   },
   {
    "id": "ai-agentsindex/mcp",
@@ -18678,7 +18678,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.69990415833333
+   "age_days": 51.914027244016204
   },
   {
    "id": "com-thekoreantoday/news",
@@ -18716,7 +18716,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.599316519131946
+   "age_days": 51.813439424988424
   },
   {
    "id": "ai-smilestory/koreantoday",
@@ -18754,7 +18754,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.58667330615741
+   "age_days": 51.80079621616898
   },
   {
    "id": "app-ownmemory/ownmemory",
@@ -18791,7 +18791,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.35858994116898
+   "age_days": 51.572712771689815
   },
   {
    "id": "ai-g62/patent-search",
@@ -18829,7 +18829,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.234428892488424
+   "age_days": 51.44855173981481
   },
   {
    "id": "ai-bordet/bordet",
@@ -18866,7 +18866,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 51.21478094412036
+   "age_days": 51.428903973078704
   },
   {
    "id": "dev-dulieu/finance",
@@ -18905,7 +18905,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.79522512893518
+   "age_days": 51.00934798622685
   },
   {
    "id": "ink-skyos/memory",
@@ -18955,7 +18955,7 @@
      "short-description"
     ]
    },
-   "age_days": 50.70154678318287
+   "age_days": 50.91566960362268
   },
   {
    "id": "ai-aginera/preconstruction",
@@ -18991,7 +18991,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.515888200196756
+   "age_days": 50.7300112806713
   },
   {
    "id": "io-github-anmol1310/youtube-reader",
@@ -19031,7 +19031,7 @@
      "short-description"
     ]
    },
-   "age_days": 50.395296201076384
+   "age_days": 50.609418991851854
   },
   {
    "id": "app-slxd/finance",
@@ -19070,7 +19070,7 @@
      "short-description"
     ]
    },
-   "age_days": 50.280358315196764
+   "age_days": 50.49448117824074
   },
   {
    "id": "ai-aimentiontracker/mcp",
@@ -19117,7 +19117,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.23268691474537
+   "age_days": 50.44680999244213
   },
   {
    "id": "ai-blipsmith/sound-effects",
@@ -19155,7 +19155,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.17488136528935
+   "age_days": 50.38900440231482
   },
   {
    "id": "io-github-lmslay/tubetext-youtube-transcripts",
@@ -19195,7 +19195,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.050915093391204
+   "age_days": 50.26503788258102
   },
   {
    "id": "in-buildifyapp-runsheet/youtube-scheduler",
@@ -19243,7 +19243,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 50.03065172570602
+   "age_days": 50.2447745168287
   },
   {
    "id": "com-youtubetranscriptapi/youtube",
@@ -19282,7 +19282,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.832543734999994
+   "age_days": 50.04666652886574
   },
   {
    "id": "io-github-robertoyanguas-ops/shopify-intel-mcp",
@@ -19319,7 +19319,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.74822421637732
+   "age_days": 49.962346988136574
   },
   {
    "id": "ai-caimera/workflows",
@@ -19356,7 +19356,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.699125210497684
+   "age_days": 49.9132482230787
   },
   {
    "id": "com-textforagents/shared-team-agent-memory",
@@ -19392,7 +19392,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.68599487034722
+   "age_days": 49.90011769399305
   },
   {
    "id": "ai-blitz-api/b2b-data",
@@ -19430,7 +19430,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.587327073449075
+   "age_days": 49.80145011027778
   },
   {
    "id": "ai-aetherya/mcp",
@@ -19477,7 +19477,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.58177630871528
+   "age_days": 49.7958994112963
   },
   {
    "id": "ai-azquo/azquo",
@@ -19516,7 +19516,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.57836802523148
+   "age_days": 49.79249107356482
   },
   {
    "id": "io-github-zebudata/korea-commerce-data",
@@ -19557,7 +19557,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.49224343738426
+   "age_days": 49.70636633084491
   },
   {
    "id": "ai-agentmash/agentmash",
@@ -19595,7 +19595,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.26023385591435
+   "age_days": 49.47435694230324
   },
   {
    "id": "ai-audo/audo",
@@ -19632,7 +19632,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 49.05599365171296
+   "age_days": 49.27011670680556
   },
   {
    "id": "ai-boon/boon",
@@ -19668,7 +19668,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.75594102070602
+   "age_days": 48.97006405070602
   },
   {
    "id": "com-torrent100/korea-travel-demand",
@@ -19707,7 +19707,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.6607549671875
+   "age_days": 48.87487787258102
   },
   {
    "id": "ai-autovox/autovox",
@@ -19744,7 +19744,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.5773551094213
+   "age_days": 48.79147816059027
   },
   {
    "id": "ai-artemisgtm/gtm-engineer",
@@ -19780,7 +19780,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.543264289189814
+   "age_days": 48.75738735056713
   },
   {
    "id": "app-1ts-browserhere/browserhere",
@@ -19818,7 +19818,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.46163029048611
+   "age_days": 48.67575317248842
   },
   {
    "id": "ai-buzzberg/mcp",
@@ -19856,7 +19856,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.36148544878472
+   "age_days": 48.575608467662036
   },
   {
    "id": "ai-askgina/gina",
@@ -19892,7 +19892,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.23566326722222
+   "age_days": 48.44978632770833
   },
   {
    "id": "ai-askgina/spot",
@@ -19928,7 +19928,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.23565725391204
+   "age_days": 48.44978031380787
   },
   {
    "id": "ai-askgina/perps",
@@ -19964,7 +19964,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.17681481525463
+   "age_days": 48.3909378755787
   },
   {
    "id": "ai-askgina/predictions",
@@ -20000,7 +20000,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.17681101453704
+   "age_days": 48.39093407460648
   },
   {
    "id": "com-browser-use/browser-use",
@@ -20048,7 +20048,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.059839203020836
+   "age_days": 48.273962084201386
   },
   {
    "id": "com-insightfulpipe/notion",
@@ -20085,7 +20085,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.057289860439816
+   "age_days": 48.271412791469906
   },
   {
    "id": "com-insightfulpipe/postgresql",
@@ -20123,7 +20123,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.05707303981482
+   "age_days": 48.271195964351854
   },
   {
    "id": "com-insightfulpipe/shopify",
@@ -20161,7 +20161,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.057010306423614
+   "age_days": 48.27113309155093
   },
   {
    "id": "com-insightfulpipe/slack",
@@ -20198,7 +20198,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.05696311893518
+   "age_days": 48.27108603376158
   },
   {
    "id": "com-insightfulpipe/stripe",
@@ -20235,7 +20235,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.05690927217593
+   "age_days": 48.27103208038194
   },
   {
    "id": "com-insightfulpipe/youtube",
@@ -20273,7 +20273,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 48.05664626631945
+   "age_days": 48.27076906548611
   },
   {
    "id": "ai-booqer/booqer",
@@ -20311,7 +20311,7 @@
      "short-description"
     ]
    },
-   "age_days": 48.00857627335648
+   "age_days": 48.22269930326389
   },
   {
    "id": "com-textforagents/browser-rehearsal-range",
@@ -20348,7 +20348,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.940007585324075
+   "age_days": 48.1541304637963
   },
   {
    "id": "ae-waggle/vera",
@@ -20386,7 +20386,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.76558573369213
+   "age_days": 47.979708847557866
   },
   {
    "id": "ai-betslipdoctor/mcp",
@@ -20422,7 +20422,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.753432264918985
+   "age_days": 47.96755530555556
   },
   {
    "id": "ai-adkix/adkix",
@@ -20459,7 +20459,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.6735435315625
+   "age_days": 47.887666637708335
   },
   {
    "id": "ai-arihaan/jobs",
@@ -20495,7 +20495,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.58958085769676
+   "age_days": 47.80370392056713
   },
   {
    "id": "dev-agentdiet/github-audit",
@@ -20533,7 +20533,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.52229970340278
+   "age_days": 47.736422693067134
   },
   {
    "id": "dev-agentdiet/shopify-spy",
@@ -20570,7 +20570,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.52219270525463
+   "age_days": 47.73631548859954
   },
   {
    "id": "dev-agentdiet/shopify-intel",
@@ -20607,7 +20607,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.522076043055556
+   "age_days": 47.73619882653935
   },
   {
    "id": "com-faceabot/youtube",
@@ -20644,7 +20644,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.45415317934028
+   "age_days": 47.66827597971064
   },
   {
    "id": "ai-bnbgenius/mcp",
@@ -20681,7 +20681,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.323292382280094
+   "age_days": 47.53741541548611
   },
   {
    "id": "ai-trendsapi/market-research",
@@ -20720,7 +20720,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.27757912728009
+   "age_days": 47.491701967395834
   },
   {
    "id": "ai-trendsapi/youtube",
@@ -20761,7 +20761,7 @@
      "short-description"
     ]
    },
-   "age_days": 47.27700178736111
+   "age_days": 47.49112459128472
   },
   {
    "id": "ai-trendsmcp/market-research",
@@ -20799,7 +20799,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.276720446712964
+   "age_days": 47.49084328666667
   },
   {
    "id": "ai-trendsmcp/youtube",
@@ -20839,7 +20839,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 47.27635906056713
+   "age_days": 47.490481864432866
   },
   {
    "id": "com-skaidigital/shopify-speed-check",
@@ -20876,7 +20876,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.68820534847222
+   "age_days": 46.902328132152775
   },
   {
    "id": "ai-blinibot/agent-lounge",
@@ -20912,7 +20912,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.59154422613426
+   "age_days": 46.805667263611106
   },
   {
    "id": "ai-alwen/alwen",
@@ -20948,7 +20948,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.566707518923614
+   "age_days": 46.78083059017361
   },
   {
    "id": "ai-bumblebox/mail",
@@ -20985,7 +20985,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.4480707553125
+   "age_days": 46.66219377831018
   },
   {
    "id": "ai-1court-state/court-directory",
@@ -21022,7 +21022,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.39544557159722
+   "age_days": 46.60956868082176
   },
   {
    "id": "academy-ase/periodic-system",
@@ -21058,7 +21058,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.26129897212963
+   "age_days": 46.475422091689815
   },
   {
    "id": "com-textforagents/downloadbridge-browser-download-delivery",
@@ -21095,7 +21095,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 46.03859270246527
+   "age_days": 46.252715580752316
   },
   {
    "id": "com-transcriptfetch/youtube-transcripts",
@@ -21132,7 +21132,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 45.61083274591435
+   "age_days": 45.824955541608794
   },
   {
    "id": "ai-appgoat/mcp",
@@ -21170,7 +21170,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 45.37930273596065
+   "age_days": 45.59342580145833
   },
   {
    "id": "io-github-projectworks007/shopify-store-audits",
@@ -21207,7 +21207,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 45.32086956447917
+   "age_days": 45.53499233642361
   },
   {
    "id": "io-github-100monkeys-ai/carbon-forge",
@@ -21253,7 +21253,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 45.11880447590278
+   "age_days": 45.33292741388889
   },
   {
    "id": "ai-aivikings/registrar",
@@ -21291,7 +21291,7 @@
      "short-description"
     ]
    },
-   "age_days": 44.79382130457176
+   "age_days": 45.007944380486116
   },
   {
    "id": "io-github-rwb3n/youtube-transcripts",
@@ -21331,7 +21331,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 44.61795563303241
+   "age_days": 44.832078421666665
   },
   {
    "id": "ai-brevium/agent-puzzle-bounty",
@@ -21367,7 +21367,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 44.59795018136574
+   "age_days": 44.812073207141204
   },
   {
    "id": "com-amazonaws-us-east-1-execute-api-4fucgqu5if/agent-platform-rules",
@@ -21404,7 +21404,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 44.52644323175926
+   "age_days": 44.74056599881945
   },
   {
    "id": "agency-zoll/ausfuhr",
@@ -21440,7 +21440,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 44.52023955002315
+   "age_days": 44.73436266068287
   },
   {
    "id": "ai-apiant/apiant",
@@ -21478,7 +21478,7 @@
      "short-description"
     ]
    },
-   "age_days": 44.33142060200232
+   "age_days": 44.54554366912037
   },
   {
    "id": "com-robinsonaisystems/github",
@@ -21514,7 +21514,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 44.31194354386574
+   "age_days": 44.52606653547454
   },
   {
    "id": "io-github-catalyst-labs-dev/youtube-transcript-api",
@@ -21553,7 +21553,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 43.904500582465275
+   "age_days": 44.11862336921296
   },
   {
    "id": "io-github-ctcbyzx/baizhi-cloud-browser",
@@ -21592,7 +21592,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 43.74612516081018
+   "age_days": 43.96024802871528
   },
   {
    "id": "io-github-ginugokz/ats-zero-browser-gateway",
@@ -21631,7 +21631,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 43.64361700528935
+   "age_days": 43.85773987140046
   },
   {
    "id": "ai-auxen/auxen",
@@ -21667,7 +21667,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 43.21814268689815
+   "age_days": 43.43226573755787
   },
   {
    "id": "com-altfndata/altfinance-mcp",
@@ -21712,7 +21712,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 43.17736568459491
+   "age_days": 43.391488547175925
   },
   {
    "id": "kr-vlsi/vlsi-korea",
@@ -21750,7 +21750,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.88867002752315
+   "age_days": 43.10279292034722
   },
   {
    "id": "ai-atlaso/mcp",
@@ -21786,7 +21786,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.74509738017361
+   "age_days": 42.95922043724537
   },
   {
    "id": "ai-attestari/attestari",
@@ -21832,7 +21832,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.429336464375005
+   "age_days": 42.643459520243056
   },
   {
    "id": "ai-bindry/bindry",
@@ -21871,7 +21871,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.32834144474537
+   "age_days": 42.542464483796294
   },
   {
    "id": "ai-agentlookups/greenlight",
@@ -21907,7 +21907,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.267310996504634
+   "age_days": 42.481434083958334
   },
   {
    "id": "ai-bugtape/bugtape-demo",
@@ -21945,7 +21945,7 @@
      "short-description"
     ]
    },
-   "age_days": 42.23254566158565
+   "age_days": 42.446668685729165
   },
   {
    "id": "ad-getle/leads",
@@ -21981,7 +21981,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 42.182926837337966
+   "age_days": 42.39704995630787
   },
   {
    "id": "ai-chipp/chipp-memory",
@@ -22019,7 +22019,7 @@
      "short-description"
     ]
    },
-   "age_days": 42.037142282465275
+   "age_days": 42.25126511877315
   },
   {
    "id": "com-microsoft/playwright-cloud-browsers",
@@ -22056,7 +22056,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.78211138179398
+   "age_days": 41.99623430053241
   },
   {
    "id": "ai-atmy/air-quality",
@@ -22101,7 +22101,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.719491025532406
+   "age_days": 41.93361408199074
   },
   {
    "id": "com-aiakiv/memory",
@@ -22138,7 +22138,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.58773017413195
+   "age_days": 41.80185300322917
   },
   {
    "id": "io-github-insanedevhq/shopify-store-leads",
@@ -22178,7 +22178,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.55393867431713
+   "age_days": 41.768061450972226
   },
   {
    "id": "fit-memory/memory-fit",
@@ -22214,7 +22214,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.43882807626157
+   "age_days": 41.65295089738426
   },
   {
    "id": "ai-b77/fibalo",
@@ -22250,7 +22250,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.40104980820602
+   "age_days": 41.61517285572917
   },
   {
    "id": "io-github-brianshin22/youtube-translate",
@@ -22289,7 +22289,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.253261679085654
+   "age_days": 41.467384465740736
   },
   {
    "id": "dev-shveik/agbrowser",
@@ -22327,7 +22327,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.234006268645835
+   "age_days": 41.44812914628472
   },
   {
    "id": "ai-blaze-app/blaze",
@@ -22364,7 +22364,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.196433755266206
+   "age_days": 41.41055679304398
   },
   {
    "id": "ai-aeoengine/best-ai-search-agency-aeo-report",
@@ -22402,7 +22402,7 @@
      "short-description"
     ]
    },
-   "age_days": 41.17578075201389
+   "age_days": 41.389903854918984
   },
   {
    "id": "co-bibigpt/youtube-video-summarizer",
@@ -22439,7 +22439,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 41.01958988189815
+   "age_days": 41.23371268318287
   },
   {
    "id": "io-github-dancerdan15/shopify-store-catalog-mcp",
@@ -22478,7 +22478,7 @@
      "short-description"
     ]
    },
-   "age_days": 40.79966414145833
+   "age_days": 41.01378691956019
   },
   {
    "id": "io-github-sumitrmardy/shopify-store-products",
@@ -22518,7 +22518,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.736857910092596
+   "age_days": 40.950980680914356
   },
   {
    "id": "ai-akaphone/akaphone",
@@ -22556,7 +22556,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.6710488147338
+   "age_days": 40.88517189020833
   },
   {
    "id": "ai-bobos/dispatcher",
@@ -22593,7 +22593,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.513493962881945
+   "age_days": 40.72761699576389
   },
   {
    "id": "io-github-myworkingmemory/shopify-store-extractor",
@@ -22632,7 +22632,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.508483749282405
+   "age_days": 40.72260652269676
   },
   {
    "id": "ai-assistable/assistable",
@@ -22670,7 +22670,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.351962124942126
+   "age_days": 40.56608518339121
   },
   {
    "id": "io-github-0xvector0/iris",
@@ -22709,7 +22709,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.14433259171296
+   "age_days": 40.3584555499537
   },
   {
    "id": "com-superagnt/youtube-data",
@@ -22747,7 +22747,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.101446884872686
+   "age_days": 40.315569681273146
   },
   {
    "id": "ai-brownmatter/brainz",
@@ -22786,7 +22786,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 40.05704272069445
+   "age_days": 40.271165745578706
   },
   {
    "id": "ai-youtube-transcript/youtube-transcript",
@@ -22825,7 +22825,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.94442978923611
+   "age_days": 40.158552592789356
   },
   {
    "id": "io-github-0nork/0nmcp",
@@ -22872,7 +22872,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.8323563297338
+   "age_days": 40.046479302037035
   },
   {
    "id": "finance-betteroff/public",
@@ -22908,7 +22908,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.768314853125
+   "age_days": 39.98243770827546
   },
   {
    "id": "finance-betteroff/mcp",
@@ -22944,7 +22944,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.76820267550926
+   "age_days": 39.98232553087963
   },
   {
    "id": "io-github-corent1robert/shopify-app-developer-contacts",
@@ -22983,7 +22983,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.71558221949074
+   "age_days": 39.929704998125
   },
   {
    "id": "ai-aiphotoanimator/photo-animator",
@@ -23020,7 +23020,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.71415676578704
+   "age_days": 39.92827984318287
   },
   {
    "id": "ai-cloudbrowser/mcp",
@@ -23058,7 +23058,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.68347472498843
+   "age_days": 39.89759760778935
   },
   {
    "id": "com-speaktoyourdatabase/styd",
@@ -23096,7 +23096,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.604583997534725
+   "age_days": 39.81870688680556
   },
   {
    "id": "com-speaktoyourdatabase/odoo-mcp",
@@ -23134,7 +23134,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.60447217390046
+   "age_days": 39.818595063402775
   },
   {
    "id": "dev-repomemory/repomemory",
@@ -23173,7 +23173,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.59905256630787
+   "age_days": 39.81317538813657
   },
   {
    "id": "ai-budgetseo/budget-seo-mcp",
@@ -23213,7 +23213,7 @@
      "short-description"
     ]
    },
-   "age_days": 39.540521024606484
+   "age_days": 39.754644049189814
   },
   {
    "id": "ai-asms/asms",
@@ -23251,7 +23251,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.36543134601852
+   "age_days": 39.579554405023146
   },
   {
    "id": "gg-scrappy/cloud-browser",
@@ -23290,7 +23290,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 39.29664020452547
+   "age_days": 39.51076308201389
   },
   {
    "id": "io-github-donniertf-hub/jp-laws-search-mcp",
@@ -23329,7 +23329,7 @@
      "short-description"
     ]
    },
-   "age_days": 39.22863511600694
+   "age_days": 39.44275787715278
   },
   {
    "id": "ai-brainattic/knowledge-base",
@@ -23366,7 +23366,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.78529206832176
+   "age_days": 38.999415094999996
   },
   {
    "id": "com-getdeeprecall/memory",
@@ -23403,7 +23403,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.52836552662037
+   "age_days": 38.74248835412037
   },
   {
    "id": "ai-hyperresearch/answers",
@@ -23439,7 +23439,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.492890619907406
+   "age_days": 38.70701346568287
   },
   {
    "id": "ai-alvinsclub-studio/studio",
@@ -23476,7 +23476,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.431561216087964
+   "age_days": 38.64568428765046
   },
   {
    "id": "ai-alvinsclub-studio/channel",
@@ -23513,7 +23513,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.431559310254634
+   "age_days": 38.645682382106486
   },
   {
    "id": "ai-alvinsclub-studio/brandpilot",
@@ -23550,7 +23550,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.431557453159726
+   "age_days": 38.645680525138886
   },
   {
    "id": "com-statejar/memory",
@@ -23589,7 +23589,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.33526013835648
+   "age_days": 38.549382962175926
   },
   {
    "id": "ai-alvinsclub-studio/seo",
@@ -23625,7 +23625,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 38.292832558599535
+   "age_days": 38.506955630289355
   },
   {
    "id": "agency-thirdhemisphere/ai-authority-index",
@@ -23663,7 +23663,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.93653846046296
+   "age_days": 38.150661571203706
   },
   {
    "id": "dev-workers-deanhiki-krtools/korean-tools",
@@ -23701,7 +23701,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.898225373252316
+   "age_days": 38.1123482784838
   },
   {
    "id": "com-vidskim/youtube",
@@ -23738,7 +23738,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.843595536122685
+   "age_days": 38.05771833068287
   },
   {
    "id": "ai-aldro/tax",
@@ -23774,7 +23774,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.7943900844213
+   "age_days": 38.00851315915509
   },
   {
    "id": "ai-beexcellent/reference",
@@ -23811,7 +23811,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.68035985114583
+   "age_days": 37.89448289280093
   },
   {
    "id": "ai-beexcellent/excellent",
@@ -23849,7 +23849,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.68035789287037
+   "age_days": 37.894480934861114
   },
   {
    "id": "finance-midni/midni",
@@ -23885,7 +23885,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 37.19570079827547
+   "age_days": 37.409823652002316
   },
   {
    "id": "ai-alphaquantlabs/propertycheck",
@@ -23924,7 +23924,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 36.830748047291664
+   "age_days": 37.044871120092594
   },
   {
    "id": "org-prostitutionlaws/prostitutionlaws",
@@ -23961,7 +23961,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 36.40299019165509
+   "age_days": 36.61711294646991
   },
   {
    "id": "io-github-pipeworx-io/figma",
@@ -24008,7 +24008,7 @@
      "short-description"
     ]
    },
-   "age_days": 36.232431025416666
+   "age_days": 36.44655395887732
   },
   {
    "id": "io-github-0200project/base-transaction-decoder",
@@ -24044,7 +24044,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 36.14827361153935
+   "age_days": 36.3623965949537
   },
   {
    "id": "co-civai-nova/mcp-browsergpt-browser-control",
@@ -24081,7 +24081,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.734114923969905
+   "age_days": 35.94823780543982
   },
   {
    "id": "co-civai-nova/mcp-slack-android",
@@ -24117,7 +24117,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.73378725085649
+   "age_days": 35.94791016601852
   },
   {
    "id": "ai-wondel/youtube",
@@ -24156,7 +24156,7 @@
      "short-description"
     ]
    },
-   "age_days": 35.57285729861111
+   "age_days": 35.786980102291665
   },
   {
    "id": "ai-wondel/google-search",
@@ -24195,7 +24195,7 @@
      "short-description"
     ]
    },
-   "age_days": 35.57284506877315
+   "age_days": 35.786967907881944
   },
   {
    "id": "ai-bobwork/emailwarmup",
@@ -24234,7 +24234,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.54903804646991
+   "age_days": 35.76316107913194
   },
   {
    "id": "ae-projectory/mcp",
@@ -24270,7 +24270,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.41666448694445
+   "age_days": 35.63078760152778
   },
   {
    "id": "ai-botappetit/bot-appetit",
@@ -24306,7 +24306,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.3583060015625
+   "age_days": 35.57242903012732
   },
   {
    "id": "ai-aigamedev/aigamedev",
@@ -24342,7 +24342,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.35448009938658
+   "age_days": 35.56860317767361
   },
   {
    "id": "app-tuper/github-repos",
@@ -24381,7 +24381,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.244630841354166
+   "age_days": 35.458753841099536
   },
   {
    "id": "io-github-pipeworx-io/korea-tenders",
@@ -24428,7 +24428,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.237628943379626
+   "age_days": 35.451751838831015
   },
   {
    "id": "finance-norman/mcp-server",
@@ -24465,7 +24465,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.21993595390047
+   "age_days": 35.43405880729166
   },
   {
    "id": "io-github-pipeworx-io/mobility-database",
@@ -24511,7 +24511,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 35.02701045662037
+   "age_days": 35.24113334215278
   },
   {
    "id": "io-github-0xhedgehood/hedgehood-options",
@@ -24556,7 +24556,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.99950922665509
+   "age_days": 35.21363219021991
   },
   {
    "id": "ai-bluebed-property/new-launches",
@@ -24594,7 +24594,7 @@
      "short-description"
     ]
    },
-   "age_days": 34.951928180300925
+   "age_days": 35.16605121422454
   },
   {
    "id": "com-sheetsfinance/sheetsfinance",
@@ -24632,7 +24632,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.78634412703703
+   "age_days": 35.00046698550926
   },
   {
    "id": "se-borsdatabasen/mcp",
@@ -24672,7 +24672,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.7153826765625
+   "age_days": 34.92950556008102
   },
   {
    "id": "ad-pantheon/mcp",
@@ -24709,7 +24709,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.60291812806713
+   "age_days": 34.817041246469906
   },
   {
    "id": "ai-aisma/aisma",
@@ -24747,7 +24747,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.56398700381944
+   "age_days": 34.778110080185186
   },
   {
    "id": "io-github-akhilrajesh213/youtube-channel-scraper",
@@ -24788,7 +24788,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.45251957946759
+   "age_days": 34.6666423666088
   },
   {
    "id": "io-github-0xmassi/webclaw",
@@ -24834,7 +24834,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.451663604340276
+   "age_days": 34.665786567326386
   },
   {
    "id": "ai-agentblueprint/agent-blueprint",
@@ -24870,7 +24870,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.367826339479166
+   "age_days": 34.58194943025463
   },
   {
    "id": "ai-adrails/adrails",
@@ -24907,7 +24907,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.276233910532405
+   "age_days": 34.49035701559028
   },
   {
    "id": "io-github-pipeworx-io/notion-connect",
@@ -24954,7 +24954,7 @@
      "short-description"
     ]
    },
-   "age_days": 34.23193201174769
+   "age_days": 34.446054940023146
   },
   {
    "id": "ai-bidbetter/collector-car-values",
@@ -24990,7 +24990,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.20169634085648
+   "age_days": 34.41581938086806
   },
   {
    "id": "ai-agentasy/cronjob",
@@ -25026,7 +25026,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.137655946655094
+   "age_days": 34.35177903780093
   },
   {
    "id": "ad-apogee/apogee",
@@ -25062,7 +25062,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.1275666216088
+   "age_days": 34.341689740706016
   },
   {
    "id": "finance-keepup/keepup",
@@ -25098,7 +25098,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.06330682956018
+   "age_days": 34.27742968349537
   },
   {
    "id": "ai-aibotoffice/bot-office",
@@ -25142,7 +25142,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 34.055568263865744
+   "age_days": 34.26969134278935
   },
   {
    "id": "ad-tide/mcp",
@@ -25180,7 +25180,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.84555395001158
+   "age_days": 34.05967706804398
   },
   {
    "id": "africa-lomi/mcp",
@@ -25223,7 +25223,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.62304310609954
+   "age_days": 33.83716621946759
   },
   {
    "id": "ai-agentcv/registry",
@@ -25259,7 +25259,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.585421898356486
+   "age_days": 33.79954498880787
   },
   {
    "id": "ai-ankidecks/ankidecks",
@@ -25297,7 +25297,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.556259221134255
+   "age_days": 33.77038229060185
   },
   {
    "id": "com-quarralabs/youtube-transcript-scraper",
@@ -25337,7 +25337,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.52964359528935
+   "age_days": 33.743766392372684
   },
   {
    "id": "io-github-youtube-transcript-dev/youtube-transcript-mcp",
@@ -25377,7 +25377,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.40970122440972
+   "age_days": 33.62382401175926
   },
   {
    "id": "ai-bananabread/bananabread",
@@ -25413,7 +25413,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.33802439002315
+   "age_days": 33.55214743483796
   },
   {
    "id": "co-trysubstrate/memory",
@@ -25451,7 +25451,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.312002340474535
+   "age_days": 33.526125169733795
   },
   {
    "id": "ai-wakeshift/slackline",
@@ -25487,7 +25487,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.14418703612268
+   "age_days": 33.358309951840276
   },
   {
    "id": "com-scriptmasterlabs/agent-browser",
@@ -25524,7 +25524,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 33.02902689466435
+   "age_days": 33.24314977350694
   },
   {
    "id": "io-github-pipeworx-io/slack-connect",
@@ -25571,7 +25571,7 @@
      "short-description"
     ]
    },
-   "age_days": 33.025879519861114
+   "age_days": 33.24000243114583
   },
   {
    "id": "ai-algoriq/mcp",
@@ -25608,7 +25608,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.89902905627315
+   "age_days": 33.11315213052083
   },
   {
    "id": "com-optionclaws/options-trading",
@@ -25645,7 +25645,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.880966172314814
+   "age_days": 33.09508893819444
   },
   {
    "id": "com-transcriptapi/youtube-transcript-and-youtube-search",
@@ -25682,7 +25682,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.78590734450232
+   "age_days": 33.000030140335646
   },
   {
    "id": "ai-privasearch/privasearch",
@@ -25718,7 +25718,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.76939831886574
+   "age_days": 32.983521162361114
   },
   {
    "id": "app-mcpharbor/mcp-harbor-search",
@@ -25754,7 +25754,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.50569646578703
+   "age_days": 32.719819302395834
   },
   {
    "id": "ai-konshus/memory",
@@ -25790,7 +25790,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.37859636126157
+   "age_days": 32.592719196643515
   },
   {
    "id": "ai-boqo/boqo",
@@ -25828,7 +25828,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.36565061811343
+   "age_days": 32.57977364722222
   },
   {
    "id": "ai-amdahl/amdahl",
@@ -25864,7 +25864,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.308589453518515
+   "age_days": 32.52271252445602
   },
   {
    "id": "ai-brownpaper/brownpaper",
@@ -25900,7 +25900,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.27305206252315
+   "age_days": 32.487175087256944
   },
   {
    "id": "io-github-pipeworx-io/stripe-connect",
@@ -25947,7 +25947,7 @@
      "short-description"
     ]
    },
-   "age_days": 32.240121256354165
+   "age_days": 32.454244061898144
   },
   {
    "id": "ai-augmap/maps",
@@ -25986,7 +25986,7 @@
      "short-description"
     ]
    },
-   "age_days": 32.231891187430556
+   "age_days": 32.446014242222226
   },
   {
    "id": "ai-agentgates/compute",
@@ -26022,7 +26022,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.16766813289352
+   "age_days": 32.38179122280092
   },
   {
    "id": "ac-mizan/registry",
@@ -26058,7 +26058,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 32.12824754200232
+   "age_days": 32.34237066278936
   },
   {
    "id": "co-awsys/links",
@@ -26094,7 +26094,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.9492650530787
+   "age_days": 32.16338782052083
   },
   {
    "id": "finance-gale/market-metrics",
@@ -26132,7 +26132,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.85540172931713
+   "age_days": 32.06952458387731
   },
   {
    "id": "ai-ankra/platform",
@@ -26171,7 +26171,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.658167993680557
+   "age_days": 31.87229106236111
   },
   {
    "id": "ai-ankra/docs",
@@ -26208,7 +26208,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.65816163640046
+   "age_days": 31.872284705266207
   },
   {
    "id": "ai-anam/anam",
@@ -26247,7 +26247,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.587933162766205
+   "age_days": 31.802056232974536
   },
   {
    "id": "com-browsersolver/mcp",
@@ -26296,7 +26296,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.584607365092594
+   "age_days": 31.798730245844904
   },
   {
    "id": "com-drawstoday/lottery-numbers",
@@ -26332,7 +26332,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.57173731070602
+   "age_days": 31.78586007726852
   },
   {
    "id": "com-drawstoday/fair-random",
@@ -26368,7 +26368,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.571733939189816
+   "age_days": 31.785856705937498
   },
   {
    "id": "ai-avasis-agents/avasis",
@@ -26404,7 +26404,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.546519569560186
+   "age_days": 31.760642619652778
   },
   {
    "id": "ai-artil/artil",
@@ -26441,7 +26441,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.49795932726852
+   "age_days": 31.712082388275466
   },
   {
    "id": "ai-artifactry/artifactry",
@@ -26477,7 +26477,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.336183304224537
+   "age_days": 31.550306365393517
   },
   {
    "id": "ai-28in28/agent-service-desk",
@@ -26513,7 +26513,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.120117332268517
+   "age_days": 31.334240441307873
   },
   {
    "id": "io-github-kamilobstawskiagent-ux/webskan",
@@ -26553,7 +26553,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 31.111514459791668
+   "age_days": 31.325637220023147
   },
   {
    "id": "io-github-fernando-moretes/moretes-aws-architect-mcp",
@@ -26599,7 +26599,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 30.4130899137037
+   "age_days": 30.627212674479168
   },
   {
    "id": "ai-unbidden/financemcp",
@@ -26638,44 +26638,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 30.3959379540625
-  },
-  {
-   "id": "ai-campaignpack/campaignpack",
-   "name": "ai.campaignpack/campaignpack",
-   "namespace": "ai.campaignpack",
-   "namespace_slug": "ai-campaignpack",
-   "short": "campaignpack",
-   "short_slug": "campaignpack",
-   "title": "Campaign Pack",
-   "description": "Turn a product photo and a brief into a full ad campaign: scripts, stills, client-ready PDF.",
-   "version": "0.1.1",
-   "website": "https://campaignpack.ai",
-   "remotes": [
-    {
-     "type": "streamable-http",
-     "url": "https://tools.campaignpack.ai/mcp",
-     "headers": [],
-     "has_secret": false
-    }
-   ],
-   "packages": [],
-   "repository": "https://github.com/campaignpack/campaignpack-mcp",
-   "github": "campaignpack/campaignpack-mcp",
-   "category": "marketing-seo",
-   "tags": [
-    "marketing-seo",
-    "remote"
-   ],
-   "published": "2026-11-07T20:19:20.415988Z",
-   "updated": "2026-11-07T20:19:20.415988Z",
-   "status": "active",
-   "pricing": null,
-   "quality": {
-    "indexable": true,
-    "reasons": []
-   },
-   "age_days": 30.264507025879627
+   "age_days": 30.610060817604168
   },
   {
    "id": "com-thenextgennexus/finance-mcp-server",
@@ -26716,7 +26679,7 @@
      "short-description"
     ]
    },
-   "age_days": 30.1495076115625
+   "age_days": 30.36363046957176
   },
   {
    "id": "com-thenextgennexus/github-mcp-server",
@@ -26757,7 +26720,7 @@
      "short-description"
     ]
    },
-   "age_days": 30.149504493969907
+   "age_days": 30.363627484988424
   },
   {
    "id": "com-thenextgennexus/playwright-mcp-server",
@@ -26797,7 +26760,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 30.149479309363425
+   "age_days": 30.36360222767361
   },
   {
    "id": "com-thenextgennexus/yahoo-finance-mcp-server",
@@ -26837,7 +26800,7 @@
      "short-description"
     ]
    },
-   "age_days": 30.149438777557872
+   "age_days": 30.363561635277776
   },
   {
    "id": "com-thenextgennexus/youtube-media-mcp-server",
@@ -26878,7 +26841,7 @@
      "short-description"
     ]
    },
-   "age_days": 30.149436565393522
+   "age_days": 30.363559361400462
   },
   {
    "id": "agency-granek-signal/signal",
@@ -26914,7 +26877,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 30.106973178993055
+   "age_days": 30.321096291030095
   },
   {
    "id": "ai-aimochi/notes",
@@ -26953,7 +26916,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.932153027881945
+   "age_days": 30.14627610545139
   },
   {
    "id": "com-a2awire/data-cve-security-advisory-vulnerability-database",
@@ -26991,7 +26954,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.43646153775463
+   "age_days": 29.6505844290625
   },
   {
    "id": "com-a2awire/data-exploit-db-exploit-database-proof-of-concept",
@@ -27028,7 +26991,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.43631005622685
+   "age_days": 29.650432947314812
   },
   {
    "id": "com-a2awire/data-aws-news-cloud-service-update-announcement",
@@ -27064,7 +27027,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.431519735972223
+   "age_days": 29.64564250321759
   },
   {
    "id": "academy-serviceengineer/se-ai",
@@ -27101,7 +27064,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.43068184230324
+   "age_days": 29.6448049615625
   },
   {
    "id": "ai-memorybrain/memorybrain",
@@ -27139,7 +27102,7 @@
      "short-description"
     ]
    },
-   "age_days": 29.31049655015046
+   "age_days": 29.52461938519676
   },
   {
    "id": "com-a2awire/data-github-changelog-platform-change-announcement",
@@ -27176,7 +27139,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.28169752170139
+   "age_days": 29.495820520127314
   },
   {
    "id": "com-a2awire/data-trending-repository-new-github-repo-discovery",
@@ -27213,7 +27176,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.28148197141204
+   "age_days": 29.49560496865741
   },
   {
    "id": "com-woodroar/chainsaws",
@@ -27249,7 +27212,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.23938613008102
+   "age_days": 29.45350889527778
   },
   {
    "id": "io-github-youtube-transcript-dev/removebackground",
@@ -27288,7 +27251,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.231782958680554
+   "age_days": 29.445905746284726
   },
   {
    "id": "io-github-youtube-transcript-dev/sociallinks",
@@ -27327,7 +27290,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.231781756979164
+   "age_days": 29.44590454451389
   },
   {
    "id": "com-browserssh/browser-ssh",
@@ -27366,7 +27329,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 29.219929254212964
+   "age_days": 29.434052134756946
   },
   {
    "id": "com-usegithubthing/ugt",
@@ -27448,7 +27411,7 @@
      "short-description"
     ]
    },
-   "age_days": 29.030716419525465
+   "age_days": 29.24483940990741
   },
   {
    "id": "ai-aiadvisorlab/teamops",
@@ -27484,7 +27447,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.93302115449074
+   "age_days": 29.14714423355324
   },
   {
    "id": "ai-apitree/apitree",
@@ -27523,7 +27486,7 @@
      "short-description"
     ]
    },
-   "age_days": 28.627238040983798
+   "age_days": 28.84136110724537
   },
   {
    "id": "dev-tanod/finance",
@@ -27560,7 +27523,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.542298163715277
+   "age_days": 28.756421020706018
   },
   {
    "id": "com-lawstronaut/lawstronaut-mcp",
@@ -27599,7 +27562,7 @@
      "short-description"
     ]
    },
-   "age_days": 28.451227118217595
+   "age_days": 28.665349884606485
   },
   {
    "id": "ae-mrk/dubai-property",
@@ -27635,7 +27598,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.3876327028125
+   "age_days": 28.601755817812503
   },
   {
    "id": "ai-beefi/mcp",
@@ -27672,7 +27635,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.340570611759258
+   "age_days": 28.55469365403935
   },
   {
    "id": "finance-heed/mcp",
@@ -27708,7 +27671,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.286294725717593
+   "age_days": 28.500417579814815
   },
   {
    "id": "ai-avlira/back-office",
@@ -27744,7 +27707,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.279650697025463
+   "age_days": 28.493773746666665
   },
   {
    "id": "ae-employerofrecord/moha",
@@ -27780,7 +27743,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.04263380747685
+   "age_days": 28.25675692318287
   },
   {
    "id": "ae-employerofrecord/moha-account",
@@ -27818,7 +27781,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 28.04263141
+   "age_days": 28.256754525555557
   },
   {
    "id": "io-github-cocomoon612/naver-korea-search",
@@ -27858,7 +27821,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.976199211550927
+   "age_days": 28.190322112511573
   },
   {
    "id": "io-github-cocomoon612/korea-retail-data",
@@ -27897,7 +27860,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.976186886238423
+   "age_days": 28.190309787685184
   },
   {
    "id": "dev-pages-wagner-data-services/shopify-catalog-import",
@@ -27934,7 +27897,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.939275256886575
+   "age_days": 28.15339803991898
   },
   {
    "id": "io-github-wulfcare/shopify-app-reviews",
@@ -27973,7 +27936,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.902499760659722
+   "age_days": 28.116622530462962
   },
   {
    "id": "com-quantafinance/deal-check",
@@ -28009,7 +27972,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.83034632002315
+   "age_days": 28.04446917908565
   },
   {
    "id": "dev-kognite/memory",
@@ -28054,7 +28017,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.796844250625
+   "age_days": 28.010967073217596
   },
   {
    "id": "com-oskivo/shopify",
@@ -28092,7 +28055,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.709970558564812
+   "age_days": 27.924093343113427
   },
   {
    "id": "dev-workers-cybermax-tools-cybermax/shopify-scraper",
@@ -28132,7 +28095,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.66957919060185
+   "age_days": 27.883701973344905
   },
   {
    "id": "ai-buzzabout/mcp",
@@ -28171,7 +28134,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.490366196898147
+   "age_days": 27.704489216805555
   },
   {
    "id": "ai-augmentev/fabric-verify",
@@ -28216,7 +28179,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.48396213105324
+   "age_days": 27.698085185694442
   },
   {
    "id": "finance-balans/balans-finance",
@@ -28252,7 +28215,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.42457403547454
+   "age_days": 27.63869689116898
   },
   {
    "id": "io-github-ceadigital/instagram-tiktok-youtube-transcript-scraper",
@@ -28290,7 +28253,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.416152839594908
+   "age_days": 27.630275626122682
   },
   {
    "id": "ai-arvx/arvx",
@@ -28328,7 +28291,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.351365405914354
+   "age_days": 27.56548846679398
   },
   {
    "id": "ai-beliefstate/investor-research",
@@ -28372,7 +28335,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.326584331122685
+   "age_days": 27.54070737244213
   },
   {
    "id": "io-github-ceadigital/shopify-store-leads-products-scraper",
@@ -28410,7 +28373,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.323314657685184
+   "age_days": 27.53743743689815
   },
   {
    "id": "ai-bluerate/loan-officers",
@@ -28447,7 +28410,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.321720687141205
+   "age_days": 27.53584372050926
   },
   {
    "id": "ai-agent-bev/library",
@@ -28483,7 +28446,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.240476883333333
+   "age_days": 27.45459998443287
   },
   {
    "id": "ai-a2uicatalog/catalog",
@@ -28519,7 +28482,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.237562862858795
+   "age_days": 27.45168597121528
   },
   {
    "id": "ai-a2uicatalog/docs",
@@ -28556,7 +28519,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.23755805815972
+   "age_days": 27.451681166377313
   },
   {
    "id": "app-awsel/wafeq",
@@ -28593,7 +28556,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 27.145332368611108
+   "age_days": 27.359455136782408
   },
   {
    "id": "ai-agent-bev/bevgtin",
@@ -28631,7 +28594,7 @@
      "short-description"
     ]
    },
-   "age_days": 27.12057373547454
+   "age_days": 27.334696836747682
   },
   {
    "id": "ai-analyticslegends/sap-analytics",
@@ -28670,7 +28633,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.961159330520836
+   "age_days": 27.175282400879627
   },
   {
    "id": "finance-sifter/sifter",
@@ -28707,7 +28670,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.90208547863426
+   "age_days": 27.11620833152778
   },
   {
    "id": "ai-agentxray/amazon-seller-mcp",
@@ -28745,7 +28708,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.761513692372688
+   "age_days": 26.97563677347222
   },
   {
    "id": "io-github-experimory-crypto/korea-local-data",
@@ -28785,7 +28748,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.60136630005787
+   "age_days": 26.81548920034722
   },
   {
    "id": "io-github-experimory-crypto/korea-commerce",
@@ -28825,7 +28788,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.60135850414352
+   "age_days": 26.81548140458333
   },
   {
    "id": "com-profullstack/tronbrowser",
@@ -28865,7 +28828,7 @@
      "short-description"
     ]
    },
-   "age_days": 26.561956730567132
+   "age_days": 26.776079610219906
   },
   {
    "id": "ai-buzzmark/mcp",
@@ -28902,7 +28865,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.47581326489583
+   "age_days": 26.68993628313658
   },
   {
    "id": "ai-surfingdog/search",
@@ -28938,7 +28901,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.374328045451385
+   "age_days": 26.588450886099533
   },
   {
    "id": "ai-benchlm/data",
@@ -28977,7 +28940,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.36465013474537
+   "age_days": 26.578773175567132
   },
   {
    "id": "ai-augmentev/paseo",
@@ -29017,7 +28980,7 @@
      "short-description"
     ]
    },
-   "age_days": 26.355918850983794
+   "age_days": 26.57004190545139
   },
   {
    "id": "ai-apexrunner/signals",
@@ -29054,7 +29017,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.311240359155093
+   "age_days": 26.525363426388893
   },
   {
    "id": "ai-buildandship/agent",
@@ -29090,7 +29053,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.29666386232639
+   "age_days": 26.510786886168983
   },
   {
    "id": "ai-ulisten/podcast-search",
@@ -29127,7 +29090,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 26.24583571167824
+   "age_days": 26.459958551284725
   },
   {
    "id": "io-github-0bkevin/cinve",
@@ -29165,46 +29128,7 @@
      "short-description"
     ]
    },
-   "age_days": 26.18845512832176
-  },
-  {
-   "id": "org-jaryo/korean-companies",
-   "name": "org.jaryo/korean-companies",
-   "namespace": "org.jaryo",
-   "namespace_slug": "org-jaryo",
-   "short": "korean-companies",
-   "short_slug": "korean-companies",
-   "title": "Jaryo - Korean company records, sourced. Start with verify_company (no key)",
-   "description": "~960k Korean corporations, not only listed: official IDs linked, live NTS status, English names",
-   "version": "0.1.1",
-   "website": "https://jaryo.org",
-   "remotes": [
-    {
-     "type": "streamable-http",
-     "url": "https://mcp.jaryo.org",
-     "headers": [
-      "Authorization"
-     ],
-     "has_secret": true
-    }
-   ],
-   "packages": [],
-   "repository": "https://github.com/windmarks74/jaryo-mcp",
-   "github": "windmarks74/jaryo-mcp",
-   "category": "other",
-   "tags": [
-    "korea",
-    "remote"
-   ],
-   "published": "2026-11-12T01:37:21.118326Z",
-   "updated": "2026-11-12T01:37:21.118326Z",
-   "status": "active",
-   "pricing": null,
-   "quality": {
-    "indexable": true,
-    "reasons": []
-   },
-   "age_days": 26.043665921550925
+   "age_days": 26.40257810528935
   },
   {
    "id": "ai-callmcp/server",
@@ -29254,7 +29178,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.978727397581014
+   "age_days": 26.192850405590278
   },
   {
    "id": "io-github-bepolabs/shopify-products",
@@ -29295,7 +29219,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.864094305358794
+   "age_days": 26.078217085578704
   },
   {
    "id": "io-github-bepolabs/youtube-transcripts",
@@ -29337,7 +29261,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.863972548090278
+   "age_days": 26.078095334930556
   },
   {
    "id": "ai-admux/admux",
@@ -29375,7 +29299,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.824599680393522
+   "age_days": 26.038722785960648
   },
   {
    "id": "finance-haven/financing",
@@ -29412,7 +29336,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.732248168773147
+   "age_days": 25.946371023043984
   },
   {
    "id": "ai-anyreach/anyreach",
@@ -29448,7 +29372,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.64331969646991
+   "age_days": 25.85744276445602
   },
   {
    "id": "ae-framerfy/store-builder",
@@ -29485,7 +29409,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.597776689502314
+   "age_days": 25.811899804907405
   },
   {
    "id": "london-pawsof/paws-of-london",
@@ -29521,7 +29445,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.585932572083333
+   "age_days": 25.800055327164355
   },
   {
    "id": "finance-vybe/pay",
@@ -29559,7 +29483,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.47846277528935
+   "age_days": 25.692585627824073
   },
   {
    "id": "com-omeufinanceiro/financeiro",
@@ -29598,7 +29522,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.435845388993055
+   "age_days": 25.64996824854167
   },
   {
    "id": "ai-airpulse/airpulse",
@@ -29636,7 +29560,7 @@
      "short-description"
     ]
    },
-   "age_days": 25.299952023402778
+   "age_days": 25.514075100613425
   },
   {
    "id": "ai-alphabazaar/arena",
@@ -29681,7 +29605,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.189747722060186
+   "age_days": 25.40387079525463
   },
   {
    "id": "ai-bootkey/bootkey",
@@ -29717,7 +29641,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 25.18331458912037
+   "age_days": 25.39743761841435
   },
   {
    "id": "ai-businessloanbroker/mcp",
@@ -29753,7 +29677,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.989090215868053
+   "age_days": 25.203213238113428
   },
   {
    "id": "ai-askadia/askadia",
@@ -29789,7 +29713,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.980077564259258
+   "age_days": 25.194200625034725
   },
   {
    "id": "ai-rolev/job-search",
@@ -29827,7 +29751,7 @@
      "short-description"
     ]
    },
-   "age_days": 24.789062070162036
+   "age_days": 25.00318491355324
   },
   {
    "id": "ai-beatra/beatra",
@@ -29866,7 +29790,7 @@
      "short-description"
     ]
    },
-   "age_days": 24.738824107280095
+   "age_days": 24.95294714989583
   },
   {
    "id": "com-screenbrowser/screenbrowser",
@@ -29905,7 +29829,7 @@
      "short-description"
     ]
    },
-   "age_days": 24.64897745704861
+   "age_days": 24.86310033609954
   },
   {
    "id": "ai-bv7x/agents",
@@ -29941,7 +29865,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.61345249671296
+   "age_days": 24.827575513506943
   },
   {
    "id": "ai-boomlink/boomlink",
@@ -29978,7 +29902,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.611681707245367
+   "age_days": 24.82580473739583
   },
   {
    "id": "ai-annsa/annsa",
@@ -30023,7 +29947,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.606152728055555
+   "age_days": 24.82027579658565
   },
   {
    "id": "ai-agimon/agimon",
@@ -30060,7 +29984,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.603771290300926
+   "age_days": 24.81789437091435
   },
   {
    "id": "finance-souvenir/coins",
@@ -30096,7 +30020,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.31475720300926
+   "age_days": 24.52888005583333
   },
   {
    "id": "com-atomixi/memory",
@@ -30133,7 +30057,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.257480849560185
+   "age_days": 24.47160367771991
   },
   {
    "id": "com-thelogfile/catalog-browser",
@@ -30170,7 +30094,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.188920888402777
+   "age_days": 24.40304376664352
   },
   {
    "id": "ai-airboxship/shipping-public",
@@ -30207,7 +30131,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 24.183121046585647
+   "age_days": 24.39724412392361
   },
   {
    "id": "com-thequokkacompany/korea-tools",
@@ -30244,7 +30168,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.894382454467593
+   "age_days": 24.108505359988424
   },
   {
    "id": "africa-startuplist/mcp",
@@ -30280,7 +30204,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.84755332929398
+   "age_days": 24.06167644255787
   },
   {
    "id": "ai-arcangel/arcangel",
@@ -30325,7 +30249,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.700127627662038
+   "age_days": 23.91425069212963
   },
   {
    "id": "ad-tributs/mcp",
@@ -30362,7 +30286,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.67565814221065
+   "age_days": 23.88978126011574
   },
   {
    "id": "io-github-jerbouma/financedatabase",
@@ -30410,7 +30334,7 @@
      "short-description"
     ]
    },
-   "age_days": 23.46885571597222
+   "age_days": 23.682978603981482
   },
   {
    "id": "dev-workers-cybermax-tools-cybermax/youtube-channel-scraper",
@@ -30450,7 +30374,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.45991972553241
+   "age_days": 23.674042518773145
   },
   {
    "id": "dev-workers-cybermax-tools-cybermax/youtube-search-scraper",
@@ -30490,7 +30414,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.459913347094908
+   "age_days": 23.674036139849537
   },
   {
    "id": "dev-workers-cybermax-tools-cybermax/youtube-video-details",
@@ -30531,7 +30455,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.459908019814815
+   "age_days": 23.67403081238426
   },
   {
    "id": "ai-askyouraudience/ask-your-audience",
@@ -30567,7 +30491,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.434064290289353
+   "age_days": 23.648187349560185
   },
   {
    "id": "ai-boltclaw/boltclaw",
@@ -30609,7 +30533,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.409005233645832
+   "age_days": 23.62312826550926
   },
   {
    "id": "ai-boltclaw/docs",
@@ -30648,7 +30572,7 @@
      "short-description"
     ]
    },
-   "age_days": 23.34773758777778
+   "age_days": 23.56186061954861
   },
   {
    "id": "ai-slashml/ml-memory",
@@ -30685,7 +30609,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.276529781458333
+   "age_days": 23.49065261417824
   },
   {
    "id": "app-vercel-chainshift-preview/korea-sets",
@@ -30723,7 +30647,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.221432876631944
+   "age_days": 23.435555785532408
   },
   {
    "id": "io-github-akhilrajesh213/shopify-mcp-server",
@@ -30763,7 +30687,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 23.078864129780094
+   "age_days": 23.29298691050926
   },
   {
    "id": "app-awsel/daftra",
@@ -30800,7 +30724,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.818924339456018
+   "age_days": 23.03304710829861
   },
   {
    "id": "app-awsel/qoyod",
@@ -30837,7 +30761,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.818903227986112
+   "age_days": 23.03302599636574
   },
   {
    "id": "com-ariadnenexus/cusip-bond-trace-finance",
@@ -30877,7 +30801,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.75946497054398
+   "age_days": 22.97358783261574
   },
   {
    "id": "ai-amigurumi/patterns",
@@ -30914,7 +30838,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.550557194305558
+   "age_days": 22.76468026513889
   },
   {
    "id": "ae-discond/discond",
@@ -30950,7 +30874,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.540123370081016
+   "age_days": 22.75424648611111
   },
   {
    "id": "ai-ariso/ari",
@@ -30987,7 +30911,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.346716400567132
+   "age_days": 22.560839463194444
   },
   {
    "id": "com-databasedmcp/databasedmcp",
@@ -31026,7 +30950,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.26977056
+   "age_days": 22.483893450127315
   },
   {
    "id": "org-aimlds/atom-database-design-review",
@@ -31065,7 +30989,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 22.009465786921297
+   "age_days": 22.223588671180558
   },
   {
    "id": "ai-agenticblue/agentic-blue",
@@ -31101,7 +31025,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.852949092974537
+   "age_days": 22.067072182222223
   },
   {
    "id": "com-rasareka/shopify",
@@ -31140,7 +31064,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.804559573761576
+   "age_days": 22.018682357812498
   },
   {
    "id": "com-rasareka/finance",
@@ -31179,7 +31103,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.804549958553242
+   "age_days": 22.0186728171875
   },
   {
    "id": "ai-modellix/docs-search",
@@ -31217,7 +31141,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.70179194503472
+   "age_days": 21.915914789409722
   },
   {
    "id": "ai-atomsell/atomsell",
@@ -31254,7 +31178,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.696131355150463
+   "age_days": 21.910254411377316
   },
   {
    "id": "ai-arcangel/trademark-search",
@@ -31290,7 +31214,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.63450564497685
+   "age_days": 21.848628709155093
   },
   {
    "id": "com-guruling/youtube-channels",
@@ -31329,7 +31253,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.459757141504628
+   "age_days": 21.673879941180555
   },
   {
    "id": "ai-autotracks/autotracks",
@@ -31365,7 +31289,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.411236543738426
+   "age_days": 21.62535959505787
   },
   {
    "id": "org-referencesource/dockerfile-base-image-end-of-support",
@@ -31403,7 +31327,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.350241381516202
+   "age_days": 21.5643641925
   },
   {
    "id": "ai-agentgates/mcp",
@@ -31439,7 +31363,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.295883302152777
+   "age_days": 21.510006391921298
   },
   {
    "id": "io-github-pipeworx-io/dockerhub",
@@ -31486,7 +31410,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.259351378946757
+   "age_days": 21.473474191041667
   },
   {
    "id": "io-github-pipeworx-io/shopify",
@@ -31534,7 +31458,7 @@
      "short-description"
     ]
    },
-   "age_days": 21.05291971903935
+   "age_days": 21.267042491354168
   },
   {
    "id": "ai-buzzsearch/mcp",
@@ -31580,7 +31504,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 21.032110795162037
+   "age_days": 21.246233812627313
   },
   {
    "id": "kr-aljal-basics/korea-travel",
@@ -31618,7 +31542,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.82048167949074
+   "age_days": 21.034604572812498
   },
   {
    "id": "ai-bazichart/bazichart-mcp",
@@ -31654,7 +31578,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.775897019259258
+   "age_days": 20.99002006224537
   },
   {
    "id": "ai-aim-shield/mcp",
@@ -31690,7 +31614,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.736819502083332
+   "age_days": 20.95094258011574
   },
   {
    "id": "ai-alexein/memory",
@@ -31726,7 +31650,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.633967485439815
+   "age_days": 20.848090560023145
   },
   {
    "id": "ai-bugboard/bugboard",
@@ -31764,7 +31688,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.614592530925925
+   "age_days": 20.828715555381944
   },
   {
    "id": "ai-affogato/affogato",
@@ -31802,7 +31726,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.562561962881944
+   "age_days": 20.776685065046298
   },
   {
    "id": "io-github-monkeydscraping/shopify-catalog-monitor",
@@ -31844,7 +31768,7 @@
      "short-description"
     ]
    },
-   "age_days": 20.545750023912035
+   "age_days": 20.759872805416666
   },
   {
    "id": "io-github-monkeydscraping/youtube-scraper",
@@ -31885,7 +31809,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.545685913680558
+   "age_days": 20.75980870266204
   },
   {
    "id": "fyi-fyn/finance",
@@ -31928,7 +31852,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.513708024687503
+   "age_days": 20.727830876805555
   },
   {
    "id": "com-browserpair/browserpair",
@@ -31965,7 +31889,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.31602571216435
+   "age_days": 20.530148592962963
   },
   {
    "id": "ai-bloopo/bloopo",
@@ -32002,7 +31926,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.30881786894676
+   "age_days": 20.52294091453704
   },
   {
    "id": "agency-almostimpossible/site",
@@ -32038,7 +31962,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.23338757234954
+   "age_days": 20.44751068482639
   },
   {
    "id": "co-bulktranscripts/youtube",
@@ -32077,7 +32001,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.198332786516204
+   "age_days": 20.412455587604168
   },
   {
    "id": "ai-acubic/acubic",
@@ -32114,7 +32038,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.19322421041667
+   "age_days": 20.407347317858797
   },
   {
    "id": "ai-beatview/beatview",
@@ -32150,7 +32074,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.037480569444444
+   "age_days": 20.25160361193287
   },
   {
    "id": "io-github-dheerajitbhu/shopify-app-store",
@@ -32189,7 +32113,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 20.02600964197917
+   "age_days": 20.240132419652777
   },
   {
    "id": "dev-mymemory/memory",
@@ -32236,7 +32160,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.986695490810185
+   "age_days": 20.200818313090277
   },
   {
    "id": "ai-agent-neo/neo",
@@ -32275,7 +32199,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.925369522141203
+   "age_days": 20.139492623090277
   },
   {
    "id": "ai-bassethound/bassethound",
@@ -32311,7 +32235,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.771523422395834
+   "age_days": 19.985646465578704
   },
   {
    "id": "ae-brainy-tipline/gta6",
@@ -32347,7 +32271,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.75128925818287
+   "age_days": 19.965412375104165
   },
   {
    "id": "click-myagents/youtube",
@@ -32386,7 +32310,7 @@
      "short-description"
     ]
    },
-   "age_days": 19.734973807199076
+   "age_days": 19.949096608796296
   },
   {
    "id": "click-myagents/youtube-publish",
@@ -32423,7 +32347,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.734967123020834
+   "age_days": 19.949089924467593
   },
   {
    "id": "app-awsel/odoo",
@@ -32460,7 +32384,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.585405369282405
+   "age_days": 19.799528137835647
   },
   {
    "id": "ai-bluebox/mcp",
@@ -32496,7 +32420,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.582791210416666
+   "age_days": 19.79691424422454
   },
   {
    "id": "app-awsel/erpnext",
@@ -32533,7 +32457,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.516440014247685
+   "age_days": 19.730562782939813
   },
   {
    "id": "ai-stratafinance/strata",
@@ -32569,7 +32493,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.476026292361112
+   "age_days": 19.69014915605324
   },
   {
    "id": "ai-livecore/video-editor-ai-video-editing-edit-video-captions-subtitles-srt-transcribe-transcription-tiktok-youtube-shorts-instagram-reels-podcast-multicam-interview-viral-clips-highlight",
@@ -32609,7 +32533,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.443388627337963
+   "age_days": 19.657511431701387
   },
   {
    "id": "ai-buildwithorbit/orbit",
@@ -32645,7 +32569,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.396905781226852
+   "age_days": 19.611028804733795
   },
   {
    "id": "com-whyfolio/stock-research-memory",
@@ -32681,7 +32605,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.391761492152778
+   "age_days": 19.605884315497683
   },
   {
    "id": "io-github-0xvarius/basedloans",
@@ -32726,7 +32650,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.380662453877314
+   "age_days": 19.59478541269676
   },
   {
    "id": "ai-13f/mcp",
@@ -32762,7 +32686,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.346281001319444
+   "age_days": 19.560404111377316
   },
   {
    "id": "ai-janney/creator-search",
@@ -32799,7 +32723,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.221176498703702
+   "age_days": 19.43529934408565
   },
   {
    "id": "io-github-phenotype-brandvoz/perfectplaintiff-injury-lawsuit-data",
@@ -32837,7 +32761,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.18152040923611
+   "age_days": 19.39564317210648
   },
   {
    "id": "com-aisoulkeeper/memory",
@@ -32875,7 +32799,7 @@
      "short-description"
     ]
    },
-   "age_days": 19.124345985891203
+   "age_days": 19.338468814375
   },
   {
    "id": "ai-agilex-service/docs",
@@ -32911,7 +32835,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 19.02652026125
+   "age_days": 19.24064334202546
   },
   {
    "id": "ai-baseedgelabs/catalog",
@@ -32948,7 +32872,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.877897809166665
+   "age_days": 19.09202085280093
   },
   {
    "id": "ai-baseedgelabs/account",
@@ -32984,7 +32908,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.87789380599537
+   "age_days": 19.092016849872685
   },
   {
    "id": "ai-partnertax/tax-research",
@@ -33020,7 +32944,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.83702254195602
+   "age_days": 19.051145385601853
   },
   {
    "id": "dev-datasetworks/shopify-store-products",
@@ -33062,7 +32986,7 @@
      "short-description"
     ]
    },
-   "age_days": 18.676756762256947
+   "age_days": 18.89087954545139
   },
   {
    "id": "ai-apipod/mcp",
@@ -33099,7 +33023,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.599428185671297
+   "age_days": 18.813551252650463
   },
   {
    "id": "com-videodataapi/youtube-transcript-subtitles-comments-mcp",
@@ -33142,7 +33066,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.51025113445602
+   "age_days": 18.724373929351852
   },
   {
    "id": "com-chironmemory/chiron",
@@ -33190,7 +33114,7 @@
      "short-description"
     ]
    },
-   "age_days": 18.433351864710648
+   "age_days": 18.64747469292824
   },
   {
    "id": "io-github-plainbyte-tools/shopify-variant-metafields-planner",
@@ -33227,7 +33151,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.41949024127315
+   "age_days": 18.633613013391205
   },
   {
    "id": "ai-agenticcart/agenticcart",
@@ -33264,7 +33188,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.41697687537037
+   "age_days": 18.631099964085646
   },
   {
    "id": "ai-achurch/church",
@@ -33309,7 +33233,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.259142775381946
+   "age_days": 18.473265883310187
   },
   {
    "id": "ai-adstar/adstar",
@@ -33347,7 +33271,7 @@
      "short-description"
     ]
    },
-   "age_days": 18.189291138854166
+   "age_days": 18.403414243125
   },
   {
    "id": "ai-ballotdata/mcp",
@@ -33383,7 +33307,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.18331890508102
+   "age_days": 18.39744195011574
   },
   {
    "id": "finance-brief/brief-finance",
@@ -33419,7 +33343,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 18.146911902314816
+   "age_days": 18.361034757314815
   },
   {
    "id": "com-videodataapi/youtube-transcript-video-search-mcp",
@@ -33462,7 +33386,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.77094094019676
+   "age_days": 17.985063734930556
   },
   {
    "id": "com-shopdataapi/amazon-product-walmart-shopify-mcp",
@@ -33505,7 +33429,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.770833981851855
+   "age_days": 17.98495676568287
   },
   {
    "id": "com-b2bprofileapi/b2b-shopify-merchant-company-profile-mcp",
@@ -33548,7 +33472,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.77070058164352
+   "age_days": 17.984823366909723
   },
   {
    "id": "ai-agentapihub/google-serp-web-scraping-domain-search-mcp",
@@ -33585,7 +33509,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.685042230162036
+   "age_days": 17.899165324050927
   },
   {
    "id": "ai-agentapihub/youtube-transcript-video-subtitles-search-mcp",
@@ -33622,7 +33546,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.685028390810185
+   "age_days": 17.899151482002313
   },
   {
    "id": "ai-agentapihub/twitter-x-tweets-trending-topics-search-mcp",
@@ -33658,7 +33582,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.68501543806713
+   "age_days": 17.899138529606482
   },
   {
    "id": "ai-agentapihub/tiktok-instagram-short-video-creator-mcp",
@@ -33695,7 +33619,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.68500297642361
+   "age_days": 17.89912606815972
   },
   {
    "id": "ai-agentapihub/reddit-hacker-news-forum-posts-search-mcp",
@@ -33734,7 +33658,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.684990446585648
+   "age_days": 17.899113539305556
   },
   {
    "id": "ai-agentapihub/amazon-product-walmart-shopify-ecommerce-mcp",
@@ -33771,7 +33695,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.68497768962963
+   "age_days": 17.899100784780092
   },
   {
    "id": "ai-agentapihub/job-postings-company-ats-career-search-mcp",
@@ -33807,7 +33731,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.684964972280092
+   "age_days": 17.899088065636573
   },
   {
    "id": "ai-agentapihub/linkedin-company-b2b-business-profile-mcp",
@@ -33843,7 +33767,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.684952419375
+   "age_days": 17.899075512453706
   },
   {
    "id": "ai-agentapihub/google-maps-places-business-app-reviews-mcp",
@@ -33880,7 +33804,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.684939871261573
+   "age_days": 17.89906296528935
   },
   {
    "id": "ai-agentapihub/sec-edgar-crypto-real-estate-pinterest-mcp",
@@ -33917,7 +33841,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.68492718928241
+   "age_days": 17.899050281782408
   },
   {
    "id": "ai-agentapihub/polymarket-odds-prediction-market-events-mcp",
@@ -33953,7 +33877,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.532238115300924
+   "age_days": 17.746361208229168
   },
   {
    "id": "ai-agentapihub/google-trends-seo-keywords-serp-search-mcp",
@@ -33989,7 +33913,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.532225372141205
+   "age_days": 17.746348465902777
   },
   {
    "id": "io-github-fxjima/shopify-woocommerce-store-intelligence",
@@ -34028,7 +33952,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.51695898789352
+   "age_days": 17.73108176496528
   },
   {
    "id": "ai-agentapihub/customs-bill-of-lading-import-export-trade-mcp",
@@ -34064,7 +33988,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.49958984984954
+   "age_days": 17.713712944641205
   },
   {
    "id": "ai-userintuition/research",
@@ -34110,7 +34034,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.495973280451388
+   "age_days": 17.71009611976852
   },
   {
    "id": "ai-agentapihub/bluesky-substack-social-newsletter-scraper-api-mcp",
@@ -34148,7 +34072,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.440598045069446
+   "age_days": 17.654721140347224
   },
   {
    "id": "ai-agentapihub/github-huggingface-arxiv-papers-repos-search-api-mcp",
@@ -34185,7 +34109,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.440582101666667
+   "age_days": 17.65470519590278
   },
   {
    "id": "ai-agentapihub/stocks-crypto-ohlcv-quote-market-data-api-mcp",
@@ -34222,7 +34146,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.440561754618056
+   "age_days": 17.65468484699074
   },
   {
    "id": "ai-agentapihub/telegram-discord-twitch-kick-medium-pinterest-mcp",
@@ -34260,7 +34184,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.417127109594908
+   "age_days": 17.631250201736112
   },
   {
    "id": "com-ukdatabases/uk-business-data",
@@ -34297,7 +34221,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.41390320837963
+   "age_days": 17.628026097488426
   },
   {
    "id": "com-cleanmydatabase/phone-email-check",
@@ -34334,7 +34258,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.401670877569444
+   "age_days": 17.615793768217593
   },
   {
    "id": "ai-agentapihub/facebook-meta-google-tiktok-ads-library-api-mcp",
@@ -34371,7 +34295,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.367116977407406
+   "age_days": 17.58124007179398
   },
   {
    "id": "ai-agentapihub/threads-instagram-truthsocial-linkedin-posts-mcp",
@@ -34409,7 +34333,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.36710374729167
+   "age_days": 17.581226839236113
   },
   {
    "id": "ai-agentapihub/douyin-xiaohongshu-rednote-social-scraper-mcp",
@@ -34446,7 +34370,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.36709154715278
+   "age_days": 17.58121464177083
   },
   {
    "id": "ai-eukollab/eukreate-market-research",
@@ -34482,7 +34406,7 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.363622308993055
+   "age_days": 17.5777451571875
   },
   {
    "id": "es-legadofinance/legado",
@@ -34518,7 +34442,84 @@
     "indexable": true,
     "reasons": []
    },
-   "age_days": 17.26718755002315
+   "age_days": 17.481310406863425
+  },
+  {
+   "id": "io-github-memeanalyst/shopify-actor-mcp",
+   "name": "io.github.memeanalyst/shopify-actor-mcp",
+   "namespace": "io.github.memeanalyst",
+   "namespace_slug": "io-github-memeanalyst",
+   "short": "shopify-actor-mcp",
+   "short_slug": "shopify-actor-mcp",
+   "title": "Shopify Store Scraper — E-commerce Migration Leads",
+   "description": "Find e-commerce sites ready to migrate to Shopify, scored leads, by Magnova",
+   "version": "1.0.0",
+   "website": "",
+   "remotes": [
+    {
+     "type": "streamable-http",
+     "url": "https://mcp.apify.com?tools=fetch-actor-details,magnova/Shopify-Actor",
+     "headers": [],
+     "has_secret": false
+    }
+   ],
+   "packages": [],
+   "repository": "https://github.com/memeanalyst/shopify-actor-mcp",
+   "github": "memeanalyst/shopify-actor-mcp",
+   "category": "ecommerce",
+   "tags": [
+    "ecommerce",
+    "browser-automation",
+    "remote"
+   ],
+   "published": "2026-11-20T22:10:31.088619Z",
+   "updated": "2026-11-20T22:10:31.088619Z",
+   "status": "active",
+   "pricing": null,
+   "quality": {
+    "indexable": false,
+    "reasons": [
+     "short-description"
+    ]
+   },
+   "age_days": 17.401423891180556
+  },
+  {
+   "id": "ai-advizion/advizion",
+   "name": "ai.advizion/advizion",
+   "namespace": "ai.advizion",
+   "namespace_slug": "ai-advizion",
+   "short": "advizion",
+   "short_slug": "advizion",
+   "title": "AdVizion",
+   "description": "Check ad creative against brand rules, plan where, when and how to run it, and guard live campaigns.",
+   "version": "0.3.0",
+   "website": "https://www.advizion.ai/api-docs#mcp",
+   "remotes": [
+    {
+     "type": "streamable-http",
+     "url": "https://www.advizion.ai/mcp",
+     "headers": [],
+     "has_secret": false
+    }
+   ],
+   "packages": [],
+   "repository": "",
+   "github": "",
+   "category": "marketing-seo",
+   "tags": [
+    "marketing-seo",
+    "remote"
+   ],
+   "published": "2026-11-20T22:47:24.738613Z",
+   "updated": "2026-11-20T22:47:24.738613Z",
+   "status": "active",
+   "pricing": null,
+   "quality": {
+    "indexable": true,
+    "reasons": []
+   },
+   "age_days": 17.375801870578705
   }
  ]
 }
