@@ -229,7 +229,13 @@ NAV = [
     ("/collections/", "Collections"),
     ("/clients/", "Clients"),
     ("/guides/", "Guides"),
+    ("/tools/config-builder/", "Tools"),
 ]
+
+# A category or collection page below these sizes is a filter view with very little substance; it stays
+# reachable but out of the index, per the AdSense quality rule (no thin pages in the index).
+CATEGORY_INDEX_MIN = 12
+COLLECTION_INDEX_MIN = 8
 
 
 def layout(title: str, description: str, body: str, path: str, *, noindex: bool = False,
@@ -239,8 +245,8 @@ def layout(title: str, description: str, body: str, path: str, *, noindex: bool 
         f'<a href="{A(href)}"{" aria-current=\"page\"" if current == href else ""}>{label}</a>'
         for href, label in NAV
     )
-    robots = '<meta name="robots" content="noindex,follow">' if noindex else \
-        '<meta name="robots" content="index,follow,max-image-preview:large">'
+    robots = '<meta name="robots" content="noindex, follow">' if noindex else \
+        '<meta name="robots" content="index, follow, max-image-preview:large">'
     return f"""<!DOCTYPE html>
 <html lang="en">
 <head>
@@ -301,6 +307,7 @@ def layout(title: str, description: str, body: str, path: str, *, noindex: bool 
         <a href="{A('/clients/cursor/')}">Cursor</a>
         <a href="{A('/clients/vscode/')}">VS Code</a>
         <a href="{A('/guides/')}">All guides</a>
+        <a href="{A('/tools/config-builder/')}">Config builder</a>
       </div>
       <div>
         <h4>Site</h4>
@@ -308,12 +315,17 @@ def layout(title: str, description: str, body: str, path: str, *, noindex: bool 
         <a href="{A('/methodology/')}">How we check</a>
         <a href="{A('/submit/')}">Submit a server</a>
         <a href="{A('/privacy/')}">Privacy</a>
+        <a href="{A('/terms/')}">Terms</a>
+        <a href="{A('/submit/#contact')}">Contact</a>
       </div>
     </div>
     <div class="fine">
       Data: official MCP Registry (registry.modelcontextprotocol.io) and GitHub public API, enriched with
       our own weekly HTTP probe. Servers are listed because they are public; a listing is not an
-      endorsement. <span id="foot-updated">Last build {datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')}</span>.
+      endorsement. Corrections and removal requests:
+      <a href="mailto:{e(CONFIG['contact_email'])}">{e(CONFIG['contact_email'])}</a>.
+      <span id="foot-updated">Last build {datetime.now(timezone.utc).strftime('%d %b %Y %H:%M UTC')}</span>.
+      <a href="{A('/terms/')}">Terms</a>
     </div>
   </div>
 </footer>
@@ -502,6 +514,25 @@ def page_home(servers, stats) -> None:
   </section>
 
   <section>
+    <h2>Read before you connect</h2>
+    <p class="sub">Editorial guides from the same data we collect, and a free tool that catches the
+    mistakes which stop a server from starting.</p>
+    <div class="card" style="display:flex;gap:18px;align-items:center;justify-content:space-between;flex-wrap:wrap;cursor:default;margin-bottom:12px">
+      <div>
+        <h3 style="margin:0 0 4px">MCP config builder &amp; validator</h3>
+        <p style="max-width:600px">Paste a <code class="inline">claude_desktop_config.json</code> and get
+        the exact line of a JSON error, the client-specific mistakes, and a copy-ready version for
+        another client. Runs entirely in your browser.</p>
+      </div>
+      <a class="chip" href="{A('/tools/config-builder/')}" style="text-decoration:none">Open the tool →</a>
+    </div>
+    <div class="grid three">
+      {''.join(f'<a class="card" href="{A("/guides/" + x["slug"] + "/")}"><h3>{e(x["title"])}</h3><p>{e(truncate(x["description"], 120))}</p><div class="meta"><span class="badge b-plain">{e(x.get("tag", "Guide"))}</span></div></a>' for x in sorted(content.GUIDES, key=lambda x: (x["date"], x["slug"]), reverse=True)[:3])}
+    </div>
+    <p style="margin-top:14px"><a href="{A('/guides/')}">All {len(content.GUIDES)} guides →</a></p>
+  </section>
+
+  <section>
     <h2>Start with your client</h2>
     <div class="grid four">
       {''.join(f'<a class="card" href="{A("/clients/" + c["slug"] + "/")}"><h3>{e(c["name"])}</h3><p>{e(truncate(c["tagline"], 80))}</p></a>' for c in content.CLIENTS[:8])}
@@ -570,7 +601,7 @@ def page_servers_index(servers) -> None:
     write("/servers/index.html", layout(
         f"All MCP servers ({len(servers):,}) — status and latency",
         f"The complete list of {len(servers):,} MCP servers in this index with weekly probe status, "
-        f"latency, category and GitHub stars.", body, "/servers/", current="/servers/"))
+        f"latency, category and GitHub stars.", body, "/servers/", current="/servers/", noindex=True))
 
 
 CATEGORY_USE = {
@@ -927,7 +958,8 @@ def page_category(slug: str, label: str, servers: list[dict], all_servers) -> No
     write(f"/categories/{slug}/index.html", layout(
         f"{label} MCP servers — {len(servers)} indexed, status checked weekly",
         f"{len(servers)} {label.lower()} MCP servers with measured status and latency. {blurb}",
-        body, f"/categories/{slug}/", current="/categories/", jsonld=jsonld))
+        body, f"/categories/{slug}/", current="/categories/", jsonld=jsonld,
+        noindex=len(servers) < CATEGORY_INDEX_MIN))
 
 
 def page_categories(all_servers) -> None:
@@ -1026,7 +1058,8 @@ def page_collection(c: dict) -> None:
 """
     write(f"/collections/{c['slug']}/index.html", layout(
         f"{c['title']} — MCP servers", f"{c['tagline']} {len(c['servers'])} servers with weekly status.",
-        body, f"/collections/{c['slug']}/", current="/collections/"))
+        body, f"/collections/{c['slug']}/", current="/collections/",
+        noindex=len(c["servers"]) < COLLECTION_INDEX_MIN))
 
 
 def page_client(c: dict, servers) -> None:
@@ -1281,7 +1314,8 @@ def page_compare_index(pairs) -> None:
 """
     write("/compare/index.html", layout(
         "Compare MCP servers side by side", "Head-to-head comparisons of MCP servers in the same "
-        "category, using measured status and public repository data.", body, "/compare/", current="/compare/"))
+        "category, using measured status and public repository data.", body, "/compare/",
+        current="/compare/", noindex=True))
 
 
 def page_new(servers) -> None:
@@ -1309,7 +1343,204 @@ def page_new(servers) -> None:
 """
     write("/new/index.html", layout(
         "New and recently updated MCP servers", "The MCP servers whose registry entries changed most "
-        "recently, grouped by month.", body, "/new/", current="/servers/"))
+        "recently, grouped by month.", body, "/new/", current="/servers/", noindex=True))
+
+
+def page_tool() -> None:
+    body = f"""
+<div class="wrap">
+  <section style="padding-top:26px">
+    <p class="eyebrow">Free tool · nothing is uploaded</p>
+    <h1 style="font-size:32px;letter-spacing:-.02em;margin:0 0 10px">MCP config builder &amp; validator</h1>
+    <p class="sub" style="max-width:800px">Paste a <code class="inline">claude_desktop_config.json</code>,
+    a Cursor <code class="inline">mcp.json</code> or a VS Code <code class="inline">.vscode/mcp.json</code>
+    and get three things: the exact line of any JSON error, a list of the mistakes that stop servers
+    from starting, and the same servers rewritten for a different client.</p>
+  </section>
+  <div class="layout">
+    <div class="prose">
+      <div class="builder">
+        <div class="toolbar">
+          <label for="cb-target">Client</label>
+          <select id="cb-target" aria-label="Target client">
+            <option value="claude-desktop">Claude Desktop — claude_desktop_config.json</option>
+            <option value="cursor">Cursor — .cursor/mcp.json</option>
+            <option value="vscode">VS Code — .vscode/mcp.json</option>
+            <option value="claude-code">Claude Code — .mcp.json</option>
+            <option value="windsurf">Windsurf — mcp_config.json</option>
+            <option value="cline">Cline — cline_mcp_settings.json</option>
+          </select>
+          <button id="cb-example" class="chip" type="button">Load an example</button>
+          <button id="cb-format" class="chip" type="button">Format</button>
+          <button id="cb-clear" class="chip" type="button">Clear</button>
+        </div>
+        <label class="tool-label" for="cb-input">Your config</label>
+        <textarea id="cb-input" class="tool-input" spellcheck="false" rows="14"
+          placeholder='Paste JSON here, or use “Load an example”.'
+          aria-describedby="cb-help"></textarea>
+        <p class="tool-help" id="cb-help">Checks run as you type. Nothing leaves this page — the file
+        is read by your browser only.</p>
+        <div id="cb-report" class="report" aria-live="polite">
+          <p class="report-idle">No config checked yet.</p>
+        </div>
+      </div>
+
+      <div class="builder" style="margin-top:16px">
+        <h3 style="margin-top:0">Output for <span id="cb-target-name">Claude Desktop</span></h3>
+        <p class="tool-help">The same servers, in the keys that client expects. Copy it into the file
+        named above.</p>
+        <div class="code"><button class="copy" type="button">copy</button><pre id="cb-output">{""}</pre></div>
+        <button id="cb-download" class="chip" type="button">Download as a file</button>
+      </div>
+
+      <form id="cb-add" class="builder" style="margin-top:16px" autocomplete="off">
+        <h3 style="margin-top:0">Build an entry</h3>
+        <div class="fieldgrid">
+          <div><label for="cb-name">Server name</label>
+            <input id="cb-name" type="text" placeholder="weather-notes" required></div>
+          <div><label for="cb-transport">How it runs</label>
+            <select id="cb-transport">
+              <option value="remote">Remote URL (Streamable HTTP / SSE)</option>
+              <option value="npx">Local Node package (npx)</option>
+              <option value="uvx">Local Python package (uvx)</option>
+              <option value="docker">Container (docker run)</option>
+            </select></div>
+          <div class="wide" id="cb-url-row"><label for="cb-url">Endpoint URL</label>
+            <input id="cb-url" type="text" placeholder="https://example.com/mcp"></div>
+          <div class="wide" id="cb-pkg-row" hidden><label for="cb-command">Package or image</label>
+            <input id="cb-command" type="text" placeholder="@scope/server@1.2.0"></div>
+          <div class="wide" id="cb-args-row" hidden><label for="cb-args">Arguments (one per line)</label>
+            <textarea id="cb-args" rows="2" spellcheck="false"></textarea></div>
+          <div class="wide"><label for="cb-env">Environment, one KEY=value per line</label>
+            <textarea id="cb-env" rows="2" spellcheck="false" placeholder="API_KEY=${{API_KEY}}"></textarea></div>
+        </div>
+        <button class="chip" type="submit">Add to config</button>
+        <p class="tool-help">The entry is added to the config above and validated immediately. Values you
+        leave as <code class="inline">${{VAR}}</code> stay references, not secrets.</p>
+      </form>
+
+      <h2>Why config errors are so common</h2>
+      <p>An MCP config is a single JSON file that four different programs read with four different
+      expectations. Claude Desktop wants <code class="inline">mcpServers</code> and refuses a URL; VS Code
+      wants <code class="inline">servers</code> and a <code class="inline">type</code>; Windsurf wants
+      <code class="inline">serverUrl</code>; Cursor accepts <code class="inline">url</code> and ignores
+      half of everything else. When a key is wrong, most clients do not complain — they skip the entry and
+      show an empty tool list. That silence is what makes a two-character mistake cost an hour.</p>
+
+      <h2>What this tool checks</h2>
+      <p><strong>Syntax.</strong> The file has to parse. Trailing commas, comments and curly quotes pasted
+      from a blog post are the three most common causes, and the report points at the line and column
+      rather than at the whole file.</p>
+      <p><strong>Shape.</strong> One root key the client recognises, an object per server, and a known
+      way to start it: a URL or a command. Anything else is reported, including the fragments people
+      paste from tutorials — an entry nested one level too deep looks identical to a server named
+      “config”.</p>
+      <p><strong>Client fit.</strong> The checks change with the client you pick. A URL in a Claude Desktop
+      config is flagged because that app cannot load one; <code class="inline">serverUrl</code> in Cursor is
+      flagged as an unknown field; a <code class="inline">url</code> without
+      <code class="inline">"type": "http"</code> in VS Code is flagged before you spend ten minutes on a
+      server that never starts.</p>
+      <p><strong>Security smells.</strong> An inline key that looks live, a plain
+      <code class="inline">http://</code> endpoint, a variable reference the chosen client will not expand,
+      an unpinned <code class="inline">npx -y</code> package, a mounted Docker socket, an
+      <code class="inline">autoApprove</code> list wider than it looks. None of these are errors; all of
+      them are things to decide on purpose.</p>
+
+      <h2>How the conversion works</h2>
+      <p>The parser reduces every entry to one of two things: a process to start, or a URL to call. The
+      output stage then writes that back out in the target client’s dialect. A hosted endpoint becomes an
+      <code class="inline">mcp-remote</code> bridge for Claude Desktop, a <code class="inline">url</code> for
+      Cursor, a typed HTTP server for VS Code. Environment values survive unchanged, so a config that used
+      <code class="inline">${{DATABASE_URL}}</code> keeps the reference rather than the secret.</p>
+      <p>Conversion is deliberately conservative: unknown fields are dropped, because copying an
+      <code class="inline">autoApprove</code> list into a client that honours it is a worse outcome than
+      losing a setting you can re-add.</p>
+
+      <h2>What it will not tell you</h2>
+      <p>A valid config is not a working server. This tool cannot know whether an endpoint is up (the
+      <a href="{A('/servers/')}">directory</a> answers that with a weekly probe), whether a key is
+      accepted, whether a tool is safe, or whether the model will choose it well. It also cannot read your
+      client’s private settings: if the app does not inherit your PATH, a perfectly valid config still
+      fails to start a local package. The <a href="{A('/guides/claude-desktop-config-errors/')}">eleven
+      config errors</a> guide covers those cases one by one.</p>
+
+      <h2>Privacy, plainly</h2>
+      <p>Everything on this page runs in your browser. There is no submit request, no analytics script and
+      no server-side component: the JSON you paste is read by JavaScript on your own machine and never
+      sent anywhere. That matters here, because the realistic way people use a validator is by pasting a
+      config that still contains a key.</p>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3>Report legend</h3>
+        <dl>
+          <dt><span class="badge b-down">error</span></dt><dd>will not load or will not start</dd>
+          <dt><span class="badge b-auth">warning</span></dt><dd>works, but check it</dd>
+          <dt><span class="badge b-up">ok</span></dt><dd>passed this check</dd>
+        </dl>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h3>Files, per client</h3>
+        <dl>
+          <dt>Claude Desktop</dt><dd>claude_desktop_config.json</dd>
+          <dt>Cursor</dt><dd>.cursor/mcp.json</dd>
+          <dt>VS Code</dt><dd>.vscode/mcp.json</dd>
+          <dt>Claude Code</dt><dd>.mcp.json</dd>
+          <dt>Windsurf</dt><dd>mcp_config.json</dd>
+          <dt>Cline</dt><dd>cline_mcp_settings.json</dd>
+        </dl>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h3>Related reading</h3>
+        <dl>
+          <dt><a href="{A('/guides/mcp-config-fields-reference/')}">Field reference</a></dt><dd></dd>
+          <dt><a href="{A('/guides/claude-desktop-config-errors/')}">Desktop errors</a></dt><dd></dd>
+          <dt><a href="{A('/guides/mcp-transports-explained/')}">Transports</a></dt><dd></dd>
+          <dt><a href="{A('/clients/')}">All clients</a></dt><dd></dd>
+        </dl>
+      </div>
+    </aside>
+  </div>
+</div>
+"""
+    ld = [
+        {
+            "@context": "https://schema.org",
+            "@type": "WebApplication",
+            "name": "MCP config builder & validator",
+            "applicationCategory": "DeveloperApplication",
+            "operatingSystem": "Any",
+            "url": absu("/tools/config-builder/"),
+            "description": "Validate and generate MCP client configuration files in the browser: "
+                           "syntax errors with line numbers, client-specific field checks, and "
+                           "conversion between Claude Desktop, Cursor, VS Code, Claude Code, Windsurf "
+                           "and Cline.",
+            "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"},
+            "isAccessibleForFree": True,
+        },
+        {
+            "@context": "https://schema.org",
+            "@type": "BreadcrumbList",
+            "itemListElement": [
+                {"@type": "ListItem", "position": 1, "name": "Home", "item": absu("/")},
+                {"@type": "ListItem", "position": 2, "name": "Tools"},
+            ],
+        },
+    ]
+    write("/tools/config-builder/index.html", layout(
+        "MCP config builder & validator — check claude_desktop_config.json for free",
+        "Paste an MCP config and get line-accurate JSON errors, client-specific field checks, security "
+        "warnings and a copy-ready version for Claude Desktop, Cursor, VS Code, Claude Code, Windsurf "
+        "or Cline. Runs entirely in your browser.",
+        body, "/tools/config-builder/", current="/tools/config-builder/",
+        jsonld=json.dumps(ld, ensure_ascii=False),
+        extra_head=f'<script src="{A("/assets/tool.js")}" defer></script>'))
+
+
+def _guide_body(g: dict) -> str:
+    """Guide bodies are hand-written HTML, so a relative link inside one would resolve against
+    /guides/<slug>/. Rewrite href="../x/" to the configured absolute path at render time."""
+    return re.sub(r'href="\.\./([^"]+)"', lambda m: 'href="' + A("/" + m.group(1)) + '"', g["body"])
 
 
 def page_guide(g: dict) -> None:
@@ -1317,11 +1548,12 @@ def page_guide(g: dict) -> None:
 <div class="wrap">
   <div class="crumbs"><a href="{A('/')}">Home</a> / <a href="{A('/guides/')}">Guides</a> / {e(g['title'])}</div>
   <article class="prose" style="max-width:740px;margin:0 auto">
-    <p class="eyebrow" style="margin-top:20px">Guide · updated {fmt_date(g['date'])}</p>
+    <p class="eyebrow" style="margin-top:20px">{e(g.get('kind', 'Guide'))} · updated {fmt_date(g['date'])}</p>
     <h1 style="font-size:32px;letter-spacing:-.02em;margin:0 0 14px">{e(g['title'])}</h1>
     <p style="font-size:18px;color:var(--muted)">{e(g['description'])}</p>
-    {g['body']}
-    <p style="margin-top:34px"><a href="{A('/servers/')}">Browse live servers →</a></p>
+    {_guide_body(g)}
+    <p style="margin-top:34px"><a href="{A('/servers/')}">Browse live servers →</a>
+    &nbsp;·&nbsp; <a href="{A('/tools/config-builder/')}">Check a config →</a></p>
   </article>
 </div>
 """
@@ -1342,22 +1574,44 @@ def page_guide(g: dict) -> None:
 
 
 def page_guides() -> None:
-    cards = "".join(f"""<a class="card" href="{A('/guides/' + g['slug'] + '/')}">
-      <h3>{e(g['title'])}</h3><p>{e(g['description'])}</p>
-      <div class="meta"><span class="badge b-plain">{fmt_date(g['date'])}</span></div></a>"""
-                    for g in content.GUIDES)
+    guides = sorted(content.GUIDES, key=lambda x: (x["date"], x["slug"]), reverse=True)
+    tags = sorted({x.get("tag", "Guide") for x in guides})
+
+    def card(x: dict) -> str:
+        return (f'<a class="card" href="{A("/guides/" + x["slug"] + "/")}">'
+                f'<h3>{e(x["title"])}</h3><p>{e(x["description"])}</p>'
+                f'<div class="meta"><span class="badge b-plain">{e(x.get("kind", "Guide"))}</span>'
+                f'<span class="badge b-plain">{e(x.get("tag", "Guide"))}</span>'
+                f'<span class="badge b-plain">{fmt_date(x["date"])}</span></div></a>')
+
     body = f"""
 <div class="wrap">
   <section style="padding-top:26px">
     <h1 style="font-size:32px;letter-spacing:-.02em;margin:0 0 8px">Guides</h1>
-    <p class="sub">Short, checkable write-ups. No affiliate links, no “top 10” lists.</p>
-    <div class="grid three">{cards}</div>
+    <p class="sub" style="max-width:780px">{len(guides)} write-ups about running MCP servers in real
+    setups: transport choices, config files that will not load, credentials, context budgets and
+    reviews of the servers people actually install. No affiliate links, no “top 10” lists — every page
+    says what it measured or which command it ran.</p>
+    <div class="card" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;cursor:default">
+      <div><h3 style="margin:0 0 4px">Config builder &amp; validator</h3>
+      <p style="max-width:560px">A free tool on this site: paste an MCP config, get the exact JSON error
+      line, the client-specific mistakes and a copy-ready version for another client. Runs in your
+      browser.</p></div>
+      <a class="chip" href="{A('/tools/config-builder/')}" style="text-decoration:none">Open the tool →</a>
+    </div>
+  </section>
+  <section>
+    <h2>All guides</h2>
+    <p class="sub">Newest first. Topics: {", ".join(e(t) for t in tags)}.</p>
+    <div class="grid three">{"".join(card(x) for x in guides)}</div>
   </section>
 </div>
 """
     write("/guides/index.html", layout(
-        "MCP guides — setup, transport, security", "Practical guides to installing, evaluating and "
-        "securing MCP servers.", body, "/guides/", current="/guides/"))
+        f"MCP guides — {len(guides)} practical write-ups on setup, security and operations",
+        "Practical guides to installing, evaluating, securing and operating MCP servers: transport "
+        "choice, config errors, credentials, context cost and server reviews.", body,
+        "/guides/", current="/guides/"))
 
 
 def page_static(servers, stats) -> None:
@@ -1394,6 +1648,11 @@ def page_static(servers, stats) -> None:
       <p>Wrong category, outdated description, duplicate listing: open an issue at
       <a href="{e(CONFIG['repo'])}/issues" rel="nofollow">{e(CONFIG['repo'].replace('https://github.com/', ''))}</a>
       with the server name and what is wrong.</p>
+      <h2>5. Terms in one paragraph</h2>
+      <p>Listings are free and editorial. Status badges and ordering are never sold, paid placement (when
+      it exists) is labelled, and a publisher who asks to be removed is removed without argument. The
+      <a href="{A('/terms/')}">terms page</a> has the rest, including what we do and do not guarantee
+      about the data.</p>
     </div>
     <aside>
       <div class="panel">
@@ -1412,6 +1671,18 @@ def page_static(servers, stats) -> None:
         <dt>Copy</dt><dd>never rewritten for a fee</dd></dl>
       </div>
     </aside>
+  </section>
+  <section id="contact">
+    <h2>Contact</h2>
+    <p class="sub" style="max-width:760px">Email
+    <a href="mailto:{e(CONFIG['contact_email'])}">{e(CONFIG['contact_email'])}</a> for corrections,
+    removal requests, data questions or anything about the weekly check. Include the server’s full
+    registry name (the <code class="inline">io.github.…</code> identifier on its page) and what should
+    change; those two details are what let a correction land in the next build. For a takedown, the
+    request is enough — no justification needed.</p>
+    <p style="color:var(--muted);max-width:760px">There is no account system on this site, so we hold no
+    profile to delete and no password to reset. What the site stores is described on the
+    <a href="{A('/privacy/')}">privacy page</a>.</p>
   </section>
 </div>
 """
@@ -1449,7 +1720,8 @@ def page_static(servers, stats) -> None:
     Data MCP</a>, and it is labelled wherever it appears. Paid placement, when it exists, is marked and
     never affects the status badge or the order of a category page.</p>
     <h2>Contact</h2>
-    <p>Corrections and takedown requests: <a href="{e(CONFIG['repo'])}/issues" rel="nofollow">{e(CONFIG['repo'].replace('https://github.com/', ''))}</a>.
+    <p>Corrections and takedown requests: <a href="mailto:{e(CONFIG['contact_email'])}">{e(CONFIG['contact_email'])}</a>
+    or an issue at <a href="{e(CONFIG['repo'])}/issues" rel="nofollow">{e(CONFIG['repo'].replace('https://github.com/', ''))}</a>.
     A publisher asking to be delisted is honoured without argument.</p>
   </article>
 </div>
@@ -1511,7 +1783,19 @@ def page_static(servers, stats) -> None:
     <p>Short version: this site has no accounts, no analytics scripts, no cookies for tracking, and no
     third-party embeds.</p>
     <h2>What is stored on your device</h2>
-    <p>One <code class="inline">localStorage</code> key holds your light/dark preference. Nothing else.</p>
+    <p>One <code class="inline">localStorage</code> key holds your light/dark preference. Nothing else.
+    The <a href="{A('/tools/config-builder/')}">config builder</a> reads the JSON you paste into it
+    in the browser only; that text is never transmitted, stored or logged.</p>
+    <h2>Advertising</h2>
+    <p>This site may display advertising served by Google AdSense. Where ads are shown, Google and its
+    partners may use cookies or similar technologies to serve ads based on your prior visits to this
+    or other websites. You can opt out of personalised advertising in
+    <a href="https://adssettings.google.com/" rel="nofollow noopener" target="_blank">Google Ads
+    Settings</a>, and read how Google uses data at
+    <a href="https://policies.google.com/technologies/partner-sites" rel="nofollow noopener"
+    target="_blank">policies.google.com</a>. Advertising has no effect on which servers are listed, on
+    a status badge, or on the order of any page. Our <code class="inline">ads.txt</code> file names the
+    advertising systems authorised to sell inventory here.</p>
     <h2>Server logs</h2>
     <p>The static host records ordinary request logs (IP, path, user agent) for operations and abuse
     prevention, as any web server does. They are not used to profile visitors and are not joined with
@@ -1530,8 +1814,60 @@ def page_static(servers, stats) -> None:
 </div>
 """
     write("/privacy/index.html", layout(
-        "Privacy — MCP Index", "No accounts, no analytics, no tracking cookies. What the site stores "
-        "and what the weekly probe sends.", privacy, "/privacy/"))
+        "Privacy — MCP Index", "No accounts, no analytics, no tracking cookies. What the site stores, "
+        "what the weekly probe sends, and how advertising cookies work if ads are shown.", privacy, "/privacy/"))
+
+    terms = f"""
+<div class="wrap">
+  <article class="prose" style="max-width:740px;margin:0 auto;padding-top:26px">
+    <h1>Terms of use</h1>
+    <p>Using this site means accepting what follows. It is short because the site is simple: an index
+    of public MCP servers, one weekly check, and a few tools that run in your browser.</p>
+
+    <h2>What this site is</h2>
+    <p>An independent directory of Model Context Protocol servers. Entries come from the official MCP
+    Registry and public GitHub metadata, enriched with our own reachability check. We are not affiliated
+    with the publishers listed, with Anthropic, or with any client vendor named on these pages.</p>
+
+    <h2>What we do not guarantee</h2>
+    <p>Data is published as measured and as found. A status badge is one HTTP request at one moment, not a
+    promise of uptime. A listing is not an endorsement, and the absence of a warning is not a security
+    review — we do not audit code, permissions or privacy practices of the servers we list. Category
+    assignments and latency figures are heuristics, described on the
+    <a href="{A('/methodology/')}">methodology page</a>, and may be wrong.</p>
+
+    <h2>Use at your own risk</h2>
+    <p>Installing a server, connecting a credential and running a tool are decisions you make and
+    actions you take. We are not responsible for what a third-party server does with your data, your
+    credentials or your systems, nor for any loss arising from relying on information published here.
+    To the extent permitted by law, the site is provided without warranties of any kind.</p>
+
+    <h2>Listings, claims and removal</h2>
+    <p>Listings are free. A publisher may claim a listing or ask for it to be corrected or removed; a
+    removal request is honoured without argument, and the entry disappears from the next rebuild. Paid
+    placement, if it is ever sold, is labelled, and never changes a status badge, a category
+    assignment or the order of an editorial page.</p>
+
+    <h2>Our text</h2>
+    <p>The guides, reviews and page copy are written for this site and are ours. Quote them with a link;
+    do not republish them wholesale. Registry data belongs to its publishers and is used under the
+    registry’s own terms; GitHub metadata is used within the public API’s limits. Product names and
+    logos belong to their owners and are used only to refer to the products.</p>
+
+    <h2>Advertising</h2>
+    <p>Advertising, where shown, is served by third parties and marked as such. Advertisers have no
+    influence over editorial content, rankings or status badges. The
+    <a href="{A('/privacy/')}">privacy page</a> explains the cookies involved and how to opt out.</p>
+
+    <h2>Changes</h2>
+    <p>These terms may change as the site does. The version published here is the one in force. Questions,
+    corrections and removal requests: <a href="mailto:{e(CONFIG['contact_email'])}">{e(CONFIG['contact_email'])}</a>.</p>
+  </article>
+</div>
+"""
+    write("/terms/index.html", layout(
+        "Terms of use — MCP Index", "What the directory guarantees, what it does not, how listings and "
+        "removal work, and how editorial content relates to advertising.", terms, "/terms/"))
 
     notfound = f"""
 <div class="wrap" style="text-align:center;padding:80px 20px">
@@ -1620,6 +1956,19 @@ def main() -> int:
   Cache-Control: public, max-age=3600
 """)
 
+    # ads.txt: comments-only template, so a placeholder publisher id is never published as fact.
+    # Source of truth is ads.txt.template in the repository root; the fallback keeps the build working
+    # if that file is removed.
+    template_path = os.path.join(ROOT, "ads.txt.template")
+    try:
+        with open(template_path, encoding="utf-8") as f:
+            ads_template = f.read()
+    except OSError:
+        ads_template = ("# ads.txt — Authorized Digital Sellers\n"
+                        "# Nothing is authorised to sell inventory here yet.\n"
+                        "# google.com, PUBLISHER_ID, DIRECT, f08c47fec0942fa0\n")
+    write("/ads.txt", ads_template)
+
     by_cat = defaultdict(list)
     for s in servers:
         by_cat[s.get("category")].append(s)
@@ -1648,6 +1997,8 @@ def main() -> int:
     for g in content.GUIDES:
         page_guide(g)
         pages += 1
+    page_tool()
+    pages += 1
     page_new(servers)
 
     # server pages
@@ -1694,22 +2045,22 @@ def main() -> int:
 
     # sitemap: indexable only
     urls = [("/", datetime.now(timezone.utc).isoformat(), "1.0"),
-            ("/servers/", "", "0.9"),
             ("/categories/", "", "0.8"),
             ("/collections/", "", "0.8"),
             ("/clients/", "", "0.7"),
-            ("/guides/", "", "0.7"),
-            ("/new/", "", "0.7"),
-            ("/compare/", "", "0.5"),
+            ("/guides/", "", "0.8"),
+            ("/tools/config-builder/", "", "0.9"),
             ("/submit/", "", "0.5"),
             ("/about/", "", "0.3"),
             ("/methodology/", "", "0.3"),
-            ("/privacy/", "", "0.2")]
+            ("/privacy/", "", "0.2"),
+            ("/terms/", "", "0.2")]
     for slug, label, _ in taxonomy.CATEGORIES:
-        if len(by_cat[slug]) >= 5:
+        if len(by_cat[slug]) >= CATEGORY_INDEX_MIN:
             urls.append((f"/categories/{slug}/", "", "0.7"))
     for c in built:
-        urls.append((f"/collections/{c['slug']}/", "", "0.7"))
+        if len(c["servers"]) >= COLLECTION_INDEX_MIN:
+            urls.append((f"/collections/{c['slug']}/", "", "0.7"))
     for c in content.CLIENTS:
         urls.append((f"/clients/{c['slug']}/", "", "0.6"))
     for g in content.GUIDES:
@@ -1722,18 +2073,23 @@ def main() -> int:
     write_sitemaps(urls)
 
     noindexed = sum(1 for s in servers if not s["indexable"])
+    html_count = sum(len([f for f in files if f.endswith(".html")])
+                     for _dir, _dirs, files in os.walk(DIST))
     summary = {
         "built_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "servers": len(servers),
         "indexable_servers": len(servers) - noindexed,
         "noindex_servers": noindexed,
         "category_pages": sum(1 for slug, _, _ in taxonomy.CATEGORIES if len(by_cat[slug]) >= 3),
+        "category_pages_indexed": sum(1 for slug, _, _ in taxonomy.CATEGORIES
+                                     if len(by_cat[slug]) >= CATEGORY_INDEX_MIN),
         "collection_pages": len(built),
         "client_pages": len(content.CLIENTS),
         "guide_pages": len(content.GUIDES),
+        "tool_pages": 1,
         "compare_pages": len(pairs),
         "sitemap_urls": len(urls),
-        "html_pages": pages + 10,
+        "html_pages": html_count,
         "probe": stats,
     }
     with open(os.path.join(DIST, "build-summary.json"), "w", encoding="utf-8") as f:

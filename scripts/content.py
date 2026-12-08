@@ -534,3 +534,10 @@ CATEGORY_BLURBS = {
     "other": "Servers that do not fit a domain keyword rule. Ordered by how recently they were "
              "updated.",
 }
+
+
+# The long-form article archive lives in its own module so this file stays readable; merge it here so
+# every page builder sees a single ordered list.
+from guides_extra import GUIDES_EXTRA  # noqa: E402
+
+GUIDES = GUIDES + GUIDES_EXTRA

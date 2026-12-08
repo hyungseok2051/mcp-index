@@ -194,6 +194,20 @@ def main() -> int:
     dup_titles = [(t, c) for t, c in titles.items() if c > 1 and t]
     dup_descs = [(d, c) for d, c in descs.items() if c > 1 and d]
 
+    # ---------------------------------------------------------------- policy audit (informational)
+    required = ["/about/index.html", "/privacy/index.html", "/methodology/index.html",
+                "/submit/index.html", "/terms/index.html", "/ads.txt"]
+    missing_policy = [p for p in required if not os.path.isfile(os.path.join(DIST, p.lstrip("/")))]
+    indexable_thin = []
+    for page in pages:
+        rel = "/" + os.path.relpath(page, DIST).replace("\\", "/")
+        html_text = open(page, encoding="utf-8").read()
+        p = Page()
+        p.feed(html_text)
+        p.close()
+        if p.text_len < 900 and "noindex" not in p.meta.get("robots", ""):
+            indexable_thin.append(rel)
+
     print("=" * 62)
     print(f"pages            {len(pages):,} html files")
     print(f"internal links   {total_links:,} checked, {len(broken)} broken")
@@ -205,6 +219,10 @@ def main() -> int:
     print(f"invalid JSON-LD  {ld_bad}")
     print(f"sitemap urls     {len(sitemap_urls)}")
     print(f"html structure   {len(errors)} issues")
+    print(f"policy files     {len(required) - len(missing_policy)}/{len(required)} present"
+          + (f" (missing: {', '.join(missing_policy)})" if missing_policy else ""))
+    print(f"indexed + thin   {len(indexable_thin)}"
+          + (f" (first: {', '.join(indexable_thin[:3])})" if indexable_thin else ""))
     if broken:
         print("\nBROKEN LINKS (first 25):")
         for rel, href in broken[:25]:
