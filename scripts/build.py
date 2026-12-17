@@ -26,7 +26,12 @@ DIST = os.path.join(ROOT, "dist")
 ASSETS = os.path.join(ROOT, "assets")
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import content  # noqa: E402
+import korea_guides  # noqa: E402
 import taxonomy  # noqa: E402
+
+# The hosted server behind the client setup guide set (endpoint, listings). One place, so a URL change
+# is a one-line edit rather than ten.
+MCP_LINKS = korea_guides.MCP
 
 DEFAULT_CONFIG = {
     "name": "MCP Index",
@@ -306,6 +311,7 @@ def layout(title: str, description: str, body: str, path: str, *, noindex: bool 
         <a href="{A('/clients/claude-code/')}">Claude Code</a>
         <a href="{A('/clients/cursor/')}">Cursor</a>
         <a href="{A('/clients/vscode/')}">VS Code</a>
+        <a href="{A('/guides/korea-data-mcp/')}">korea-data-mcp setup</a>
         <a href="{A('/guides/')}">All guides</a>
         <a href="{A('/tools/config-builder/')}">Config builder</a>
       </div>
@@ -527,7 +533,7 @@ def page_home(servers, stats) -> None:
       <a class="chip" href="{A('/tools/config-builder/')}" style="text-decoration:none">Open the tool →</a>
     </div>
     <div class="grid three">
-      {''.join(f'<a class="card" href="{A("/guides/" + x["slug"] + "/")}"><h3>{e(x["title"])}</h3><p>{e(truncate(x["description"], 120))}</p><div class="meta"><span class="badge b-plain">{e(x.get("tag", "Guide"))}</span></div></a>' for x in sorted(content.GUIDES, key=lambda x: (x["date"], x["slug"]), reverse=True)[:3])}
+      {''.join(f'<a class="card" href="{A("/guides/" + x["slug"] + "/")}"><h3>{e(x["title"])}</h3><p>{e(truncate(x["description"], 120))}</p><div class="meta"><span class="badge b-plain">{e(x.get("tag", "Guide"))}</span></div></a>' for x in sorted([g for g in content.GUIDES if g.get("kind") != "Setup guide"], key=lambda x: (x["date"], x["slug"]), reverse=True)[:3])}
     </div>
     <p style="margin-top:14px"><a href="{A('/guides/')}">All {len(content.GUIDES)} guides →</a></p>
   </section>
@@ -1599,6 +1605,13 @@ def page_guides() -> None:
       browser.</p></div>
       <a class="chip" href="{A('/tools/config-builder/')}" style="text-decoration:none">Open the tool →</a>
     </div>
+    <div class="card" style="display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;cursor:default">
+      <div><h3 style="margin:0 0 4px">korea-data-mcp in 10 AI clients</h3>
+      <p style="max-width:560px">One hosted Korean public-data server, ten setup pages: Claude Desktop
+      and Code, Cursor, VS Code, Cline, Windsurf, ChatGPT, Zed, Gemini CLI and Codex CLI — the exact
+      config each one reads and the first tool call that proves it.</p></div>
+      <a class="chip" href="{A('/guides/korea-data-mcp/')}" style="text-decoration:none">Open the set →</a>
+    </div>
   </section>
   <section>
     <h2>All guides</h2>
@@ -1612,6 +1625,175 @@ def page_guides() -> None:
         "Practical guides to installing, evaluating, securing and operating MCP servers: transport "
         "choice, config errors, credentials, context cost and server reviews.", body,
         "/guides/", current="/guides/"))
+
+
+KOREA_ROWS = {
+    # slug -> (how it is added, where the entry lives)
+    "korea-data-mcp-claude-desktop": ("Custom connector: paste the URL, keep the detected OAuth",
+                                     "In the app — Customize → Connectors"),
+    "korea-data-mcp-claude-code": ("<code class=\"inline\">claude mcp add --transport http</code>",
+                                  "<code class=\"inline\">~/.claude.json</code> or project <code class=\"inline\">.mcp.json</code>"),
+    "korea-data-mcp-cursor": ("<code class=\"inline\">url</code> entry, then restart",
+                             "<code class=\"inline\">.cursor/mcp.json</code> or <code class=\"inline\">~/.cursor/mcp.json</code>"),
+    "korea-data-mcp-vscode": ("Add Server → HTTP, or an <code class=\"inline\">mcpServers</code> entry",
+                             "<code class=\"inline\">~/.copilot/mcp-config.json</code> or workspace <code class=\"inline\">.mcp.json</code>"),
+    "korea-data-mcp-cline": ("Remote Servers tab, or <code class=\"inline\">cline mcp add … --transport http</code>",
+                            "<code class=\"inline\">~/.cline/data/settings/cline_mcp_settings.json</code>"),
+    "korea-data-mcp-windsurf": ("<code class=\"inline\">devin mcp add</code> + <code class=\"inline\">devin mcp login</code>",
+                               "<code class=\"inline\">.devin/mcp_config.json</code> or <code class=\"inline\">~/.config/devin/mcp_config.json</code>"),
+    "korea-data-mcp-chatgpt": ("Plugins → Add custom MCP server (Business/Enterprise)",
+                              "ChatGPT on the web — no local file"),
+    "korea-data-mcp-zed": ("Add Remote Server, or a <code class=\"inline\">context_servers</code> entry",
+                          "Zed <code class=\"inline\">settings.json</code>"),
+    "korea-data-mcp-gemini-cli": ("<code class=\"inline\">gemini mcp add --transport http</code>",
+                                 "<code class=\"inline\">~/.gemini/settings.json</code> as <code class=\"inline\">httpUrl</code>"),
+    "korea-data-mcp-codex-cli": ("<code class=\"inline\">codex mcp add --url</code> + <code class=\"inline\">codex mcp login</code>",
+                                "<code class=\"inline\">~/.codex/config.toml</code>"),
+}
+
+
+def page_korea_hub() -> None:
+    """The index for the ten korea-data-mcp client guides.
+
+    Kept apart from /guides/ so the ten pages read as one setup set instead of ten unrelated articles,
+    and so the shared parts (endpoint, the 401 gate, the first tool call) are stated once.
+    """
+    kg = content.KOREA_GUIDES
+    rows = "".join(
+        f'<tr><th><a href="{A("/guides/" + g["slug"] + "/")}">{e(g["client"])}</a></th>'
+        f'<td>{KOREA_ROWS.get(g["slug"], ("", ""))[0]}</td>'
+        f'<td>{KOREA_ROWS.get(g["slug"], ("", ""))[1]}</td></tr>' for g in kg)
+    cards = "".join(
+        f'<a class="card" href="{A("/guides/" + g["slug"] + "/")}"><h3>{e(g["title"])}</h3>'
+        f'<p>{e(g["description"])}</p><div class="meta"><span class="badge b-plain">{e(g["client"])}</span>'
+        f'<span class="badge b-plain">Setup guide</span></div></a>' for g in kg)
+    body = f"""
+<div class="wrap">
+  <div class="crumbs"><a href="{A('/')}">Home</a> / <a href="{A('/guides/')}">Guides</a> /
+    korea-data-mcp client setup</div>
+  <section style="padding-top:12px">
+    <p class="eyebrow">Setup guide set · {len(kg)} clients · updated {fmt_date('2026-12-12')}</p>
+    <h1 style="font-size:32px;letter-spacing:-.02em;margin:0 0 10px">korea-data-mcp in {len(kg)} AI
+    clients</h1>
+    <p class="sub" style="max-width:800px">Korean public data as one hosted MCP server: Apple Music
+    Korea's real-time chart, K-Startup and 기업마당 grant announcements, apartment sale prices with the
+    commercial mix, and the Korea Tourism Organization's English listings. One endpoint, seven tools,
+    four of them free and keyless. These pages are the exact setup for each client — the config file
+    it reads, the entry that works, and the first tool call that proves it.</p>
+  </section>
+  <div class="layout">
+    <div class="prose">
+      <h2>Three lines, then the client you use</h2>
+      <ul>
+        <li><strong>Endpoint:</strong>
+        <code class="inline">https://korea-data-mcp.mcpize.run</code> — streamable HTTP, hosted on
+        MCPize. No path suffix.</li>
+        <li><strong>Sign-in:</strong> MCPize OAuth. A plain browser visit returns
+        <code class="inline">401</code> with a <code class="inline">WWW-Authenticate: Bearer
+        realm="mcpize"</code> challenge — that is the gate working, not an outage.</li>
+        <li><strong>Proof:</strong> <code class="inline">korea_kpop_top_charts</code> with
+        <code class="inline">limit 5</code> returns five ranked songs with artist, genre and an
+        Apple Music link, plus the source and fetch time the server appends to every answer.</li>
+      </ul>
+
+      <h2>The same three steps everywhere</h2>
+      <ol>
+        <li>Add the URL as a <em>remote</em> server (streamable HTTP, sometimes called "HTTP" or
+        "httpUrl"). Every client below has a different name for that; a few also have a UI for it.</li>
+        <li>Complete the browser sign-in the client opens. Clients that register themselves with the
+        server's authorization endpoint need no client id from you; MCPize advertises dynamic client
+        registration and PKCE, so the prompt is just a sign-in.</li>
+        <li>Name the tool in your first request. "What can this server do?" is a fine second
+        question; a specific call is what proves the handshake actually completed.</li>
+      </ol>
+
+      <h2>Client by client</h2>
+      <table>
+        <tr><th>Client</th><th>How you add it</th><th>Where the entry lives</th></tr>
+        {rows}
+      </table>
+      <p class="note">Everything in that table was checked against each client's own documentation on
+      2026-12-12. Client config formats move faster than any directory: where a page describes a
+      file the client has since replaced, the page says so and links the official document so you can
+      confirm against your version.</p>
+    </div>
+    <aside>
+      <div class="panel">
+        <h3>At a glance</h3>
+        <dl>
+          <dt>Transport</dt><dd>streamable HTTP</dd>
+          <dt>Auth</dt><dd>OAuth (MCPize), DCR + PKCE</dd>
+          <dt>Free tools</dt><dd>4, no key</dd>
+          <dt>Pro tools</dt><dd>3, license key</dd>
+          <dt>Registry</dt><dd><code class="inline">io.github.hyungseok2051/korea-data-mcp@1.0.0</code></dd>
+        </dl>
+      </div>
+      <div class="panel" style="margin-top:12px">
+        <h3>Server links</h3>
+        <dl>
+          <dt><a href="{MCP_LINKS['mcpize']}">MCPize listing</a></dt><dd>tools + upgrade</dd>
+          <dt><a href="{A(MCP_LINKS['server_page'])}">Our server page</a></dt><dd>weekly probe</dd>
+          <dt><a href="{MCP_LINKS['glama']}">Glama</a></dt><dd>mirror listing</dd>
+        </dl>
+      </div>
+    </aside>
+  </div>
+  <section>
+    <h2>All {len(kg)} setup guides</h2>
+    <div class="grid three">{cards}</div>
+  </section>
+  <section>
+    <div class="prose" style="max-width:800px">
+      <h2>What the seven tools return</h2>
+      <ul>
+        <li><code class="inline">korea_kpop_top_charts</code> — Apple Music Korea most-played songs
+        or albums; <code class="inline">limit</code> 1–25, <code class="inline">chart</code>,
+        <code class="inline">kpop_only</code>.</li>
+        <li><code class="inline">korea_startup_grants_search</code> — newest open K-Startup and
+        기업마당 announcements with organizer, target, region, deadline and D-day;
+        <code class="inline">keyword</code>, <code class="inline">region</code>,
+        <code class="inline">include_closed</code>.</li>
+        <li><code class="inline">korea_realestate_trades</code> — reported apartment sale prices for
+        one district and month, in 억 and KRW; <code class="inline">region</code>,
+        <code class="inline">month</code>, <code class="inline">include_commercial</code>.</li>
+        <li><code class="inline">korea_tourism_search</code> — official English attractions,
+        festivals, culture, shopping, dining and lodging with coordinates;
+        <code class="inline">keyword</code>, <code class="inline">region</code>,
+        <code class="inline">content_type</code>.</li>
+        <li>Pro: <code class="inline">korea_data_bulk_export</code>,
+        <code class="inline">korea_startup_grants_match</code>,
+        <code class="inline">korea_realestate_compare</code> — up to 100 rows per domain, deadline-sorted
+        matching, district comparisons. They take a <code class="inline">license_key</code> argument
+        and answer with an upgrade message instead of an error when it is missing.</li>
+      </ul>
+
+      <h2>What is not on this list</h2>
+      <p>Continue is missing on purpose. Its MCP client implements OAuth only for the legacy SSE
+      transport, and it sends no bearer token to a streamable HTTP endpoint, so it cannot get through
+      MCPize's gate at all — a setup page for it would be a page that does not work. That leaves ten
+      clients whose current documentation describes a remote server this endpoint can satisfy.</p>
+
+      <h2>Pro is a license key, not a login</h2>
+      <p>The three Pro tools are $15/month through Polar, and the checkout is linked from the MCPize
+      page. Nothing in a client config changes when you buy one: the key goes into the
+      <code class="inline">license_key</code> argument of the call. As of 2026-12-12 that Polar
+      checkout was still in test mode, so the upgrade link may show a test-mode banner and no working
+      payment form; the four free tools are unaffected either way.</p>
+
+      <p class="note">Disclosure: this site's operator publishes korea-data-mcp. It is listed and
+      documented here the same way any other server is, with its measured status on
+      <a href="{A(MCP_LINKS['server_page'])}">its server page</a>, and no affiliate links are
+      involved.</p>
+    </div>
+  </section>
+</div>
+"""
+    write("/guides/korea-data-mcp/index.html", layout(
+        f"korea-data-mcp setup for {len(kg)} AI clients — Claude, Cursor, VS Code, ChatGPT and more",
+        "Exact MCP setup for korea-data-mcp in Claude Desktop, Claude Code, Cursor, VS Code, Cline, "
+        "Windsurf, ChatGPT, Zed, Gemini CLI and Codex CLI: the config each one reads, the working "
+        "entry, and the first tool call that proves the connection.",
+        body, "/guides/korea-data-mcp/", current="/guides/"))
 
 
 def page_static(servers, stats) -> None:
@@ -1994,6 +2176,8 @@ def main() -> int:
         page_client(c, servers)
         pages += 1
     page_guides()
+    page_korea_hub()
+    pages += 1
     for g in content.GUIDES:
         page_guide(g)
         pages += 1
@@ -2049,6 +2233,7 @@ def main() -> int:
             ("/collections/", "", "0.8"),
             ("/clients/", "", "0.7"),
             ("/guides/", "", "0.8"),
+            ("/guides/korea-data-mcp/", "2026-12-12", "0.8"),
             ("/tools/config-builder/", "", "0.9"),
             ("/submit/", "", "0.5"),
             ("/about/", "", "0.3"),

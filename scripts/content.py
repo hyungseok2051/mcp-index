@@ -477,7 +477,9 @@ in the official registry that touches Korean sources, each with its measured sta
 writing that is a short list — a few dozen entries, of which a majority answer without a key.</p>
 <p class="note">One of them is ours: <a href="/servers/io-github-hyungseok2051/korea-data-mcp/">Korea
 Data MCP</a>, published by this site's operator. It bundles four Korean sources behind one endpoint
-and is marked as operated by us wherever it appears.</p>
+and is marked as operated by us wherever it appears. Its per-client setup pages — Claude Desktop and
+Code, Cursor, VS Code, Cline, Windsurf, ChatGPT, Zed, Gemini CLI, Codex CLI — start at
+<a href="../guides/korea-data-mcp/">the korea-data-mcp setup set</a>.</p>
 
 <h2>If you are publishing one</h2>
 <p>Register it in the official MCP Registry so directories can find it, publish the endpoint over
@@ -537,7 +539,9 @@ CATEGORY_BLURBS = {
 
 
 # The long-form article archive lives in its own module so this file stays readable; merge it here so
-# every page builder sees a single ordered list.
+# every page builder sees a single ordered list. The korea-data-mcp client setup guides are a third
+# module for the same reason: ten pages that share one structure but not one word.
 from guides_extra import GUIDES_EXTRA  # noqa: E402
+from korea_guides import KOREA_GUIDES  # noqa: E402
 
-GUIDES = GUIDES + GUIDES_EXTRA
+GUIDES = GUIDES + GUIDES_EXTRA + KOREA_GUIDES
