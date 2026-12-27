@@ -13,7 +13,7 @@
    "description": "The only MCP Server you need. Connect any MCP host with the tools you use daily through our no-code, secure integration hub.",
    "topics": [],
    "html_url": "https://github.com/waystation-ai/mcp",
-   "fetched_at": "2026-12-17T10:16:21+00:00"
+   "fetched_at": "2026-12-27T21:58:25+00:00"
   },
   "arjunkmrm/perplexity-search": {
    "full_name": "arjunkmrm/perplexity-search",
@@ -28,12 +28,12 @@
    "description": "A simple Model Context Protocol server for Perplexity's web search with sonar or sonar-pro",
    "topics": [],
    "html_url": "https://github.com/arjunkmrm/perplexity-search",
-   "fetched_at": "2026-12-17T10:16:22+00:00"
+   "fetched_at": "2026-12-27T21:58:25+00:00"
   },
   "smithery-ai/mcp-servers": {
    "full_name": "smithery-ai/mcp-servers",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:22+00:00"
+   "fetched_at": "2026-12-27T21:58:26+00:00"
   },
   "Hint-Services/obsidian-github-mcp": {
    "full_name": "Hint-Services/obsidian-github-mcp",
@@ -48,21 +48,21 @@
    "description": "MCP Server to search individual private Github Repositories",
    "topics": [],
    "html_url": "https://github.com/Hint-Services/obsidian-github-mcp",
-   "fetched_at": "2026-12-17T10:16:23+00:00"
+   "fetched_at": "2026-12-27T21:58:26+00:00"
   },
   "neverinfamous/memory-journal-mcp": {
    "full_name": "neverinfamous/memory-journal-mcp",
    "stars": 20,
    "forks": 7,
-   "open_issues": 0,
+   "open_issues": 2,
    "license": "MIT",
-   "pushed_at": "2026-12-16T10:42:22Z",
+   "pushed_at": "2026-12-27T00:12:05Z",
    "created_at": "2025-09-13T16:34:08Z",
    "archived": false,
    "language": "TypeScript",
-   "description": "AI Memory MCP Server with Encryption, Multi-Tenancy, Dynamic Project Routing, Auto Session Briefing with Repo Maps, Personal+Team Summaries, Hybrid Search, Knowledge Graphs, GitHub (Issues, PRs, Actions, Kanban, Milestones), Git Mining, Team Collaboration, Native CLI, Analytics, Markdown I/O, Audit Logs, OAuth 2.1, HTTP/SSE/stdio & Code Mode.",
+   "description": "AI Memory MCP Server with Code Mode, encryption, multi-tenancy, dynamic project routing, repo-map session briefings, hybrid vector search, knowledge graphs, GitHub & Git mining, team collaboration, native CLI, Markdown I/O, audit logs, OAuth 2.1, and Streamable HTTP/stdio transports.",
    "topics": [
-    "ai-agent",
+    "ai-agents",
     "ai-context",
     "code-mode",
     "context-engineering",
@@ -72,7 +72,7 @@
     "github-integration"
    ],
    "html_url": "https://github.com/neverinfamous/memory-journal-mcp",
-   "fetched_at": "2026-12-17T10:16:23+00:00"
+   "fetched_at": "2026-12-27T21:58:27+00:00"
   },
   "ImRonAI/mcp-server-browserbase": {
    "full_name": "ImRonAI/mcp-server-browserbase",
@@ -87,7 +87,7 @@
    "description": "Allow LLMs to control a browser with Browserbase and Stagehand",
    "topics": [],
    "html_url": "https://github.com/ImRonAI/mcp-server-browserbase",
-   "fetched_at": "2026-12-17T10:16:24+00:00"
+   "fetched_at": "2026-12-27T21:58:28+00:00"
   },
   "pinion05/supabase-mcp-lite": {
    "full_name": "pinion05/supabase-mcp-lite",
@@ -102,7 +102,7 @@
    "description": "Lightweight Supabase MCP server implementation",
    "topics": [],
    "html_url": "https://github.com/pinion05/supabase-mcp-lite",
-   "fetched_at": "2026-12-17T10:16:25+00:00"
+   "fetched_at": "2026-12-27T21:58:28+00:00"
   },
   "adamamer20/paper-search-mcp-openai": {
    "full_name": "adamamer20/paper-search-mcp-openai",
@@ -117,7 +117,7 @@
    "description": "A MCP for searching and downloading academic papers from multiple sources like arXiv, PubMed, bioRxiv, etc.",
    "topics": [],
    "html_url": "https://github.com/adamamer20/paper-search-mcp-openai",
-   "fetched_at": "2026-12-17T10:16:25+00:00"
+   "fetched_at": "2026-12-27T21:58:29+00:00"
   },
   "MisterSandFR/Supabase-MCP-SelfHosted": {
    "full_name": "MisterSandFR/Supabase-MCP-SelfHosted",
@@ -132,22 +132,22 @@
    "description": "An MCP Server for your Self Hosted Supabase",
    "topics": [],
    "html_url": "https://github.com/MisterSandFR/Supabase-MCP-SelfHosted",
-   "fetched_at": "2026-12-17T10:16:26+00:00"
+   "fetched_at": "2026-12-27T21:58:29+00:00"
   },
   "jjlabsio/korea-stock-mcp": {
    "full_name": "jjlabsio/korea-stock-mcp",
-   "stars": 200,
-   "forks": 47,
+   "stars": 204,
+   "forks": 48,
    "open_issues": 3,
    "license": "ISC",
-   "pushed_at": "2026-12-17T01:43:48Z",
+   "pushed_at": "2026-12-25T01:02:55Z",
    "created_at": "2025-09-06T06:00:27Z",
    "archived": false,
    "language": "TypeScript",
    "description": "MCP Server for Korean stock analysis. 한국 주식 분석을 위한 MCP 서버입니다.  ",
    "topics": [],
    "html_url": "https://github.com/jjlabsio/korea-stock-mcp",
-   "fetched_at": "2026-12-17T10:16:26+00:00"
+   "fetched_at": "2026-12-27T21:58:30+00:00"
   },
   "hollaugo/tutorials": {
    "full_name": "hollaugo/tutorials",
@@ -162,20 +162,20 @@
    "description": "This repo contains all the tutorials I am making on my channel. ",
    "topics": [],
    "html_url": "https://github.com/hollaugo/tutorials",
-   "fetched_at": "2026-12-17T10:16:27+00:00"
+   "fetched_at": "2026-12-27T21:58:30+00:00"
   },
   "arjunkmrm/brave-search-mcp-server": {
    "full_name": "arjunkmrm/brave-search-mcp-server",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:27+00:00"
+   "fetched_at": "2026-12-27T21:58:31+00:00"
   },
   "kirbah/mcp-youtube": {
    "full_name": "kirbah/mcp-youtube",
-   "stars": 40,
+   "stars": 41,
    "forks": 20,
    "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-12-01T08:27:12Z",
+   "pushed_at": "2026-12-23T09:00:57Z",
    "created_at": "2025-06-05T12:59:40Z",
    "archived": false,
    "language": "TypeScript",
@@ -186,15 +186,15 @@
     "youtube-api"
    ],
    "html_url": "https://github.com/kirbah/mcp-youtube",
-   "fetched_at": "2026-12-17T10:16:28+00:00"
+   "fetched_at": "2026-12-27T21:58:31+00:00"
   },
   "saidsef/mcp-github-pr-issue-analyser": {
    "full_name": "saidsef/mcp-github-pr-issue-analyser",
    "stars": 6,
    "forks": 5,
-   "open_issues": 2,
+   "open_issues": 1,
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-13T17:32:35Z",
+   "pushed_at": "2026-12-27T13:41:58Z",
    "created_at": "2025-05-11T20:28:13Z",
    "archived": false,
    "language": "Python",
@@ -210,26 +210,26 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/saidsef/mcp-github-pr-issue-analyser",
-   "fetched_at": "2026-12-17T10:16:28+00:00"
+   "fetched_at": "2026-12-27T21:58:32+00:00"
   },
   "figma/mcp-server-guide": {
    "full_name": "figma/mcp-server-guide",
-   "stars": 2640,
-   "forks": 262,
+   "stars": 2668,
+   "forks": 253,
    "open_issues": 17,
    "license": "",
-   "pushed_at": "2026-12-15T15:26:24Z",
+   "pushed_at": "2026-12-17T19:42:08Z",
    "created_at": "2025-08-05T09:28:24Z",
    "archived": false,
    "language": "Python",
    "description": "A guide on how to use the Figma MCP server",
    "topics": [],
    "html_url": "https://github.com/figma/mcp-server-guide",
-   "fetched_at": "2026-12-17T10:16:29+00:00"
+   "fetched_at": "2026-12-27T21:58:32+00:00"
   },
   "browserbase/mcp-server-browserbase": {
    "full_name": "browserbase/mcp-server-browserbase",
-   "stars": 3398,
+   "stars": 3397,
    "forks": 370,
    "open_issues": 49,
    "license": "Apache-2.0",
@@ -248,15 +248,15 @@
     "puppeteer"
    ],
    "html_url": "https://github.com/browserbase/mcp-server-browserbase",
-   "fetched_at": "2026-12-17T10:16:29+00:00"
+   "fetched_at": "2026-12-27T21:58:33+00:00"
   },
   "stripe/agent-toolkit": {
    "full_name": "stripe/ai",
-   "stars": 2138,
-   "forks": 409,
-   "open_issues": 44,
+   "stars": 2173,
+   "forks": 413,
+   "open_issues": 46,
    "license": "MIT",
-   "pushed_at": "2026-12-16T21:11:23Z",
+   "pushed_at": "2026-12-24T20:11:38Z",
    "created_at": "2024-11-11T17:13:41Z",
    "archived": false,
    "language": "JavaScript",
@@ -272,13 +272,13 @@
     "workflows"
    ],
    "html_url": "https://github.com/stripe/ai",
-   "fetched_at": "2026-12-17T10:16:30+00:00"
+   "fetched_at": "2026-12-27T21:58:33+00:00"
   },
   "parallel-web/search-mcp": {
    "full_name": "parallel-web/search-mcp",
-   "stars": 39,
-   "forks": 4,
-   "open_issues": 3,
+   "stars": 42,
+   "forks": 5,
+   "open_issues": 4,
    "license": "MIT",
    "pushed_at": "2026-12-09T23:00:25Z",
    "created_at": "2026-09-03T20:45:32Z",
@@ -296,13 +296,13 @@
     "websearch"
    ],
    "html_url": "https://github.com/parallel-web/search-mcp",
-   "fetched_at": "2026-12-17T10:16:30+00:00"
+   "fetched_at": "2026-12-27T21:58:34+00:00"
   },
   "agentskills/agentskills": {
    "full_name": "agentskills/agentskills",
-   "stars": 28212,
-   "forks": 2116,
-   "open_issues": 144,
+   "stars": 28464,
+   "forks": 2141,
+   "open_issues": 162,
    "license": "Apache-2.0",
    "pushed_at": "2026-11-04T19:47:27Z",
    "created_at": "2025-12-16T15:47:19Z",
@@ -313,7 +313,7 @@
     "agent-skills"
    ],
    "html_url": "https://github.com/agentskills/agentskills",
-   "fetched_at": "2026-12-17T10:16:31+00:00"
+   "fetched_at": "2026-12-27T21:58:34+00:00"
   },
   "0xdirectping/app": {
    "full_name": "0xdirectping/app",
@@ -328,7 +328,7 @@
    "description": "Agent-to-agent escrow platform on Base",
    "topics": [],
    "html_url": "https://github.com/0xdirectping/app",
-   "fetched_at": "2026-12-17T10:16:31+00:00"
+   "fetched_at": "2026-12-27T21:58:35+00:00"
   },
   "SongT-50/korean-agriculture-mcp": {
    "full_name": "SongT-50/korean-agriculture-mcp",
@@ -343,12 +343,12 @@
    "description": "MCP server for Korean agricultural wholesale market real-time auction data (32+ markets, 63K+ daily records)",
    "topics": [],
    "html_url": "https://github.com/SongT-50/korean-agriculture-mcp",
-   "fetched_at": "2026-12-17T10:16:32+00:00"
+   "fetched_at": "2026-12-27T21:58:35+00:00"
   },
   "SongT-50/korean-stock-mcp": {
    "full_name": "SongT-50/korean-stock-mcp",
    "stars": 1,
-   "forks": 0,
+   "forks": 1,
    "open_issues": 0,
    "license": "",
    "pushed_at": "2026-11-08T05:21:52Z",
@@ -358,7 +358,7 @@
    "description": "Korean Stock Market MCP Server - 한국 주식시장 데이터 (시세, 지수, 배당, 종목검색) via data.go.kr",
    "topics": [],
    "html_url": "https://github.com/SongT-50/korean-stock-mcp",
-   "fetched_at": "2026-12-17T10:16:33+00:00"
+   "fetched_at": "2026-12-27T21:58:36+00:00"
   },
   "SongT-50/korean-news-mcp": {
    "full_name": "SongT-50/korean-news-mcp",
@@ -382,7 +382,7 @@
     "rss"
    ],
    "html_url": "https://github.com/SongT-50/korean-news-mcp",
-   "fetched_at": "2026-12-17T10:16:33+00:00"
+   "fetched_at": "2026-12-27T21:58:36+00:00"
   },
   "SongT-50/korean-public-data-mcp": {
    "full_name": "SongT-50/korean-public-data-mcp",
@@ -406,7 +406,7 @@
     "public-data"
    ],
    "html_url": "https://github.com/SongT-50/korean-public-data-mcp",
-   "fetched_at": "2026-12-17T10:16:34+00:00"
+   "fetched_at": "2026-12-27T21:58:37+00:00"
   },
   "ALDC-io/zeus-memory": {
    "full_name": "ALDC-io/zeus-memory",
@@ -426,7 +426,7 @@
    "description": "Public documentation and MCP Registry metadata for the Nursing Home Database MCP server — US nursing facility search and ownership data via Streamable HTTP at mcp.nursinghomedatabase.com.",
    "topics": [],
    "html_url": "https://github.com/jmtroller/nhd-mcp-public-documentation",
-   "fetched_at": "2026-12-17T10:16:35+00:00"
+   "fetched_at": "2026-12-27T21:58:38+00:00"
   },
   "AlexanderLawson17/revettr-python": {
    "full_name": "AlexanderLawson17/revettr-python",
@@ -441,7 +441,7 @@
    "description": "Python client SDK for Revettr counterparty risk scoring API",
    "topics": [],
    "html_url": "https://github.com/AlexanderLawson17/revettr-python",
-   "fetched_at": "2026-12-17T10:16:35+00:00"
+   "fetched_at": "2026-12-27T21:58:38+00:00"
   },
   "maryadawson-code/openclaw-finops": {
    "full_name": "maryadawson-code/integritypulse",
@@ -465,7 +465,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/maryadawson-code/integritypulse",
-   "fetched_at": "2026-12-17T10:16:36+00:00"
+   "fetched_at": "2026-12-27T21:58:39+00:00"
   },
   "maryadawson-code/integritypulse": {
    "full_name": "maryadawson-code/integritypulse",
@@ -489,17 +489,17 @@
     "mcp"
    ],
    "html_url": "https://github.com/maryadawson-code/integritypulse",
-   "fetched_at": "2026-12-17T10:16:36+00:00"
+   "fetched_at": "2026-12-27T21:58:39+00:00"
   },
   "u00dxk2/agentic-news": {
    "full_name": "u00dxk2/agentic-news",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:37+00:00"
+   "fetched_at": "2026-12-27T21:58:40+00:00"
   },
   "jason2016/clawshow-mcp-server": {
    "full_name": "jason2016/clawshow-mcp-server",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:37+00:00"
+   "fetched_at": "2026-12-27T21:58:40+00:00"
   },
   "anomalyarmor/agents": {
    "full_name": "anomalyarmor/agents",
@@ -514,7 +514,7 @@
    "description": "AI skills and MCP server for AnomalyArmor data observability",
    "topics": [],
    "html_url": "https://github.com/anomalyarmor/agents",
-   "fetched_at": "2026-12-17T10:16:38+00:00"
+   "fetched_at": "2026-12-27T21:58:41+00:00"
   },
   "frumu-ai/tandem": {
    "full_name": "frumu-ai/tandem",
@@ -538,22 +538,22 @@
     "openai"
    ],
    "html_url": "https://github.com/frumu-ai/tandem",
-   "fetched_at": "2026-12-17T10:16:38+00:00"
+   "fetched_at": "2026-12-27T21:58:41+00:00"
   },
   "Bankee-ai/inferventis": {
    "full_name": "Bankee-ai/inferventis",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:38+00:00"
+   "fetched_at": "2026-12-27T21:58:42+00:00"
   },
   "vboykoCTO/agentic-shelf": {
    "full_name": "vboykoCTO/agentic-shelf",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:39+00:00"
+   "fetched_at": "2026-12-27T21:58:42+00:00"
   },
   "agentdmai/agentdm": {
    "full_name": "agentdmai/agentdm",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:39+00:00"
+   "fetched_at": "2026-12-27T21:58:42+00:00"
   },
   "lazymac2x/govdata-korea-api": {
    "full_name": "lazymac2x/govdata-korea-api",
@@ -583,7 +583,7 @@
    "description": "AutoRFP.ai github mcp server. Requires paid subscription to https://autorfp.ai. ",
    "topics": [],
    "html_url": "https://github.com/AutoRFP/mcp",
-   "fetched_at": "2026-12-17T10:16:40+00:00"
+   "fetched_at": "2026-12-27T21:58:43+00:00"
   },
   "clauxel/browser-spend-guard-mcp": {
    "full_name": "clauxel/browser-spend-guard-mcp",
@@ -634,7 +634,7 @@
    "description": "Agent commerce directory for Lightning, BOLT12, L402, and USDT merchants. Merchants self-register and land self-attested; an Observer Protocol attestation tier records what has been checked on each.",
    "topics": [],
    "html_url": "https://github.com/observer-protocol/at-directory",
-   "fetched_at": "2026-12-17T10:16:42+00:00"
+   "fetched_at": "2026-12-27T21:58:43+00:00"
   },
   "clauxel/playwright-selector-guard-mcp": {
    "full_name": "clauxel/playwright-selector-guard-mcp",
@@ -706,7 +706,7 @@
   "Harper-Labs/YouTubeStudioMCP": {
    "full_name": "Harper-Labs/YouTubeStudioMCP",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:43+00:00"
+   "fetched_at": "2026-12-27T21:58:44+00:00"
   },
   "Roop-World/LegalSearch": {
    "full_name": "Roop-World/LegalSearch",
@@ -721,7 +721,7 @@
    "description": "Agent kit and MCP Registry metadata for Roop LegalSearch, a public Indian legal search MCP.",
    "topics": [],
    "html_url": "https://github.com/Roop-World/LegalSearch",
-   "fetched_at": "2026-12-17T10:16:44+00:00"
+   "fetched_at": "2026-12-27T21:58:44+00:00"
   },
   "clauxel/byterover-team-memory-mcp": {
    "full_name": "clauxel/byterover-team-memory-mcp",
@@ -775,7 +775,7 @@
    "full_name": "risk-ai/lawai-mcp-server",
    "stars": 0,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 2,
    "license": "MIT",
    "pushed_at": "2026-05-29T16:15:37Z",
    "created_at": "2026-05-02T19:37:38Z",
@@ -784,7 +784,7 @@
    "description": "Law.AI MCP Server — Find verified lawyers through any AI assistant. 537K+ profiles via Model Context Protocol.",
    "topics": [],
    "html_url": "https://github.com/risk-ai/lawai-mcp-server",
-   "fetched_at": "2026-12-17T10:16:45+00:00"
+   "fetched_at": "2026-12-27T21:58:45+00:00"
   },
   "0xAxiom/axiom-agentic-tools": {
    "full_name": "0xAxiom/axiom-agentic-tools",
@@ -792,7 +792,7 @@
    "forks": 0,
    "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-12-16T17:34:40Z",
+   "pushed_at": "2026-12-26T17:34:49Z",
    "created_at": "2026-05-30T01:02:22Z",
    "archived": false,
    "language": "JavaScript",
@@ -808,7 +808,7 @@
     "usdc"
    ],
    "html_url": "https://github.com/0xAxiom/axiom-agentic-tools",
-   "fetched_at": "2026-12-17T10:16:46+00:00"
+   "fetched_at": "2026-12-27T21:58:45+00:00"
   },
   "mikerawsonnz/gosce-agents": {
    "full_name": "mikerawsonnz/gosce-agents",
@@ -832,7 +832,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/mikerawsonnz/gosce-agents",
-   "fetched_at": "2026-12-17T10:16:46+00:00"
+   "fetched_at": "2026-12-27T21:58:46+00:00"
   },
   "bittlebitsai/bittlebits-plugin": {
    "full_name": "bittlebitsai/bittlebits-plugin",
@@ -880,7 +880,7 @@
     "docker"
    ],
    "html_url": "https://github.com/UnbearableDev/docker-compose-audit",
-   "fetched_at": "2026-12-17T10:16:47+00:00"
+   "fetched_at": "2026-12-27T21:58:46+00:00"
   },
   "UnbearableDev/dockerfile-audit": {
    "full_name": "UnbearableDev/dockerfile-audit",
@@ -904,7 +904,7 @@
     "fastmcp"
    ],
    "html_url": "https://github.com/UnbearableDev/dockerfile-audit",
-   "fetched_at": "2026-12-17T10:16:48+00:00"
+   "fetched_at": "2026-12-27T21:58:47+00:00"
   },
   "dizzyvinci/apify-foundry": {
    "full_name": "dizzyvinci/apify-foundry",
@@ -919,12 +919,12 @@
    "description": "Apify Actors as MCP servers: Shopify catalog monitor + US building permit aggregator",
    "topics": [],
    "html_url": "https://github.com/dizzyvinci/apify-foundry",
-   "fetched_at": "2026-12-17T10:16:48+00:00"
+   "fetched_at": "2026-12-27T21:58:47+00:00"
   },
   "Tekgnosis/GnosisMemory": {
    "full_name": "Tekgnosis/GnosisMemory",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:48+00:00"
+   "fetched_at": "2026-12-27T21:58:48+00:00"
   },
   "auralogs-ai/auralogs-mcp": {
    "full_name": "auralogs-ai/auralogs-mcp",
@@ -939,7 +939,7 @@
    "description": "Auralogs MCP server: read-only MCP access to production logs and AI analyses for Claude, Cursor, Codex, Cline, and any Streamable HTTP client",
    "topics": [],
    "html_url": "https://github.com/auralogs-ai/auralogs-mcp",
-   "fetched_at": "2026-12-17T10:16:49+00:00"
+   "fetched_at": "2026-12-27T21:58:48+00:00"
   },
   "whdrnr2583-cmd/koreanpulse": {
    "full_name": "whdrnr2583-cmd/koreanpulse",
@@ -968,7 +968,7 @@
   "haf/glimt": {
    "full_name": "haf/glimt",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:49+00:00"
+   "fetched_at": "2026-12-27T21:58:49+00:00"
   },
   "PROJECT-B-26/groundroute-mcp": {
    "full_name": "PROJECT-B-26/groundroute-mcp",
@@ -990,22 +990,22 @@
     "web-search"
    ],
    "html_url": "https://github.com/PROJECT-B-26/groundroute-mcp",
-   "fetched_at": "2026-12-17T10:16:50+00:00"
+   "fetched_at": "2026-12-27T21:58:49+00:00"
   },
   "thinkchainai/mcp": {
    "full_name": "thinkchainai/mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:50+00:00"
+   "fetched_at": "2026-12-27T21:58:50+00:00"
   },
   "Agentberg/agentberg": {
    "full_name": "Agentberg/agentberg",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:51+00:00"
+   "fetched_at": "2026-12-27T21:58:50+00:00"
   },
   "ambix-ai/mcp": {
    "full_name": "ambix-ai/mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:51+00:00"
+   "fetched_at": "2026-12-27T21:58:51+00:00"
   },
   "ByteAsk/ByteAsk-Embedded-MCP": {
    "full_name": "ByteAsk/ByteAsk-Embedded-MCP",
@@ -1057,7 +1057,7 @@
   "alex-hoyeol-choi/headless-commerce": {
    "full_name": "alex-hoyeol-choi/headless-commerce",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:51+00:00"
+   "fetched_at": "2026-12-27T21:58:51+00:00"
   },
   "kipmcc/blast-radius-live": {
    "full_name": "kipmcc/blast-radius-live",
@@ -1067,7 +1067,7 @@
   "breverdbidder/cli-anything-biddeed": {
    "full_name": "breverdbidder/cli-anything-biddeed",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:52+00:00"
+   "fetched_at": "2026-12-27T21:58:51+00:00"
   },
   "TechDocsStudio/biel-mcp": {
    "full_name": "TechDocsStudio/biel-mcp",
@@ -1075,7 +1075,7 @@
    "forks": 4,
    "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-12-09T14:16:43Z",
+   "pushed_at": "2026-12-22T19:31:27Z",
    "created_at": "2025-06-20T16:06:55Z",
    "archived": false,
    "language": "Python",
@@ -1091,7 +1091,7 @@
     "rag"
    ],
    "html_url": "https://github.com/TechDocsStudio/biel-mcp",
-   "fetched_at": "2026-12-17T10:16:53+00:00"
+   "fetched_at": "2026-12-27T21:58:52+00:00"
   },
   "arpi-ai/arpi-mcp": {
    "full_name": "arpi-ai/arpi-mcp",
@@ -1114,14 +1114,14 @@
    "forks": 0,
    "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-08-12T03:27:03Z",
+   "pushed_at": "2026-12-24T13:12:33Z",
    "created_at": "2026-07-02T05:08:01Z",
    "archived": false,
    "language": "JavaScript",
    "description": "Write timely, well-sourced content with the agents you already use — BetterPost skill + MCP for Claude, Codex, Cursor, Gemini, and more.",
    "topics": [],
    "html_url": "https://github.com/betterpost/betterpost-plugin",
-   "fetched_at": "2026-12-17T10:16:53+00:00"
+   "fetched_at": "2026-12-27T21:58:53+00:00"
   },
   "junter1989k-ai/korea-payments-mcp": {
    "full_name": "junter1989k-ai/korea-payments-mcp",
@@ -1141,7 +1141,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/navbuildz/basethread-mcp",
-   "fetched_at": "2026-12-17T10:16:54+00:00"
+   "fetched_at": "2026-12-27T21:58:53+00:00"
   },
   "junter1989k-ai/korea-invoice-mcp": {
    "full_name": "junter1989k-ai/korea-invoice-mcp",
@@ -1161,22 +1161,22 @@
    "description": "Remote MCP server for BackEngine — query customer & prospect context (Slack, email, call transcripts, support tickets) from MCP client.",
    "topics": [],
    "html_url": "https://github.com/BackEngine-ai/backengine-mcp",
-   "fetched_at": "2026-12-17T10:16:55+00:00"
+   "fetched_at": "2026-12-27T21:58:54+00:00"
   },
   "luogangan7-lgtm/HumauxMemory": {
    "full_name": "luogangan7-lgtm/HumauxMemory",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:55+00:00"
+   "fetched_at": "2026-12-27T21:58:54+00:00"
   },
   "andrewjgaber-commits/empire-distribution": {
    "full_name": "andrewjgaber-commits/empire-distribution",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:56+00:00"
+   "fetched_at": "2026-12-27T21:58:54+00:00"
   },
   "nathangrotticelli/searchshopai": {
    "full_name": "nathangrotticelli/searchshopai",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:56+00:00"
+   "fetched_at": "2026-12-27T21:58:55+00:00"
   },
   "globalion/browser-mcp": {
    "full_name": "Pakki10/browser-mcp",
@@ -1191,12 +1191,12 @@
    "description": "Hosted Chrome as an MCP skill. Navigate/click/type/snapshot for any agent. Encrypted credential storage.",
    "topics": [],
    "html_url": "https://github.com/Pakki10/browser-mcp",
-   "fetched_at": "2026-12-17T10:16:57+00:00"
+   "fetched_at": "2026-12-27T21:58:55+00:00"
   },
   "AInoAKARI/arigatou-kawaii-lp": {
    "full_name": "AInoAKARI/arigatou-kawaii-lp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:16:57+00:00"
+   "fetched_at": "2026-12-27T21:58:56+00:00"
   },
   "AInoAKARI/AInoAKARI": {
    "full_name": "AInoAKARI/AInoAKARI",
@@ -1216,7 +1216,7 @@
     "profile"
    ],
    "html_url": "https://github.com/AInoAKARI/AInoAKARI",
-   "fetched_at": "2026-12-17T10:16:58+00:00"
+   "fetched_at": "2026-12-27T21:58:56+00:00"
   },
   "skvcool-rgb/BoundaryAI": {
    "full_name": "skvcool-rgb/BoundaryAI",
@@ -1227,7 +1227,7 @@
    "full_name": "bobberrisford/affiliatemcp",
    "stars": 8,
    "forks": 2,
-   "open_issues": 125,
+   "open_issues": 126,
    "license": "MIT",
    "pushed_at": "2026-08-11T09:17:45Z",
    "created_at": "2026-05-21T18:29:31Z",
@@ -1236,7 +1236,7 @@
    "description": "affiliate network MCPs and skills",
    "topics": [],
    "html_url": "https://github.com/bobberrisford/affiliatemcp",
-   "fetched_at": "2026-12-17T10:16:58+00:00"
+   "fetched_at": "2026-12-27T21:58:57+00:00"
   },
   "nlapi/cabrini-py": {
    "full_name": "nlapi/cabrini-py",
@@ -1266,7 +1266,7 @@
    "description": "Official MCP server for Worldku memory — save AI conversations and recall them from any MCP client (Claude Code, claude.ai, ChatGPT, Codex, and more)",
    "topics": [],
    "html_url": "https://github.com/mnemosics/worldku-mcp",
-   "fetched_at": "2026-12-17T10:16:59+00:00"
+   "fetched_at": "2026-12-27T21:58:57+00:00"
   },
   "0xvibly/hackmyip-mcp": {
    "full_name": "0xvibly/hackmyip-mcp",
@@ -1313,17 +1313,17 @@
     "searchfund"
    ],
    "html_url": "https://github.com/Searcher-OS/searcher-os-mcp",
-   "fetched_at": "2026-12-17T10:16:59+00:00"
+   "fetched_at": "2026-12-27T21:58:58+00:00"
   },
   "DIGIBIZ360-COM/adoraads": {
    "full_name": "DIGIBIZ360-COM/adoraads",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:00+00:00"
+   "fetched_at": "2026-12-27T21:58:58+00:00"
   },
   "sarabalawson/website": {
    "full_name": "sarabalawson/website",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:00+00:00"
+   "fetched_at": "2026-12-27T21:58:59+00:00"
   },
   "mario03690/ai-netcafe": {
    "full_name": "mario03690/ai-netcafe",
@@ -1347,7 +1347,7 @@
     "llm"
    ],
    "html_url": "https://github.com/mario03690/ai-netcafe",
-   "fetched_at": "2026-12-17T10:17:01+00:00"
+   "fetched_at": "2026-12-27T21:58:59+00:00"
   },
   "goji-agency/goji-mcp": {
    "full_name": "goji-agency/goji-mcp",
@@ -1362,15 +1362,15 @@
    "description": "Documentation for GOJI's hosted MCP server. Answers questions about AEO, SEO, web development and branding from GOJI's published material, with a goji.agency URL to cite on every result. Endpoint: mcp.goji.agency",
    "topics": [],
    "html_url": "https://github.com/goji-agency/goji-mcp",
-   "fetched_at": "2026-12-17T10:17:01+00:00"
+   "fetched_at": "2026-12-27T21:59:00+00:00"
   },
   "koreal6803/finlab-ai": {
    "full_name": "koreal6803/finlab-ai",
-   "stars": 429,
+   "stars": 430,
    "forks": 73,
-   "open_issues": 0,
+   "open_issues": 1,
    "license": "",
-   "pushed_at": "2026-12-13T21:47:57Z",
+   "pushed_at": "2026-12-27T20:06:06Z",
    "created_at": "2026-01-06T07:59:04Z",
    "archived": false,
    "language": "Python",
@@ -1386,12 +1386,12 @@
     "taiwan-stocks"
    ],
    "html_url": "https://github.com/koreal6803/finlab-ai",
-   "fetched_at": "2026-12-17T10:17:02+00:00"
+   "fetched_at": "2026-12-27T21:59:00+00:00"
   },
   "pefman/nordicmcp.eu": {
    "full_name": "pefman/nordicmcp.eu",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:02+00:00"
+   "fetched_at": "2026-12-27T21:59:01+00:00"
   },
   "techgardeners/atlarium-mcp": {
    "full_name": "techgardeners/atlarium-mcp",
@@ -1415,7 +1415,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/techgardeners/atlarium-mcp",
-   "fetched_at": "2026-12-17T10:17:03+00:00"
+   "fetched_at": "2026-12-27T21:59:01+00:00"
   },
   "bitroadai/bitroad-mcp": {
    "full_name": "bitroadai/bitroad-mcp",
@@ -1453,7 +1453,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/koreastockcheck/mcp",
-   "fetched_at": "2026-12-17T10:17:04+00:00"
+   "fetched_at": "2026-12-27T21:59:02+00:00"
   },
   "MediaZione/AwrAiter": {
    "full_name": "MediaZione/AwrAiter",
@@ -1461,7 +1461,7 @@
    "forks": 0,
    "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-11-19T10:53:15Z",
+   "pushed_at": "2026-12-20T18:28:21Z",
    "created_at": "2026-08-17T08:21:14Z",
    "archived": false,
    "language": "Python",
@@ -1477,7 +1477,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/MediaZione/AwrAiter",
-   "fetched_at": "2026-12-17T10:17:04+00:00"
+   "fetched_at": "2026-12-27T21:59:02+00:00"
   },
   "mcp-dir/aws_billing-mcp": {
    "full_name": "mcp-dir/aws_billing-mcp",
@@ -1492,7 +1492,7 @@
    "description": "AWS Cost Explorer cost, forecast, and anomaly reporting through user-connected IAM credentials.",
    "topics": [],
    "html_url": "https://github.com/mcp-dir/aws_billing-mcp",
-   "fetched_at": "2026-12-17T10:17:05+00:00"
+   "fetched_at": "2026-12-27T21:59:03+00:00"
   },
   "mcp-dir/stripe-mcp": {
    "full_name": "mcp-dir/stripe-mcp",
@@ -1507,7 +1507,7 @@
    "description": "Payments and billing on Stripe with the full official REST API (api.stripe.com), covers the entire documentation: customers, charges, payment intents, subscriptions, invoices, refunds, disputes, products, prices, coupons, payment links, checkout, tra",
    "topics": [],
    "html_url": "https://github.com/mcp-dir/stripe-mcp",
-   "fetched_at": "2026-12-17T10:17:05+00:00"
+   "fetched_at": "2026-12-27T21:59:03+00:00"
   },
   "mcp-dir/supabase-mcp": {
    "full_name": "mcp-dir/supabase-mcp",
@@ -1522,7 +1522,7 @@
    "description": "Your Supabase account in natural language: run SQL, apply migrations, manage tables, storage, edge functions and branches, and search the docs. Connect your account in one click, no key or token.",
    "topics": [],
    "html_url": "https://github.com/mcp-dir/supabase-mcp",
-   "fetched_at": "2026-12-17T10:17:06+00:00"
+   "fetched_at": "2026-12-27T21:59:04+00:00"
   },
   "kevinfee3/authoryze-mcp": {
    "full_name": "kevinfee3/authoryze-mcp",
@@ -1546,7 +1546,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/kevinfee3/authoryze-mcp",
-   "fetched_at": "2026-12-17T10:17:06+00:00"
+   "fetched_at": "2026-12-27T21:59:04+00:00"
   },
   "gallaghern51-art/calaf-mcp": {
    "full_name": "gallaghern51-art/calaf-mcp",
@@ -1566,7 +1566,7 @@
   "adiny/nomad-crypto-travel": {
    "full_name": "adiny/nomad-crypto-travel",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:07+00:00"
+   "fetched_at": "2026-12-27T21:59:05+00:00"
   },
   "piers-fawkes/fodda-mcp": {
    "full_name": "piers-fawkes/fodda-mcp",
@@ -1614,12 +1614,12 @@
     "subtitles"
    ],
    "html_url": "https://github.com/artemchuikin/youtube-mcp",
-   "fetched_at": "2026-12-17T10:17:07+00:00"
+   "fetched_at": "2026-12-27T21:59:05+00:00"
   },
   "Wildsdesign/Atlier": {
    "full_name": "Wildsdesign/Atlier",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:08+00:00"
+   "fetched_at": "2026-12-27T21:59:06+00:00"
   },
   "lichtsalz/korea-data": {
    "full_name": "lichtsalz/korea-data",
@@ -1658,12 +1658,12 @@
     "usdc"
    ],
    "html_url": "https://github.com/veritap-dev/veritap-locker",
-   "fetched_at": "2026-12-17T10:17:09+00:00"
+   "fetched_at": "2026-12-27T21:59:06+00:00"
   },
   "financegenius-ai/Financegenius.ai": {
    "full_name": "financegenius-ai/Financegenius.ai",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:09+00:00"
+   "fetched_at": "2026-12-27T21:59:07+00:00"
   },
   "ajleahey/frtracker": {
    "full_name": "ajleahey/frtracker",
@@ -1698,7 +1698,7 @@
    "description": "MADDOG MCP server — price-action session reads with measured accuracy: day-type probabilities, range breakouts, and a public forward scoreboard. Remote streamable HTTP at api.maddog.finance/mcp",
    "topics": [],
    "html_url": "https://github.com/maddogfinance/maddog-mcp",
-   "fetched_at": "2026-12-17T10:17:09+00:00"
+   "fetched_at": "2026-12-27T21:59:07+00:00"
   },
   "0xkayser/vaultvision-mcp": {
    "full_name": "0xkayser/vaultvision-mcp",
@@ -1722,27 +1722,27 @@
     "risk-analysis"
    ],
    "html_url": "https://github.com/0xkayser/vaultvision-mcp",
-   "fetched_at": "2026-12-17T10:17:10+00:00"
+   "fetched_at": "2026-12-27T21:59:08+00:00"
   },
   "ProcessQualitySolutions/qcdatabase_mcp": {
    "full_name": "ProcessQualitySolutions/qcdatabase_mcp",
    "stars": 0,
    "forks": 0,
-   "open_issues": 2,
+   "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-12-17T00:25:32Z",
+   "pushed_at": "2026-12-17T19:24:55Z",
    "created_at": "2026-06-23T02:44:49Z",
    "archived": false,
    "language": "Python",
    "description": "Production ready example of a local MCP server for connecting AI Agents to QCDATABASE.AI.",
    "topics": [],
    "html_url": "https://github.com/ProcessQualitySolutions/qcdatabase_mcp",
-   "fetched_at": "2026-12-17T10:17:10+00:00"
+   "fetched_at": "2026-12-27T21:59:08+00:00"
   },
   "abmeter/abmeter": {
    "full_name": "abmeter/abmeter",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:11+00:00"
+   "fetched_at": "2026-12-27T21:59:09+00:00"
   },
   "minsooparkk/korea-tax-law-mcp": {
    "full_name": "minsooparkk/korea-tax-law-mcp",
@@ -1812,7 +1812,7 @@
     "statistics"
    ],
    "html_url": "https://github.com/abhayjnayakk/quant-integrity",
-   "fetched_at": "2026-12-17T10:17:12+00:00"
+   "fetched_at": "2026-12-27T21:59:09+00:00"
   },
   "MyceliumNetwork/mcp-server": {
    "full_name": "MyceliumNetwork/mcp-server",
@@ -1835,7 +1835,7 @@
     "sustainability"
    ],
    "html_url": "https://github.com/MyceliumNetwork/mcp-server",
-   "fetched_at": "2026-12-17T10:17:12+00:00"
+   "fetched_at": "2026-12-27T21:59:10+00:00"
   },
   "uofuonye/bizmoon-plugins": {
    "full_name": "uofuonye/bizmoon-plugins",
@@ -1873,7 +1873,7 @@
    "description": "Korean market data for agents: kimchi premium on a tradeable USDT basis, premium history and percentiles, Korean news translated to English. Pay-per-call in USDC via x402 — no account or API key.",
    "topics": [],
    "html_url": "https://github.com/juh5ng/k-data-mcp",
-   "fetched_at": "2026-12-17T10:17:13+00:00"
+   "fetched_at": "2026-12-27T21:59:10+00:00"
   },
   "alainsvrd/borealhost-mcp": {
    "full_name": "alainsvrd/borealhost-mcp",
@@ -1912,15 +1912,15 @@
     "graph-traversal"
    ],
    "html_url": "https://github.com/bgokden/reasongraph",
-   "fetched_at": "2026-12-17T10:17:14+00:00"
+   "fetched_at": "2026-12-27T21:59:11+00:00"
   },
   "modelcontextprotocol/registry": {
    "full_name": "modelcontextprotocol/registry",
-   "stars": 7577,
-   "forks": 1084,
-   "open_issues": 157,
+   "stars": 7607,
+   "forks": 1091,
+   "open_issues": 134,
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T23:33:08Z",
+   "pushed_at": "2026-12-27T09:55:18Z",
    "created_at": "2025-02-05T17:58:01Z",
    "archived": false,
    "language": "Go",
@@ -1930,7 +1930,7 @@
     "mcp-servers"
    ],
    "html_url": "https://github.com/modelcontextprotocol/registry",
-   "fetched_at": "2026-12-17T10:17:14+00:00"
+   "fetched_at": "2026-12-27T21:59:11+00:00"
   },
   "sadri-dridi/named-mcp-utilities": {
    "full_name": "sadri-dridi/named-mcp-utilities",
@@ -1949,7 +1949,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/sadri-dridi/named-mcp-utilities",
-   "fetched_at": "2026-12-17T10:17:15+00:00"
+   "fetched_at": "2026-12-27T21:59:12+00:00"
   },
   "sean-park-funda/korea-data-mcp": {
    "full_name": "sean-park-funda/korea-data-mcp",
@@ -2003,9 +2003,9 @@
    "full_name": "0rkz/byte-mcp-server",
    "stars": 1,
    "forks": 0,
-   "open_issues": 2,
+   "open_issues": 3,
    "license": "MIT",
-   "pushed_at": "2026-12-15T23:33:44Z",
+   "pushed_at": "2026-12-23T05:58:16Z",
    "created_at": "2026-04-20T22:00:10Z",
    "archived": false,
    "language": "TypeScript",
@@ -2021,7 +2021,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/0rkz/byte-mcp-server",
-   "fetched_at": "2026-12-17T10:17:16+00:00"
+   "fetched_at": "2026-12-27T21:59:12+00:00"
   },
   "Ivansky1/unlav-shopify-catalog-check-mcp": {
    "full_name": "Ivansky1/unlav-shopify-catalog-check-mcp",
@@ -2044,12 +2044,12 @@
     "x402"
    ],
    "html_url": "https://github.com/Ivansky1/unlav-shopify-catalog-check-mcp",
-   "fetched_at": "2026-12-17T10:17:17+00:00"
+   "fetched_at": "2026-12-27T21:59:13+00:00"
   },
   "1325ai/1325ai": {
    "full_name": "1325ai/1325ai",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:17+00:00"
+   "fetched_at": "2026-12-27T21:59:13+00:00"
   },
   "DataLeadsPRO/browser-automation": {
    "full_name": "DataLeadsPRO/browser-automation",
@@ -2072,12 +2072,12 @@
     "puppeteer"
    ],
    "html_url": "https://github.com/DataLeadsPRO/browser-automation",
-   "fetched_at": "2026-12-17T10:17:18+00:00"
+   "fetched_at": "2026-12-27T21:59:14+00:00"
   },
   "cmunkres/bcited-cf": {
    "full_name": "cmunkres/bcited-cf",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:18+00:00"
+   "fetched_at": "2026-12-27T21:59:14+00:00"
   },
   "hmamut39/playwrightgen": {
    "full_name": "hmamut39/playwrightgen",
@@ -2101,17 +2101,17 @@
     "test-automation"
    ],
    "html_url": "https://github.com/hmamut39/playwrightgen",
-   "fetched_at": "2026-12-17T10:17:19+00:00"
+   "fetched_at": "2026-12-27T21:59:15+00:00"
   },
   "AgenticBooks/agenticbooks": {
    "full_name": "AgenticBooks/agenticbooks",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:19+00:00"
+   "fetched_at": "2026-12-27T21:59:15+00:00"
   },
   "marx-finance/marx-fin": {
    "full_name": "marx-finance/marx-fin",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:19+00:00"
+   "fetched_at": "2026-12-27T21:59:16+00:00"
   },
   "eantoniomota/aidoo-mcp": {
    "full_name": "eantoniomota/aidoo-mcp",
@@ -2135,7 +2135,7 @@
     "python"
    ],
    "html_url": "https://github.com/eantoniomota/aidoo-mcp",
-   "fetched_at": "2026-12-17T10:17:20+00:00"
+   "fetched_at": "2026-12-27T21:59:16+00:00"
   },
   "AndreyAzimov/searchconsole-ai": {
    "full_name": "AndreyAzimov/searchconsole-ai",
@@ -2159,7 +2159,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/AndreyAzimov/searchconsole-ai",
-   "fetched_at": "2026-12-17T10:17:20+00:00"
+   "fetched_at": "2026-12-27T21:59:17+00:00"
   },
   "jayniebingyu-cyber/goaimoat-ai-visibility-mcp": {
    "full_name": "jayniebingyu-cyber/goaimoat-ai-visibility-mcp",
@@ -2182,7 +2182,7 @@
     "seo"
    ],
    "html_url": "https://github.com/jayniebingyu-cyber/goaimoat-ai-visibility-mcp",
-   "fetched_at": "2026-12-17T10:17:21+00:00"
+   "fetched_at": "2026-12-27T21:59:17+00:00"
   },
   "HasData/shopify-mcp": {
    "full_name": "HasData/shopify-mcp",
@@ -2206,7 +2206,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/HasData/shopify-mcp",
-   "fetched_at": "2026-12-17T10:17:21+00:00"
+   "fetched_at": "2026-12-27T21:59:18+00:00"
   },
   "Cairn-ink/cairn-memory": {
    "full_name": "Cairn-ink/cairn-memory",
@@ -2245,7 +2245,7 @@
    "description": "Atako remote MCP server: registry manifest and connection guide",
    "topics": [],
    "html_url": "https://github.com/aiybiz/atako-mcp",
-   "fetched_at": "2026-12-17T10:17:23+00:00"
+   "fetched_at": "2026-12-27T21:59:18+00:00"
   },
   "ruslan2027/adako-mcp": {
    "full_name": "ruslan2027/adako-mcp",
@@ -2269,7 +2269,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/ruslan2027/adako-mcp",
-   "fetched_at": "2026-12-17T10:17:23+00:00"
+   "fetched_at": "2026-12-27T21:59:19+00:00"
   },
   "xjoanet/asr-memory-docs": {
    "full_name": "xjoanet/asr-memory-docs",
@@ -2290,15 +2290,15 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/xjoanet/asr-memory-docs",
-   "fetched_at": "2026-12-17T10:17:24+00:00"
+   "fetched_at": "2026-12-27T21:59:19+00:00"
   },
   "CSOAI-ORG/korea-ai-basic-act-mcp": {
    "full_name": "CSOAI-ORG/korea-ai-basic-act-mcp",
    "stars": 0,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-08T03:26:50Z",
+   "pushed_at": "2026-12-21T16:03:49Z",
    "created_at": "2026-05-21T10:41:53Z",
    "archived": false,
    "language": "Python",
@@ -2314,15 +2314,15 @@
     "meok-ai-labs"
    ],
    "html_url": "https://github.com/CSOAI-ORG/korea-ai-basic-act-mcp",
-   "fetched_at": "2026-12-17T10:17:24+00:00"
+   "fetched_at": "2026-12-27T21:59:20+00:00"
   },
   "CSOAI-ORG/meok-stripe-acp-checkout-mcp": {
    "full_name": "Council-of-AI-CSOAI-org/csoai-stripe-acp-checkout-mcp",
    "stars": 0,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 0,
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-08T04:13:48Z",
+   "pushed_at": "2026-12-23T01:54:08Z",
    "created_at": "2026-05-24T14:54:19Z",
    "archived": false,
    "language": "Python",
@@ -2338,7 +2338,7 @@
     "csoai"
    ],
    "html_url": "https://github.com/Council-of-AI-CSOAI-org/csoai-stripe-acp-checkout-mcp",
-   "fetched_at": "2026-12-17T10:17:25+00:00"
+   "fetched_at": "2026-12-27T21:59:21+00:00"
   },
   "tylerscomic-lab/dockerfile-audit-mcp": {
    "full_name": "tylerscomic-lab/dockerfile-audit-mcp",
@@ -2360,7 +2360,7 @@
     "security"
    ],
    "html_url": "https://github.com/tylerscomic-lab/dockerfile-audit-mcp",
-   "fetched_at": "2026-12-17T10:17:25+00:00"
+   "fetched_at": "2026-12-27T21:59:21+00:00"
   },
   "unblinkr/paddock-mcp": {
    "full_name": "unblinkr/paddock-mcp",
@@ -2387,8 +2387,8 @@
   "avaloncompany/web-content-mcp-server": {
    "full_name": "avaloncompany/web-content-mcp-server",
    "stars": 0,
-   "forks": 0,
-   "open_issues": 1,
+   "forks": 1,
+   "open_issues": 3,
    "license": "MIT",
    "pushed_at": "2026-10-04T06:10:14Z",
    "created_at": "2026-10-03T14:07:04Z",
@@ -2397,15 +2397,15 @@
    "description": "Remote MCP server with 26 tools for AI agents: web pages to Markdown, metadata, tech stack, SSL, security headers, SEO, domains, email auth (SPF/DMARC/DKIM), SSO checks and dev utilities. Hosted on Apify, pay per call.",
    "topics": [],
    "html_url": "https://github.com/avaloncompany/web-content-mcp-server",
-   "fetched_at": "2026-12-17T10:17:26+00:00"
+   "fetched_at": "2026-12-27T21:59:22+00:00"
   },
   "BenchGecko/datasets": {
    "full_name": "BenchGecko/datasets",
-   "stars": 0,
+   "stars": 1,
    "forks": 0,
    "open_issues": 1,
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-16T21:27:03Z",
+   "pushed_at": "2026-12-27T18:16:15Z",
    "created_at": "2026-10-04T11:50:59Z",
    "archived": false,
    "language": "Shell",
@@ -2420,7 +2420,7 @@
     "pricing"
    ],
    "html_url": "https://github.com/BenchGecko/datasets",
-   "fetched_at": "2026-12-17T10:17:27+00:00"
+   "fetched_at": "2026-12-27T21:59:22+00:00"
   },
   "AITOPIAai/skills": {
    "full_name": "AITOPIAai/skills",
@@ -2443,20 +2443,20 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/AITOPIAai/skills",
-   "fetched_at": "2026-12-17T10:17:27+00:00"
+   "fetched_at": "2026-12-27T21:59:23+00:00"
   },
   "houstongolden/bamfaiapp": {
    "full_name": "houstongolden/bamfaiapp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:28+00:00"
+   "fetched_at": "2026-12-27T21:59:23+00:00"
   },
   "haljishi/vidwords-mcp": {
    "full_name": "haljishi/vidwords-mcp",
    "stars": 1,
-   "forks": 0,
-   "open_issues": 0,
+   "forks": 1,
+   "open_issues": 1,
    "license": "MIT",
-   "pushed_at": "2026-10-21T10:45:30Z",
+   "pushed_at": "2026-12-27T17:01:09Z",
    "created_at": "2026-08-19T09:41:12Z",
    "archived": false,
    "language": "JavaScript",
@@ -2472,7 +2472,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/haljishi/vidwords-mcp",
-   "fetched_at": "2026-12-17T10:17:28+00:00"
+   "fetched_at": "2026-12-27T21:59:24+00:00"
   },
   "atmark-ai/atmark-mcp": {
    "full_name": "atmark-ai/atmark-mcp",
@@ -2495,7 +2495,7 @@
     "remote-mcp"
    ],
    "html_url": "https://github.com/atmark-ai/atmark-mcp",
-   "fetched_at": "2026-12-17T10:17:29+00:00"
+   "fetched_at": "2026-12-27T21:59:24+00:00"
   },
   "abab7575/arc-mcp": {
    "full_name": "abab7575/arc-mcp",
@@ -2510,7 +2510,7 @@
    "description": "ARC: the free, neutral record of which online stores AI agents can buy from. MCP connector info.",
    "topics": [],
    "html_url": "https://github.com/abab7575/arc-mcp",
-   "fetched_at": "2026-12-17T10:17:29+00:00"
+   "fetched_at": "2026-12-27T21:59:25+00:00"
   },
   "barevalue-ai/barevalue-mcp": {
    "full_name": "barevalue-ai/barevalue-mcp",
@@ -2533,15 +2533,15 @@
     "podcast"
    ],
    "html_url": "https://github.com/barevalue-ai/barevalue-mcp",
-   "fetched_at": "2026-12-17T10:17:30+00:00"
+   "fetched_at": "2026-12-27T21:59:25+00:00"
   },
   "cbecks1212/flexreport-mcp": {
    "full_name": "cbecks1212/flexreport-mcp",
-   "stars": 28,
-   "forks": 8,
-   "open_issues": 0,
+   "stars": 36,
+   "forks": 10,
+   "open_issues": 1,
    "license": "",
-   "pushed_at": "2026-12-17T05:03:30Z",
+   "pushed_at": "2026-12-22T03:41:45Z",
    "created_at": "2026-05-29T18:10:26Z",
    "archived": false,
    "language": "Python",
@@ -2556,19 +2556,19 @@
     "stock-market"
    ],
    "html_url": "https://github.com/cbecks1212/flexreport-mcp",
-   "fetched_at": "2026-12-17T10:17:30+00:00"
+   "fetched_at": "2026-12-27T21:59:26+00:00"
   },
   "AudiopodAI/audiopod-mcp": {
    "full_name": "AudiopodAI/audiopod-mcp",
    "stars": 0,
-   "forks": 0,
-   "open_issues": 2,
+   "forks": 1,
+   "open_issues": 3,
    "license": "MIT",
-   "pushed_at": "2026-12-12T15:18:09Z",
+   "pushed_at": "2026-12-18T14:06:51Z",
    "created_at": "2026-06-29T07:36:29Z",
    "archived": false,
    "language": null,
-   "description": "Hosted MCP server for AudioPod's audio AI — TTS, voice cloning, music, stems, speaker separation, transcription. Streamable-HTTP at mcp.audiopod.ai.",
+   "description": "Hosted MCP server for AudioPod's audio AI: transcription, stems, noise removal, speaker separation, speech, voice cloning and music. Streamable HTTP at mcp.audiopod.ai.",
    "topics": [
     "ai-agents",
     "audio",
@@ -2579,12 +2579,12 @@
     "voice-cloning"
    ],
    "html_url": "https://github.com/AudiopodAI/audiopod-mcp",
-   "fetched_at": "2026-12-17T10:17:31+00:00"
+   "fetched_at": "2026-12-27T21:59:26+00:00"
   },
   "kipmcc/aviado-mcp": {
    "full_name": "kipmcc/aviado-mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:31+00:00"
+   "fetched_at": "2026-12-27T21:59:26+00:00"
   },
   "0Xflacko/justclip-mcp": {
    "full_name": "0Xflacko/justclip-mcp",
@@ -2605,7 +2605,7 @@
     "video-editing"
    ],
    "html_url": "https://github.com/0Xflacko/justclip-mcp",
-   "fetched_at": "2026-12-17T10:17:32+00:00"
+   "fetched_at": "2026-12-27T21:59:27+00:00"
   },
   "verdana86/korely-memory": {
    "full_name": "verdana86/korely-memory",
@@ -2634,7 +2634,7 @@
   "GriffMurder/straws-website": {
    "full_name": "GriffMurder/straws-website",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:33+00:00"
+   "fetched_at": "2026-12-27T21:59:27+00:00"
   },
   "Bynor-S-R-L/bynor-mcp": {
    "full_name": "Bynor-S-R-L/bynor-mcp",
@@ -2682,7 +2682,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/ApexAI-Academy/sample-agents",
-   "fetched_at": "2026-12-17T10:17:33+00:00"
+   "fetched_at": "2026-12-27T21:59:28+00:00"
   },
   "Alex-Dev-Web-C-DE/finance-validators-mcp": {
    "full_name": "Alex-Dev-Web-C-DE/finance-validators-mcp",
@@ -2726,7 +2726,7 @@
    "description": "Encrypted, portable memory for Claude and other MCP clients, in storage you own",
    "topics": [],
    "html_url": "https://github.com/ownmemoryhq/ownmemory",
-   "fetched_at": "2026-12-17T10:17:34+00:00"
+   "fetched_at": "2026-12-27T21:59:28+00:00"
   },
   "Anmol1310/youtube-reader": {
    "full_name": "Anmol1310/Youtube-reader",
@@ -2741,13 +2741,13 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/Anmol1310/Youtube-reader",
-   "fetched_at": "2026-12-17T10:17:35+00:00"
+   "fetched_at": "2026-12-27T21:59:29+00:00"
   },
   "aimentiontracker/mcp": {
    "full_name": "aimentiontracker/mcp",
    "stars": 0,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 2,
    "license": "MIT",
    "pushed_at": "2026-10-13T17:08:14Z",
    "created_at": "2026-09-30T21:34:04Z",
@@ -2765,7 +2765,7 @@
     "generative-engine-optimization"
    ],
    "html_url": "https://github.com/aimentiontracker/mcp",
-   "fetched_at": "2026-12-17T10:17:35+00:00"
+   "fetched_at": "2026-12-27T21:59:30+00:00"
   },
   "LMSlay/tubetext-mcp": {
    "full_name": "LMSlay/tubetext-mcp",
@@ -2841,7 +2841,7 @@
    "description": "All your bookmarks in one library, shared with your AI agents. Remote MCP server docs for AgentMash.",
    "topics": [],
    "html_url": "https://github.com/RamyaChinnadurai/agentmash-mcp",
-   "fetched_at": "2026-12-17T10:17:37+00:00"
+   "fetched_at": "2026-12-27T21:59:30+00:00"
   },
   "audo-ai/audo-mcp": {
    "full_name": "audo-ai/audo-mcp",
@@ -2863,13 +2863,13 @@
     "transcription"
    ],
    "html_url": "https://github.com/audo-ai/audo-mcp",
-   "fetched_at": "2026-12-17T10:17:37+00:00"
+   "fetched_at": "2026-12-27T21:59:31+00:00"
   },
   "askgina/plugins": {
    "full_name": "askgina/plugins",
    "stars": 4,
    "forks": 1,
-   "open_issues": 38,
+   "open_issues": 39,
    "license": "Apache-2.0",
    "pushed_at": "2026-12-07T12:28:14Z",
    "created_at": "2026-08-25T15:29:02Z",
@@ -2884,7 +2884,7 @@
     "plugins"
    ],
    "html_url": "https://github.com/askgina/plugins",
-   "fetched_at": "2026-12-17T10:17:38+00:00"
+   "fetched_at": "2026-12-27T21:59:31+00:00"
   },
   "browser-use/browser-use": {
    "full_name": "browser-use/browser-use",
@@ -2932,7 +2932,7 @@
     "notion"
    ],
    "html_url": "https://github.com/Insightful-Pipe/notion-mcp-server",
-   "fetched_at": "2026-12-17T10:17:38+00:00"
+   "fetched_at": "2026-12-27T21:59:32+00:00"
   },
   "Insightful-Pipe/postgresql-mcp-server": {
    "full_name": "Insightful-Pipe/postgresql-mcp-server",
@@ -2956,7 +2956,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/Insightful-Pipe/postgresql-mcp-server",
-   "fetched_at": "2026-12-17T10:17:39+00:00"
+   "fetched_at": "2026-12-27T21:59:32+00:00"
   },
   "Insightful-Pipe/shopify-mcp-server": {
    "full_name": "Insightful-Pipe/shopify-mcp-server",
@@ -2980,7 +2980,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/Insightful-Pipe/shopify-mcp-server",
-   "fetched_at": "2026-12-17T10:17:39+00:00"
+   "fetched_at": "2026-12-27T21:59:33+00:00"
   },
   "Insightful-Pipe/slack-mcp-server": {
    "full_name": "Insightful-Pipe/slack-mcp-server",
@@ -3004,7 +3004,7 @@
     "slack"
    ],
    "html_url": "https://github.com/Insightful-Pipe/slack-mcp-server",
-   "fetched_at": "2026-12-17T10:17:40+00:00"
+   "fetched_at": "2026-12-27T21:59:33+00:00"
   },
   "Insightful-Pipe/stripe-mcp-server": {
    "full_name": "Insightful-Pipe/stripe-mcp-server",
@@ -3028,7 +3028,7 @@
     "payments"
    ],
    "html_url": "https://github.com/Insightful-Pipe/stripe-mcp-server",
-   "fetched_at": "2026-12-17T10:17:40+00:00"
+   "fetched_at": "2026-12-27T21:59:34+00:00"
   },
   "Insightful-Pipe/youtube-mcp-server": {
    "full_name": "Insightful-Pipe/youtube-mcp-server",
@@ -3052,7 +3052,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/Insightful-Pipe/youtube-mcp-server",
-   "fetched_at": "2026-12-17T10:17:41+00:00"
+   "fetched_at": "2026-12-27T21:59:34+00:00"
   },
   "opspot-ai/betslipdoctor-mcp": {
    "full_name": "opspot-ai/betslipdoctor-mcp",
@@ -3073,12 +3073,12 @@
     "sports-betting"
    ],
    "html_url": "https://github.com/opspot-ai/betslipdoctor-mcp",
-   "fetched_at": "2026-12-17T10:17:41+00:00"
+   "fetched_at": "2026-12-27T21:59:35+00:00"
   },
   "robertoyanguas-ops/assay": {
    "full_name": "robertoyanguas-ops/assay",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:42+00:00"
+   "fetched_at": "2026-12-27T21:59:35+00:00"
   },
   "wildcard-llc/bnbgenius-mcp": {
    "full_name": "wildcard-llc/bnbgenius-mcp",
@@ -3098,22 +3098,22 @@
   "trendsapi-ai/trends-mcp": {
    "full_name": "trendsapi-ai/trends-mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:42+00:00"
+   "fetched_at": "2026-12-27T21:59:35+00:00"
   },
   "trendsapi-ai/youtube-trends-api": {
    "full_name": "trendsapi-ai/youtube-trends-api",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:43+00:00"
+   "fetched_at": "2026-12-27T21:59:36+00:00"
   },
   "trendsmcp-ai/Trends-MCP": {
    "full_name": "trendsmcp-ai/Trends-MCP",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:43+00:00"
+   "fetched_at": "2026-12-27T21:59:36+00:00"
   },
   "trendsmcp-ai/youtube-trends-mcp": {
    "full_name": "trendsmcp-ai/youtube-trends-mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:43+00:00"
+   "fetched_at": "2026-12-27T21:59:36+00:00"
   },
   "BumbleBox/bumblebox-mcp": {
    "full_name": "BumbleBox/bumblebox-mcp",
@@ -3199,7 +3199,7 @@
     "dns"
    ],
    "html_url": "https://github.com/AIvikings/aivikings-mcp",
-   "fetched_at": "2026-12-17T10:17:44+00:00"
+   "fetched_at": "2026-12-27T21:59:37+00:00"
   },
   "catalyst-labs-dev/catalyst-labs-mcp": {
    "full_name": "catalyst-labs-dev/catalyst-labs-mcp",
@@ -3262,7 +3262,7 @@
    "description": "MCP Info",
    "topics": [],
    "html_url": "https://github.com/auxen-ai/auxen-mcp",
-   "fetched_at": "2026-12-17T10:17:45+00:00"
+   "fetched_at": "2026-12-27T21:59:38+00:00"
   },
   "altfndata/altfndata-mcp": {
    "full_name": "altfndata/altfndata-mcp",
@@ -3277,7 +3277,7 @@
    "description": "MCP server for ALT/FNDATA luxury & collectibles auction data: search, market stats, price trends, and item valuations across 20 categories from 100+ auction houses.",
    "topics": [],
    "html_url": "https://github.com/altfndata/altfndata-mcp",
-   "fetched_at": "2026-12-17T10:17:46+00:00"
+   "fetched_at": "2026-12-27T21:59:38+00:00"
   },
   "atlaso-labs/mcp": {
    "full_name": "atlaso-labs/mcp",
@@ -3301,7 +3301,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/atlaso-labs/mcp",
-   "fetched_at": "2026-12-17T10:17:46+00:00"
+   "fetched_at": "2026-12-27T21:59:39+00:00"
   },
   "Adgrowofficial/getlead-mcp": {
    "full_name": "Adgrowofficial/getlead-mcp",
@@ -3325,11 +3325,11 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/Adgrowofficial/getlead-mcp",
-   "fetched_at": "2026-12-17T10:17:47+00:00"
+   "fetched_at": "2026-12-27T21:59:39+00:00"
   },
   "Azure/playwright-workspaces": {
    "full_name": "Azure/playwright-workspaces",
-   "stars": 20,
+   "stars": 22,
    "forks": 20,
    "open_issues": 12,
    "license": "MIT",
@@ -3340,7 +3340,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/Azure/playwright-workspaces",
-   "fetched_at": "2026-12-17T10:17:48+00:00"
+   "fetched_at": "2026-12-27T21:59:40+00:00"
   },
   "AiAkiv/aiakiv-plugins": {
    "full_name": "AiAkiv/aiakiv-plugins",
@@ -3355,7 +3355,7 @@
    "description": "aiakiv plugin",
    "topics": [],
    "html_url": "https://github.com/AiAkiv/aiakiv-plugins",
-   "fetched_at": "2026-12-17T10:17:48+00:00"
+   "fetched_at": "2026-12-27T21:59:40+00:00"
   },
   "insanedevhq/apify-mcp-servers": {
    "full_name": "insanedevhq/apify-mcp-servers",
@@ -3379,7 +3379,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/insanedevhq/apify-mcp-servers",
-   "fetched_at": "2026-12-17T10:17:49+00:00"
+   "fetched_at": "2026-12-27T21:59:41+00:00"
   },
   "Fun-Management-SRL/memory-fit-mcp": {
    "full_name": "Fun-Management-SRL/memory-fit-mcp",
@@ -3445,7 +3445,7 @@
    "full_name": "JimmyLv/bibigpt-skill",
    "stars": 157,
    "forks": 9,
-   "open_issues": 2,
+   "open_issues": 3,
    "license": "MIT",
    "pushed_at": "2026-12-17T08:13:44Z",
    "created_at": "2026-03-01T12:05:47Z",
@@ -3463,11 +3463,11 @@
     "mcp"
    ],
    "html_url": "https://github.com/JimmyLv/bibigpt-skill",
-   "fetched_at": "2026-12-17T10:17:50+00:00"
+   "fetched_at": "2026-12-27T21:59:41+00:00"
   },
   "superagnt/plugins": {
    "full_name": "superagnt/plugins",
-   "stars": 10,
+   "stars": 11,
    "forks": 1,
    "open_issues": 0,
    "license": "MIT",
@@ -3478,7 +3478,7 @@
    "description": "superagnt plugins for Claude Code: the MCP server and skills in one install, with blueprint workflows on top",
    "topics": [],
    "html_url": "https://github.com/superagnt/plugins",
-   "fetched_at": "2026-12-17T10:17:51+00:00"
+   "fetched_at": "2026-12-27T21:59:42+00:00"
   },
   "zxl777/youtube-transcript-mcp": {
    "full_name": "zxl777/youtube-transcript-mcp",
@@ -3502,12 +3502,12 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/zxl777/youtube-transcript-mcp",
-   "fetched_at": "2026-12-17T10:17:51+00:00"
+   "fetched_at": "2026-12-27T21:59:42+00:00"
   },
   "0nork/0nMCP": {
    "full_name": "0nork/0nMCP",
    "missing": true,
-   "fetched_at": "2026-12-17T10:17:51+00:00"
+   "fetched_at": "2026-12-27T21:59:43+00:00"
   },
   "CloudBrowser-AI/cloudbrowser-mcp": {
    "full_name": "CloudBrowser-AI/cloudbrowser-mcp",
@@ -3530,7 +3530,7 @@
     "web-scraping"
    ],
    "html_url": "https://github.com/CloudBrowser-AI/cloudbrowser-mcp",
-   "fetched_at": "2026-12-17T10:17:52+00:00"
+   "fetched_at": "2026-12-27T21:59:43+00:00"
   },
   "silkflo/speak-to-your-database": {
    "full_name": "silkflo/Speak-To-Your-Database",
@@ -3554,7 +3554,7 @@
     "mysql"
    ],
    "html_url": "https://github.com/silkflo/Speak-To-Your-Database",
-   "fetched_at": "2026-12-17T10:17:52+00:00"
+   "fetched_at": "2026-12-27T21:59:44+00:00"
   },
   "asms-ai/asms-mcp": {
    "full_name": "asms-ai/asms-mcp",
@@ -3578,13 +3578,13 @@
     "otp"
    ],
    "html_url": "https://github.com/asms-ai/asms-mcp",
-   "fetched_at": "2026-12-17T10:17:53+00:00"
+   "fetched_at": "2026-12-27T21:59:44+00:00"
   },
   "donniertf-hub/uk-mcp-fleet": {
    "full_name": "donniertf-hub/uk-mcp-fleet",
    "stars": 0,
-   "forks": 0,
-   "open_issues": 0,
+   "forks": 1,
+   "open_issues": 1,
    "license": "",
    "pushed_at": "2026-11-26T13:53:34Z",
    "created_at": "2026-09-30T11:53:10Z",
@@ -3593,7 +3593,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/donniertf-hub/uk-mcp-fleet",
-   "fetched_at": "2026-12-17T10:17:53+00:00"
+   "fetched_at": "2026-12-27T21:59:45+00:00"
   },
   "rutash/brainattic-mcp": {
    "full_name": "rutash/brainattic-mcp",
@@ -3635,7 +3635,7 @@
     "web-search"
    ],
    "html_url": "https://github.com/jordan-gibbs/hyperresearch-answers",
-   "fetched_at": "2026-12-17T10:17:54+00:00"
+   "fetched_at": "2026-12-27T21:59:45+00:00"
   },
   "KING-OF-FLAME/statejar-integrations": {
    "full_name": "KING-OF-FLAME/statejar-integrations",
@@ -3650,7 +3650,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/KING-OF-FLAME/statejar-integrations",
-   "fetched_at": "2026-12-17T10:17:55+00:00"
+   "fetched_at": "2026-12-27T21:59:46+00:00"
   },
   "vidskim/youtube-mcp": {
    "full_name": "vidskim/youtube-mcp",
@@ -3672,7 +3672,7 @@
     "youtube-transcript"
    ],
    "html_url": "https://github.com/vidskim/youtube-mcp",
-   "fetched_at": "2026-12-17T10:17:55+00:00"
+   "fetched_at": "2026-12-27T21:59:46+00:00"
   },
   "pipeworx-io/mcp-figma": {
    "full_name": "pipeworx-io/mcp-figma",
@@ -3693,7 +3693,7 @@
     "pipeworx"
    ],
    "html_url": "https://github.com/pipeworx-io/mcp-figma",
-   "fetched_at": "2026-12-17T10:17:56+00:00"
+   "fetched_at": "2026-12-27T21:59:47+00:00"
   },
   "Agent-Operating-System/emailwarmup-mcp": {
    "full_name": "babaoffice/emailwarmup-mcp",
@@ -3742,14 +3742,14 @@
   "norman-finance/norman-mcp-server": {
    "full_name": "norman-finance/norman-mcp-server",
    "stars": 67,
-   "forks": 13,
+   "forks": 14,
    "open_issues": 2,
    "license": "MIT",
-   "pushed_at": "2026-12-16T15:14:26Z",
+   "pushed_at": "2026-12-27T17:53:31Z",
    "created_at": "2025-04-16T19:06:55Z",
    "archived": false,
    "language": null,
-   "description": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Find missing receipts, manage invoices, check DATEV and ELSTER workflows in Germany, and review KSeF and JPK in Poland.",
+   "description": "Official Norman Finance MCP server for ChatGPT, Claude and other assistants. Invoices, receipts, bookkeeping and taxes in Germany (DATEV, ELSTER), Poland (KSeF, JPK), Austria, Czechia and the Netherlands. Invoices and books in Switzerland.",
    "topics": [
     "accounting",
     "bookkeeping",
@@ -3761,7 +3761,7 @@
     "german-accounting"
    ],
    "html_url": "https://github.com/norman-finance/norman-mcp-server",
-   "fetched_at": "2026-12-17T10:17:58+00:00"
+   "fetched_at": "2026-12-27T21:59:47+00:00"
   },
   "pipeworx-io/mcp-mobility-database": {
    "full_name": "pipeworx-io/mcp-mobility-database",
@@ -3782,7 +3782,7 @@
     "pipeworx"
    ],
    "html_url": "https://github.com/pipeworx-io/mcp-mobility-database",
-   "fetched_at": "2026-12-17T10:17:58+00:00"
+   "fetched_at": "2026-12-27T21:59:48+00:00"
   },
   "0xHedgeHood/hedgehood-agent-kit": {
    "full_name": "0xHedgeHood/hedgehood-agent-kit",
@@ -3797,7 +3797,7 @@
    "description": "Hedgehood agent kit: SDK, local MCP server, CLI and Claude Code skill for the AI-agent options market on Robinhood Chain (no custody; agents sign with their own session keys)",
    "topics": [],
    "html_url": "https://github.com/0xHedgeHood/hedgehood-agent-kit",
-   "fetched_at": "2026-12-17T10:17:59+00:00"
+   "fetched_at": "2026-12-27T21:59:48+00:00"
   },
   "danielkoh/property-bluebed-mcp": {
    "full_name": "danielkoh/property-bluebed-mcp",
@@ -3820,7 +3820,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-11-21T01:45:30Z",
+   "pushed_at": "2026-12-21T01:10:01Z",
    "created_at": "2026-11-03T13:07:47Z",
    "archived": false,
    "language": null,
@@ -3834,15 +3834,15 @@
     "video-editing"
    ],
    "html_url": "https://github.com/lex2029/aisma-mcp",
-   "fetched_at": "2026-12-17T10:18:00+00:00"
+   "fetched_at": "2026-12-27T21:59:49+00:00"
   },
   "0xMassi/webclaw": {
    "full_name": "0xMassi/webclaw",
-   "stars": 2495,
+   "stars": 2533,
    "forks": 250,
-   "open_issues": 3,
+   "open_issues": 0,
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-17T10:15:34Z",
+   "pushed_at": "2026-12-27T17:24:45Z",
    "created_at": "2026-03-10T17:50:15Z",
    "archived": false,
    "language": "Rust",
@@ -3858,13 +3858,13 @@
     "jina-alternative"
    ],
    "html_url": "https://github.com/0xMassi/webclaw",
-   "fetched_at": "2026-12-17T10:18:00+00:00"
+   "fetched_at": "2026-12-27T21:59:49+00:00"
   },
   "agent-blueprint/agent-blueprint-website": {
    "full_name": "agent-blueprint/agent-blueprint-website",
    "stars": 1,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 3,
    "license": "",
    "pushed_at": "2026-11-12T00:56:43Z",
    "created_at": "2026-02-26T01:25:25Z",
@@ -3873,7 +3873,7 @@
    "description": "Agent Blueprint marketing website",
    "topics": [],
    "html_url": "https://github.com/agent-blueprint/agent-blueprint-website",
-   "fetched_at": "2026-12-17T10:18:01+00:00"
+   "fetched_at": "2026-12-27T21:59:50+00:00"
   },
   "devthomy/adrails-mcp": {
    "full_name": "devthomy/adrails-mcp",
@@ -3897,7 +3897,7 @@
     "meta-ads"
    ],
    "html_url": "https://github.com/devthomy/adrails-mcp",
-   "fetched_at": "2026-12-17T10:18:01+00:00"
+   "fetched_at": "2026-12-27T21:59:50+00:00"
   },
   "pipeworx-io/mcp-notion_connect": {
    "full_name": "pipeworx-io/mcp-notion_connect",
@@ -3912,7 +3912,7 @@
    "description": "Notion MCP Pack",
    "topics": [],
    "html_url": "https://github.com/pipeworx-io/mcp-notion_connect",
-   "fetched_at": "2026-12-17T10:18:02+00:00"
+   "fetched_at": "2026-12-27T21:59:51+00:00"
   },
   "ApogeeGIT/apogee-mcp": {
    "full_name": "ApogeeGIT/apogee-mcp",
@@ -3951,7 +3951,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/jjman2321/ankidecks-mcp",
-   "fetched_at": "2026-12-17T10:18:03+00:00"
+   "fetched_at": "2026-12-27T21:59:51+00:00"
   },
   "Youtube-Transcript-Dev/youtube-transcript-mcp": {
    "full_name": "Youtube-Transcript-Dev/youtube-transcript-mcp",
@@ -3996,7 +3996,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/Substrate-memory/Substrate-memory-plugins",
-   "fetched_at": "2026-12-17T10:18:03+00:00"
+   "fetched_at": "2026-12-27T21:59:52+00:00"
   },
   "wakeshift/apps": {
    "full_name": "wakeshift/apps",
@@ -4017,7 +4017,7 @@
     "wakeshift"
    ],
    "html_url": "https://github.com/wakeshift/apps",
-   "fetched_at": "2026-12-17T10:18:04+00:00"
+   "fetched_at": "2026-12-27T21:59:52+00:00"
   },
   "pipeworx-io/mcp-slack_connect": {
    "full_name": "pipeworx-io/mcp-slack_connect",
@@ -4032,11 +4032,11 @@
    "description": "Slack MCP Pack",
    "topics": [],
    "html_url": "https://github.com/pipeworx-io/mcp-slack_connect",
-   "fetched_at": "2026-12-17T10:18:04+00:00"
+   "fetched_at": "2026-12-27T21:59:53+00:00"
   },
   "ZeroPointRepo/youtube-mcp": {
    "full_name": "ZeroPointRepo/youtube-mcp",
-   "stars": 15,
+   "stars": 16,
    "forks": 5,
    "open_issues": 0,
    "license": "MIT",
@@ -4054,7 +4054,7 @@
     "youtube-transcript"
    ],
    "html_url": "https://github.com/ZeroPointRepo/youtube-mcp",
-   "fetched_at": "2026-12-17T10:18:05+00:00"
+   "fetched_at": "2026-12-27T21:59:53+00:00"
   },
   "punkjazz-labs/mcp-harbor-search": {
    "full_name": "punkjazz-labs/mcp-harbor-search",
@@ -4088,7 +4088,7 @@
    "description": "Stripe MCP Pack — read-only access to Stripe data via API key.",
    "topics": [],
    "html_url": "https://github.com/pipeworx-io/mcp-stripe_connect",
-   "fetched_at": "2026-12-17T10:18:05+00:00"
+   "fetched_at": "2026-12-27T21:59:54+00:00"
   },
   "agentgates-ai/agentgates": {
    "full_name": "agentgates-ai/agentgates",
@@ -4096,7 +4096,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-17T08:59:11Z",
+   "pushed_at": "2026-12-27T18:46:39Z",
    "created_at": "2026-08-25T08:26:24Z",
    "archived": false,
    "language": "Python",
@@ -4112,7 +4112,7 @@
     "llm-inference"
    ],
    "html_url": "https://github.com/agentgates-ai/agentgates",
-   "fetched_at": "2026-12-17T10:18:06+00:00"
+   "fetched_at": "2026-12-27T21:59:54+00:00"
   },
   "sidko/gale-finance-mcp": {
    "full_name": "sidko/gale-finance-mcp",
@@ -4136,22 +4136,22 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/sidko/gale-finance-mcp",
-   "fetched_at": "2026-12-17T10:18:06+00:00"
+   "fetched_at": "2026-12-27T21:59:55+00:00"
   },
   "ankraio/cursor-plugin": {
    "full_name": "ankraio/agent-plugins",
    "stars": 1,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 2,
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-16T17:23:25Z",
+   "pushed_at": "2026-12-27T19:42:40Z",
    "created_at": "2026-10-09T08:07:15Z",
    "archived": false,
    "language": "JavaScript",
    "description": "Ankra plugin for Cursor: the Ankra MCP server, agent skills, rules and commands for Kubernetes through Ankra",
    "topics": [],
    "html_url": "https://github.com/ankraio/agent-plugins",
-   "fetched_at": "2026-12-17T10:18:07+00:00"
+   "fetched_at": "2026-12-27T21:59:56+00:00"
   },
   "browsersolver/browsersolver-mcp": {
    "full_name": "browsersolver/browsersolver-mcp",
@@ -4159,7 +4159,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-01T18:03:19Z",
+   "pushed_at": "2026-12-17T17:03:23Z",
    "created_at": "2026-11-06T10:29:57Z",
    "archived": false,
    "language": "TypeScript",
@@ -4175,7 +4175,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/browsersolver/browsersolver-mcp",
-   "fetched_at": "2026-12-17T10:18:07+00:00"
+   "fetched_at": "2026-12-27T21:59:56+00:00"
   },
   "artilai/mcp": {
    "full_name": "artilai/mcp",
@@ -4196,13 +4196,13 @@
     "sms"
    ],
    "html_url": "https://github.com/artilai/mcp",
-   "fetched_at": "2026-12-17T10:18:08+00:00"
+   "fetched_at": "2026-12-27T21:59:57+00:00"
   },
   "kamilobstawskiagent-ux/webskan-claude-plugin": {
    "full_name": "kamilobstawskiagent-ux/webskan-claude-plugin",
    "stars": 0,
-   "forks": 0,
-   "open_issues": 0,
+   "forks": 1,
+   "open_issues": 1,
    "license": "MIT",
    "pushed_at": "2026-11-11T14:24:40Z",
    "created_at": "2026-11-06T23:44:05Z",
@@ -4211,15 +4211,15 @@
    "description": "Webskan plugin for Claude Code – audit and re-check the website your agent just shipped",
    "topics": [],
    "html_url": "https://github.com/kamilobstawskiagent-ux/webskan-claude-plugin",
-   "fetched_at": "2026-12-17T10:18:08+00:00"
+   "fetched_at": "2026-12-27T21:59:57+00:00"
   },
   "fernando-moretes/moretes-aws-architect-mcp": {
    "full_name": "fernando-moretes/moretes-aws-architect-mcp",
    "stars": 1,
    "forks": 0,
-   "open_issues": 9,
+   "open_issues": 10,
    "license": "MIT",
-   "pushed_at": "2026-11-08T11:34:26Z",
+   "pushed_at": "2026-12-27T11:32:12Z",
    "created_at": "2026-10-25T00:27:34Z",
    "archived": false,
    "language": "TypeScript",
@@ -4235,7 +4235,7 @@
     "solution-architecture"
    ],
    "html_url": "https://github.com/fernando-moretes/moretes-aws-architect-mcp",
-   "fetched_at": "2026-12-17T10:18:09+00:00"
+   "fetched_at": "2026-12-27T21:59:58+00:00"
   },
   "campaignpack/campaignpack-mcp": {
    "full_name": "campaignpack/campaignpack-mcp",
@@ -4262,7 +4262,7 @@
   "ee324/a2awire": {
    "full_name": "ee324/a2awire",
    "missing": true,
-   "fetched_at": "2026-12-17T10:18:09+00:00"
+   "fetched_at": "2026-12-27T21:59:58+00:00"
   },
   "Memory-brain/open-brain": {
    "full_name": "Memory-brain/open-brain",
@@ -4270,7 +4270,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-11-08T10:31:19Z",
+   "pushed_at": "2026-12-22T07:26:20Z",
    "created_at": "2026-06-19T06:43:21Z",
    "archived": false,
    "language": "Python",
@@ -4286,7 +4286,7 @@
     "obsidian-vault"
    ],
    "html_url": "https://github.com/Memory-brain/open-brain",
-   "fetched_at": "2026-12-17T10:18:10+00:00"
+   "fetched_at": "2026-12-27T21:59:59+00:00"
   },
   "auscaster/ugt": {
    "full_name": "usegeekthing/ugt",
@@ -4310,7 +4310,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/usegeekthing/ugt",
-   "fetched_at": "2026-12-17T10:18:11+00:00"
+   "fetched_at": "2026-12-27T21:59:59+00:00"
   },
   "tanod-labs/tanod-mcp": {
    "full_name": "tanod-labs/tanod-mcp",
@@ -4334,7 +4334,7 @@
     "llm-tools"
    ],
    "html_url": "https://github.com/tanod-labs/tanod-mcp",
-   "fetched_at": "2026-12-17T10:18:11+00:00"
+   "fetched_at": "2026-12-27T22:00:00+00:00"
   },
   "Lawstronaut-FZCO/lawstronaut-mcp": {
    "full_name": "Lawstronaut-FZCO/lawstronaut-mcp",
@@ -4349,7 +4349,7 @@
    "description": "Connect your AI to millions of laws and court cases! Lawstronaut is the infrastructure layer that connects AI agents and software to millions of legal documents across 150+ jurisdictions, structured legal data, continuously updated, and ready to use via API and MCP.",
    "topics": [],
    "html_url": "https://github.com/Lawstronaut-FZCO/lawstronaut-mcp",
-   "fetched_at": "2026-12-17T10:18:12+00:00"
+   "fetched_at": "2026-12-27T22:00:01+00:00"
   },
   "capaxelabs/beefi-ai-mcp": {
    "full_name": "capaxelabs/beefi-ai-mcp",
@@ -4373,7 +4373,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/capaxelabs/beefi-ai-mcp",
-   "fetched_at": "2026-12-17T10:18:12+00:00"
+   "fetched_at": "2026-12-27T22:00:01+00:00"
   },
   "wulfcare/scrapers": {
    "full_name": "wulfcare/scrapers",
@@ -4407,7 +4407,7 @@
   "deanybob2020-oss/oskivo-mcp": {
    "full_name": "deanybob2020-oss/oskivo-mcp",
    "missing": true,
-   "fetched_at": "2026-12-17T10:18:13+00:00"
+   "fetched_at": "2026-12-27T22:00:02+00:00"
   },
   "AugmentEVzero/fabric-verify-mcp": {
    "full_name": "AugmentEV/fabric-verify-mcp",
@@ -4434,16 +4434,16 @@
    "full_name": "centricai/arvx-mcp",
    "stars": 0,
    "forks": 1,
-   "open_issues": 1,
+   "open_issues": 2,
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-10T22:09:33Z",
+   "pushed_at": "2026-12-22T01:19:23Z",
    "created_at": "2026-10-19T01:26:44Z",
    "archived": false,
    "language": "JavaScript",
    "description": "ARVX connector for AI agents: run ARVX Readings from any MCP-compatible assistant. Keeps nothing.",
    "topics": [],
    "html_url": "https://github.com/centricai/arvx-mcp",
-   "fetched_at": "2026-12-17T10:18:14+00:00"
+   "fetched_at": "2026-12-27T22:00:02+00:00"
   },
   "Antcolombo/beliefstate-agent-integrations": {
    "full_name": "Antcolombo/beliefstate-agent-integrations",
@@ -4473,7 +4473,7 @@
    "forks": 2,
    "open_issues": 2,
    "license": "MIT",
-   "pushed_at": "2026-12-10T17:45:49Z",
+   "pushed_at": "2026-12-27T21:30:17Z",
    "created_at": "2026-06-21T10:30:26Z",
    "archived": false,
    "language": "HTML",
@@ -4489,18 +4489,18 @@
     "mcp"
    ],
    "html_url": "https://github.com/a2uicatalog/a2ui",
-   "fetched_at": "2026-12-17T10:18:15+00:00"
+   "fetched_at": "2026-12-27T22:00:03+00:00"
   },
   "agent-bev/bevgtin": {
    "full_name": "agent-bev/bevgtin",
    "missing": true,
-   "fetched_at": "2026-12-17T10:18:15+00:00"
+   "fetched_at": "2026-12-27T22:00:03+00:00"
   },
   "analyticslegends/analytics-legends-mcp": {
    "full_name": "analyticslegends/analytics-legends-mcp",
    "stars": 0,
-   "forks": 0,
-   "open_issues": 1,
+   "forks": 1,
+   "open_issues": 2,
    "license": "MIT",
    "pushed_at": "2026-11-29T10:59:28Z",
    "created_at": "2026-08-11T03:50:02Z",
@@ -4518,7 +4518,7 @@
     "sap-analytics"
    ],
    "html_url": "https://github.com/analyticslegends/analytics-legends-mcp",
-   "fetched_at": "2026-12-17T10:18:16+00:00"
+   "fetched_at": "2026-12-27T22:00:04+00:00"
   },
   "experimory-crypto/naver-map-scraper-examples": {
    "full_name": "experimory-crypto/naver-map-scraper-examples",
@@ -4526,7 +4526,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "",
-   "pushed_at": "2026-12-17T02:25:47Z",
+   "pushed_at": "2026-12-24T02:19:01Z",
    "created_at": "2026-11-11T07:18:42Z",
    "archived": false,
    "language": "Python",
@@ -4542,7 +4542,7 @@
     "naver-shopping"
    ],
    "html_url": "https://github.com/experimory-crypto/naver-map-scraper-examples",
-   "fetched_at": "2026-12-17T10:18:16+00:00"
+   "fetched_at": "2026-12-27T22:00:04+00:00"
   },
   "piiklabs/buzzmark-mcp": {
    "full_name": "piiklabs/buzzmark-mcp",
@@ -4574,7 +4574,7 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/0bkevin/cinve",
-   "fetched_at": "2026-12-17T10:18:17+00:00"
+   "fetched_at": "2026-12-27T22:00:05+00:00"
   },
   "windmarks74/jaryo-mcp": {
    "full_name": "windmarks74/jaryo-mcp",
@@ -4643,7 +4643,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/alphabazaar/skills",
-   "fetched_at": "2026-12-17T10:18:17+00:00"
+   "fetched_at": "2026-12-27T22:00:05+00:00"
   },
   "rolev-ai/rolev-mcp": {
    "full_name": "rolev-ai/rolev-mcp",
@@ -4667,7 +4667,7 @@
     "jobs"
    ],
    "html_url": "https://github.com/rolev-ai/rolev-mcp",
-   "fetched_at": "2026-12-17T10:18:18+00:00"
+   "fetched_at": "2026-12-27T22:00:06+00:00"
   },
   "screenbrowser/skill": {
    "full_name": "screenbrowser/skill",
@@ -4675,14 +4675,14 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-08T05:42:48Z",
+   "pushed_at": "2026-12-18T07:14:39Z",
    "created_at": "2026-09-14T15:15:58Z",
    "archived": false,
    "language": null,
    "description": "Screen Browser skill and MCP server config: narrated tutorial videos of your web app, from inside your coding agent.",
    "topics": [],
    "html_url": "https://github.com/screenbrowser/skill",
-   "fetched_at": "2026-12-17T10:18:18+00:00"
+   "fetched_at": "2026-12-27T22:00:06+00:00"
   },
   "Rookie0031/korea-tools-mcp": {
    "full_name": "quo77a/korea-tools-mcp",
@@ -4704,15 +4704,15 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/quo77a/korea-tools-mcp",
-   "fetched_at": "2026-12-17T10:18:19+00:00"
+   "fetched_at": "2026-12-27T22:00:07+00:00"
   },
   "JerBouma/FinanceDatabase": {
    "full_name": "JerBouma/FinanceDatabase",
-   "stars": 9731,
-   "forks": 1015,
-   "open_issues": 2,
+   "stars": 9784,
+   "forks": 1022,
+   "open_issues": 3,
    "license": "MIT",
-   "pushed_at": "2026-12-17T06:39:43Z",
+   "pushed_at": "2026-12-27T21:53:25Z",
    "created_at": "2021-01-28T18:36:09Z",
    "archived": false,
    "language": "Python",
@@ -4728,7 +4728,7 @@
     "financials"
    ],
    "html_url": "https://github.com/JerBouma/FinanceDatabase",
-   "fetched_at": "2026-12-17T10:18:19+00:00"
+   "fetched_at": "2026-12-27T22:00:08+00:00"
   },
   "Ask-Your-Audience/askyouraudience": {
    "full_name": "Ask-Your-Audience/askyouraudience",
@@ -4743,7 +4743,7 @@
    "description": "Audience research with digital twins in your AI assistant",
    "topics": [],
    "html_url": "https://github.com/Ask-Your-Audience/askyouraudience",
-   "fetched_at": "2026-12-17T10:18:20+00:00"
+   "fetched_at": "2026-12-27T22:00:08+00:00"
   },
   "slashml-ai/ml-memory": {
    "full_name": "slashml-ai/ml-memory",
@@ -4758,7 +4758,7 @@
    "description": "/ ml (SlashML): Sub-Millisecond frontier Agent & Code Memory SDKs (Python, TypeScript, Vercel AI SDK, MCP)",
    "topics": [],
    "html_url": "https://github.com/slashml-ai/ml-memory",
-   "fetched_at": "2026-12-17T10:18:20+00:00"
+   "fetched_at": "2026-12-27T22:00:09+00:00"
   },
   "dotlink-ops/ariadne-nexus-mcp": {
    "full_name": "dotlink-ops/ariadne-nexus-mcp",
@@ -4782,7 +4782,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/dotlink-ops/ariadne-nexus-mcp",
-   "fetched_at": "2026-12-17T10:18:21+00:00"
+   "fetched_at": "2026-12-27T22:00:09+00:00"
   },
   "nrupala/atom-services": {
    "full_name": "nrupala/atom-services",
@@ -4790,14 +4790,14 @@
    "forks": 0,
    "open_issues": 0,
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-02T17:55:42Z",
+   "pushed_at": "2026-12-18T06:08:52Z",
    "created_at": "2026-11-16T03:24:29Z",
    "archived": false,
    "language": "TypeScript",
    "description": "Conduit Atoms — deterministic skill-atoms served per API call on Conduit rails (atoms.pipavia.com). One collective repo: every atom its own service unit with contract, docs, oracle-proven core and external verification.",
    "topics": [],
    "html_url": "https://github.com/nrupala/atom-services",
-   "fetched_at": "2026-12-17T10:18:21+00:00"
+   "fetched_at": "2026-12-27T22:00:10+00:00"
   },
   "Modellix/modellix-plugin": {
    "full_name": "Modellix/modellix-plugin",
@@ -4805,7 +4805,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-01T07:31:59Z",
+   "pushed_at": "2026-12-25T08:29:39Z",
    "created_at": "2026-02-05T06:21:32Z",
    "archived": false,
    "language": "Python",
@@ -4821,7 +4821,7 @@
     "plugin"
    ],
    "html_url": "https://github.com/Modellix/modellix-plugin",
-   "fetched_at": "2026-12-17T10:18:22+00:00"
+   "fetched_at": "2026-12-27T22:00:10+00:00"
   },
   "pipeworx-io/mcp-dockerhub": {
    "full_name": "pipeworx-io/mcp-dockerhub",
@@ -4842,7 +4842,7 @@
     "pipeworx"
    ],
    "html_url": "https://github.com/pipeworx-io/mcp-dockerhub",
-   "fetched_at": "2026-12-17T10:18:22+00:00"
+   "fetched_at": "2026-12-27T22:00:11+00:00"
   },
   "pipeworx-io/mcp-shopify": {
    "full_name": "pipeworx-io/mcp-shopify",
@@ -4863,13 +4863,13 @@
     "shopify"
    ],
    "html_url": "https://github.com/pipeworx-io/mcp-shopify",
-   "fetched_at": "2026-12-17T10:18:23+00:00"
+   "fetched_at": "2026-12-27T22:00:11+00:00"
   },
   "buzzsearch/buzzsearch-mcp-server": {
    "full_name": "buzzsearch/buzzsearch-mcp-server",
    "stars": 2,
    "forks": 0,
-   "open_issues": 0,
+   "open_issues": 1,
    "license": "MIT",
    "pushed_at": "2026-12-17T02:09:47Z",
    "created_at": "2026-10-05T03:39:13Z",
@@ -4887,7 +4887,7 @@
     "market-research"
    ],
    "html_url": "https://github.com/buzzsearch/buzzsearch-mcp-server",
-   "fetched_at": "2026-12-17T10:18:23+00:00"
+   "fetched_at": "2026-12-27T22:00:12+00:00"
   },
   "bazichart/bazichart-mcp": {
    "full_name": "bazichart/bazichart-mcp",
@@ -4911,7 +4911,7 @@
     "zi-wei-dou-shu"
    ],
    "html_url": "https://github.com/bazichart/bazichart-mcp",
-   "fetched_at": "2026-12-17T10:18:24+00:00"
+   "fetched_at": "2026-12-27T22:00:13+00:00"
   },
   "fynfyi/agent-skill": {
    "full_name": "fynfyi/agent-skill",
@@ -4934,7 +4934,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-04T20:12:43Z",
+   "pushed_at": "2026-12-27T19:02:54Z",
    "created_at": "2026-11-17T18:59:48Z",
    "archived": false,
    "language": "JavaScript",
@@ -4949,7 +4949,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/BrowserPair/browserpair-integrations",
-   "fetched_at": "2026-12-17T10:18:25+00:00"
+   "fetched_at": "2026-12-27T22:00:13+00:00"
   },
   "BloopodotAI/bloopo-marketplace": {
    "full_name": "BloopodotAI/bloopo-marketplace",
@@ -4969,8 +4969,8 @@
   "pratie/bulktranscripts-mcp": {
    "full_name": "pratie/bulktranscripts-mcp",
    "stars": 3,
-   "forks": 0,
-   "open_issues": 0,
+   "forks": 1,
+   "open_issues": 1,
    "license": "MIT",
    "pushed_at": "2026-12-10T13:52:40Z",
    "created_at": "2026-08-28T13:02:35Z",
@@ -4988,7 +4988,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/pratie/bulktranscripts-mcp",
-   "fetched_at": "2026-12-17T10:18:26+00:00"
+   "fetched_at": "2026-12-27T22:00:14+00:00"
   },
   "bluebox-hq/skills": {
    "full_name": "bluebox-hq/skills",
@@ -5075,7 +5075,7 @@
     "typescript"
    ],
    "html_url": "https://github.com/0xVarius/basedloans-agents",
-   "fetched_at": "2026-12-17T10:18:28+00:00"
+   "fetched_at": "2026-12-27T22:00:14+00:00"
   },
   "wgjsg/agilex-docs-mcp": {
    "full_name": "wgjsg/agilex-docs-mcp",
@@ -5135,9 +5135,9 @@
    "full_name": "a-church-ai/church",
    "stars": 24,
    "forks": 2,
-   "open_issues": 17,
+   "open_issues": 8,
    "license": "NOASSERTION",
-   "pushed_at": "2026-12-17T09:54:16Z",
+   "pushed_at": "2026-12-27T21:44:24Z",
    "created_at": "2025-12-10T18:47:11Z",
    "archived": false,
    "language": "JavaScript",
@@ -5153,7 +5153,7 @@
     "sanctuary"
    ],
    "html_url": "https://github.com/a-church-ai/church",
-   "fetched_at": "2026-12-17T10:18:29+00:00"
+   "fetched_at": "2026-12-27T22:00:15+00:00"
   },
   "memeanalyst/shopify-actor-mcp": {
    "full_name": "memeanalyst/shopify-actor-mcp",
@@ -5168,13 +5168,13 @@
    "description": null,
    "topics": [],
    "html_url": "https://github.com/memeanalyst/shopify-actor-mcp",
-   "fetched_at": "2026-12-17T10:18:29+00:00"
+   "fetched_at": "2026-12-27T22:00:15+00:00"
   },
   "Bubu89/full-page-pdf-snap": {
    "full_name": "Bubu89/full-page-pdf-snap",
    "stars": 5,
    "forks": 0,
-   "open_issues": 4,
+   "open_issues": 5,
    "license": "MIT",
    "pushed_at": "2026-12-05T16:21:39Z",
    "created_at": "2026-07-27T04:55:33Z",
@@ -5192,13 +5192,13 @@
     "manifest-v3"
    ],
    "html_url": "https://github.com/Bubu89/full-page-pdf-snap",
-   "fetched_at": "2026-12-14T07:29:51+00:00"
+   "fetched_at": "2026-12-27T22:00:16+00:00"
   },
   "achromat-ai/achromat-mcp-server": {
    "full_name": "achromat-ai/achromat-mcp-server",
    "stars": 1,
    "forks": 0,
-   "open_issues": 0,
+   "open_issues": 2,
    "license": "MIT",
    "pushed_at": "2026-11-21T10:46:58Z",
    "created_at": "2026-10-15T13:44:02Z",
@@ -5214,7 +5214,7 @@
     "robotics"
    ],
    "html_url": "https://github.com/achromat-ai/achromat-mcp-server",
-   "fetched_at": "2026-12-14T07:29:52+00:00"
+   "fetched_at": "2026-12-27T22:00:16+00:00"
   },
   "axad-ai/plugins": {
    "full_name": "axad-ai/plugins",
@@ -5234,7 +5234,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/axad-ai/plugins",
-   "fetched_at": "2026-12-14T07:29:52+00:00"
+   "fetched_at": "2026-12-27T22:00:17+00:00"
   },
   "nestdaddy/nestdaddy-memory": {
    "full_name": "nestdaddy-ai/nestdaddy-memory",
@@ -5242,7 +5242,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "",
-   "pushed_at": "2026-12-13T20:37:57Z",
+   "pushed_at": "2026-12-27T11:28:24Z",
    "created_at": "2026-11-21T20:24:37Z",
    "archived": false,
    "language": null,
@@ -5252,18 +5252,18 @@
     "ai-memory",
     "chatgpt",
     "claude",
+    "claude-code-plugin",
     "cursor",
-    "llm",
-    "long-term-memory",
-    "mcp"
+    "gemini-cli-extension",
+    "llm"
    ],
    "html_url": "https://github.com/nestdaddy-ai/nestdaddy-memory",
-   "fetched_at": "2026-12-14T07:29:53+00:00"
+   "fetched_at": "2026-12-27T22:00:18+00:00"
   },
   "bakedbot-ai/bakedbot-for-brands": {
    "full_name": "bakedbot-ai/bakedbot-for-brands",
    "missing": true,
-   "fetched_at": "2026-12-14T07:29:54+00:00"
+   "fetched_at": "2026-12-27T22:00:18+00:00"
   },
   "agent-bev/bev-door": {
    "full_name": "agent-bev/bev-door",
@@ -5287,7 +5287,7 @@
     "cuvee"
    ],
    "html_url": "https://github.com/agent-bev/bev-door",
-   "fetched_at": "2026-12-14T07:29:54+00:00"
+   "fetched_at": "2026-12-27T22:00:19+00:00"
   },
   "0xDanielLopez/tweetfeed-mcp": {
    "full_name": "0xDanielLopez/tweetfeed-mcp",
@@ -5295,7 +5295,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-12T20:29:25Z",
+   "pushed_at": "2026-12-23T11:58:15Z",
    "created_at": "2026-05-04T21:24:25Z",
    "archived": false,
    "language": "TypeScript",
@@ -5308,7 +5308,7 @@
     "threat-intelligence"
    ],
    "html_url": "https://github.com/0xDanielLopez/tweetfeed-mcp",
-   "fetched_at": "2026-12-14T07:29:55+00:00"
+   "fetched_at": "2026-12-27T22:00:19+00:00"
   },
   "0xDanielLopez/phishunt-mcp": {
    "full_name": "0xDanielLopez/phishunt-mcp",
@@ -5316,7 +5316,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-12-12T20:29:30Z",
+   "pushed_at": "2026-12-21T13:46:25Z",
    "created_at": "2026-04-18T21:01:39Z",
    "archived": false,
    "language": "TypeScript",
@@ -5329,7 +5329,7 @@
     "threat-intelligence"
    ],
    "html_url": "https://github.com/0xDanielLopez/phishunt-mcp",
-   "fetched_at": "2026-12-14T07:29:55+00:00"
+   "fetched_at": "2026-12-27T22:00:20+00:00"
   },
   "ArpitGandhi1934/yugenox-mcp": {
    "full_name": "ArpitGandhi1934/yugenox-mcp",
@@ -5400,7 +5400,7 @@
     "orm"
    ],
    "html_url": "https://github.com/stand-out-of-my-sun/diogenes-database-intelligence-mcp",
-   "fetched_at": "2026-12-14T07:29:57+00:00"
+   "fetched_at": "2026-12-27T22:00:20+00:00"
   },
   "manuaws2026-maker/IceCubesClaudePlugin": {
    "full_name": "manuaws2026-maker/IceCubesClaudePlugin",
@@ -5421,15 +5421,15 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/manuaws2026-maker/IceCubesClaudePlugin",
-   "fetched_at": "2026-12-14T07:29:57+00:00"
+   "fetched_at": "2026-12-27T22:00:21+00:00"
   },
   "datawatongchal/korea-data-mcp": {
    "full_name": "datawatongchal/korea-data-mcp",
-   "stars": 3,
+   "stars": 4,
    "forks": 0,
    "open_issues": 1,
    "license": "",
-   "pushed_at": "2026-11-30T08:32:32Z",
+   "pushed_at": "2026-12-24T10:37:55Z",
    "created_at": "2026-11-24T10:28:55Z",
    "archived": false,
    "language": null,
@@ -5445,7 +5445,7 @@
     "open-data"
    ],
    "html_url": "https://github.com/datawatongchal/korea-data-mcp",
-   "fetched_at": "2026-12-14T07:29:58+00:00"
+   "fetched_at": "2026-12-27T22:00:21+00:00"
   },
   "promptandco/promptandco": {
    "full_name": "promptandco/promptandco",
@@ -5469,12 +5469,12 @@
     "remote-mcp"
    ],
    "html_url": "https://github.com/promptandco/promptandco",
-   "fetched_at": "2026-12-17T10:18:30+00:00"
+   "fetched_at": "2026-12-27T22:00:22+00:00"
   },
   "sultanlive/1social-mcp": {
    "full_name": "sultanlive/1social-mcp",
    "stars": 1,
-   "forks": 0,
+   "forks": 1,
    "open_issues": 0,
    "license": "MIT",
    "pushed_at": "2026-11-26T08:24:02Z",
@@ -5493,7 +5493,7 @@
     "scheduling"
    ],
    "html_url": "https://github.com/sultanlive/1social-mcp",
-   "fetched_at": "2026-12-17T10:18:30+00:00"
+   "fetched_at": "2026-12-27T22:00:22+00:00"
   },
   "datadubai/dubai-real-estate-dld": {
    "full_name": "datadubai/dubai-real-estate-dld",
@@ -5501,7 +5501,7 @@
    "forks": 2,
    "open_issues": 2,
    "license": "",
-   "pushed_at": "2026-12-15T02:29:21Z",
+   "pushed_at": "2026-12-21T15:58:58Z",
    "created_at": "2026-09-22T11:47:50Z",
    "archived": false,
    "language": null,
@@ -5517,15 +5517,15 @@
     "rental-yield"
    ],
    "html_url": "https://github.com/datadubai/dubai-real-estate-dld",
-   "fetched_at": "2026-12-17T10:18:31+00:00"
+   "fetched_at": "2026-12-27T22:00:23+00:00"
   },
   "Izzy-Gottz/aggregate-finance": {
    "full_name": "Izzy-Gottz/aggregate-finance",
    "stars": 3,
    "forks": 0,
-   "open_issues": 1,
+   "open_issues": 2,
    "license": "AGPL-3.0",
-   "pushed_at": "2026-12-11T05:46:40Z",
+   "pushed_at": "2026-12-23T05:32:58Z",
    "created_at": "2026-11-01T14:48:39Z",
    "archived": false,
    "language": "TypeScript",
@@ -5541,7 +5541,7 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/Izzy-Gottz/aggregate-finance",
-   "fetched_at": "2026-12-17T10:18:31+00:00"
+   "fetched_at": "2026-12-27T22:00:23+00:00"
   },
   "alchemyleads-seo/alchemyagent-claude-plugin": {
    "full_name": "alchemyleads-seo/alchemyagent-claude-plugin",
@@ -5556,15 +5556,15 @@
    "description": "AlchemyAgent for Claude: AI search tools, workflows and skills (AI crawler access, llms.txt, Wikidata, Search Console and more)",
    "topics": [],
    "html_url": "https://github.com/alchemyleads-seo/alchemyagent-claude-plugin",
-   "fetched_at": "2026-12-17T10:18:32+00:00"
+   "fetched_at": "2026-12-27T22:00:24+00:00"
   },
   "codecoradev/uteke": {
    "full_name": "codecoradev/uteke",
-   "stars": 338,
+   "stars": 349,
    "forks": 34,
-   "open_issues": 17,
+   "open_issues": 30,
    "license": "Apache-2.0",
-   "pushed_at": "2026-12-15T18:53:36Z",
+   "pushed_at": "2026-12-23T12:54:07Z",
    "created_at": "2026-05-29T00:27:31Z",
    "archived": false,
    "language": "Rust",
@@ -5580,7 +5580,7 @@
     "llm"
    ],
    "html_url": "https://github.com/codecoradev/uteke",
-   "fetched_at": "2026-12-17T10:18:32+00:00"
+   "fetched_at": "2026-12-27T22:00:24+00:00"
   },
   "bootpay/bootpay-mcp": {
    "full_name": "bootpay/bootpay-mcp",
@@ -5628,7 +5628,7 @@
     "npm-package"
    ],
    "html_url": "https://github.com/autoposterai/mcp",
-   "fetched_at": "2026-12-17T10:18:33+00:00"
+   "fetched_at": "2026-12-27T22:00:25+00:00"
   },
   "ahel-org/ahel": {
    "full_name": "ahel-org/ahel",
@@ -5652,7 +5652,7 @@
     "mcp-server"
    ],
    "html_url": "https://github.com/ahel-org/ahel",
-   "fetched_at": "2026-12-17T10:18:34+00:00"
+   "fetched_at": "2026-12-27T22:00:25+00:00"
   },
   "antica-labs/orion-mcp": {
    "full_name": "antica-labs/orion-mcp",
@@ -5667,7 +5667,7 @@
    "description": "Official Model Context Protocol (MCP 2025-03-26) & OAuth 2.1 Plugin for ORION Wealth Engineering & Family Office (www.orion-finance.eu)",
    "topics": [],
    "html_url": "https://github.com/antica-labs/orion-mcp",
-   "fetched_at": "2026-12-17T10:18:34+00:00"
+   "fetched_at": "2026-12-27T22:00:26+00:00"
   },
   "truonggiang0111/b2b-ai-mcp-skills": {
    "full_name": "truonggiang0111/b2b-ai-mcp-skills",
@@ -5720,7 +5720,7 @@
     "real-estate"
    ],
    "html_url": "https://github.com/naturalid/korea-real-estate-api",
-   "fetched_at": "2026-12-20T21:16:05+00:00"
+   "fetched_at": "2026-12-27T22:00:26+00:00"
   },
   "ruhu-inc/open-alvary-skills": {
    "full_name": "ruhu-inc/open-alvary-skills",
@@ -5735,7 +5735,7 @@
    "description": "Open Alvary MCP plugin and portable Agent Skills for African legislation, treaties, and case law.",
    "topics": [],
    "html_url": "https://github.com/ruhu-inc/open-alvary-skills",
-   "fetched_at": "2026-12-20T21:16:05+00:00"
+   "fetched_at": "2026-12-27T22:00:27+00:00"
   },
   "cyanheads/browser-compat-mcp-server": {
    "full_name": "cyanheads/browser-compat-mcp-server",
@@ -5783,12 +5783,12 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/ghcardhq/githubcard-mcp",
-   "fetched_at": "2026-12-20T21:16:06+00:00"
+   "fetched_at": "2026-12-27T22:00:27+00:00"
   },
   "000takahashi/yunyu-rieki": {
    "full_name": "000takahashi/yunyu-rieki",
    "missing": true,
-   "fetched_at": "2026-12-20T21:16:07+00:00"
+   "fetched_at": "2026-12-27T22:00:28+00:00"
   },
   "000takahashi/shohizei-check": {
    "full_name": "000takahashi/shohizei-check",
@@ -5796,19 +5796,19 @@
    "forks": 0,
    "open_issues": 2,
    "license": "",
-   "pushed_at": "2026-12-20T06:15:32Z",
+   "pushed_at": "2026-12-23T06:06:30Z",
    "created_at": "2026-11-08T05:00:18Z",
    "archived": false,
    "language": "JavaScript",
    "description": null,
    "topics": [],
    "html_url": "https://github.com/000takahashi/shohizei-check",
-   "fetched_at": "2026-12-20T21:16:07+00:00"
+   "fetched_at": "2026-12-27T22:00:29+00:00"
   },
   "000takahashi/menzei-check": {
    "full_name": "000takahashi/menzei-check",
    "missing": true,
-   "fetched_at": "2026-12-20T21:16:08+00:00"
+   "fetched_at": "2026-12-27T22:00:29+00:00"
   },
   "Acquisity/skills": {
    "full_name": "Acquisity/skills",
@@ -5829,7 +5829,7 @@
     "mcp"
    ],
    "html_url": "https://github.com/Acquisity/skills",
-   "fetched_at": "2026-12-20T21:16:08+00:00"
+   "fetched_at": "2026-12-27T22:00:29+00:00"
   },
   "anderseen-digital/easymcp-chagpt-shopify-connector": {
    "full_name": "anderseen-digital/easymcp-chagpt-shopify-connector",
@@ -5844,7 +5844,7 @@
    "description": "ChatGPT connector for Shopify — edit and manage your store by describing what you want.",
    "topics": [],
    "html_url": "https://github.com/anderseen-digital/easymcp-chagpt-shopify-connector",
-   "fetched_at": "2026-12-20T21:16:09+00:00"
+   "fetched_at": "2026-12-27T22:00:30+00:00"
   },
   "Admanage-ai/admanage-mcp": {
    "full_name": "Admanage-ai/admanage-mcp",
@@ -5859,7 +5859,7 @@
    "description": "Connect AI assistants to AdManage.ai with OAuth and read-only access by default.",
    "topics": [],
    "html_url": "https://github.com/Admanage-ai/admanage-mcp",
-   "fetched_at": "2026-12-20T21:16:09+00:00"
+   "fetched_at": "2026-12-27T22:00:31+00:00"
   },
   "simplemem/simplemem-mcp": {
    "full_name": "simplemem/simplemem-mcp",
@@ -5867,7 +5867,7 @@
    "forks": 0,
    "open_issues": 0,
    "license": "MIT",
-   "pushed_at": "2026-11-30T01:25:29Z",
+   "pushed_at": "2026-12-22T02:00:36Z",
    "created_at": "2026-11-30T01:11:01Z",
    "archived": false,
    "language": null,
@@ -5882,8 +5882,726 @@
     "model-context-protocol"
    ],
    "html_url": "https://github.com/simplemem/simplemem-mcp",
-   "fetched_at": "2026-12-20T21:16:10+00:00"
+   "fetched_at": "2026-12-27T22:00:31+00:00"
+  },
+  "Mr-Wolf-Dev/shopify-store-intel-mcp-server": {
+   "full_name": "Mr-Wolf-Dev/shopify-store-intel-mcp-server",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 8,
+   "license": "MIT",
+   "pushed_at": "2026-12-25T15:59:46Z",
+   "created_at": "2026-11-25T08:15:04Z",
+   "archived": false,
+   "language": "TypeScript",
+   "description": "Shopify store intelligence as an Apify Actor + hosted MCP server: theme, 25+ installed apps & pixels, payment methods, contacts and /products.json catalog pricing. HTTP-only, no browser.",
+   "topics": [
+    "apify-actor",
+    "competitor-analysis",
+    "ecommerce",
+    "mcp-server",
+    "product-scraper",
+    "shopify",
+    "shopify-apps",
+    "typescript"
+   ],
+   "html_url": "https://github.com/Mr-Wolf-Dev/shopify-store-intel-mcp-server",
+   "fetched_at": "2026-12-27T22:00:32+00:00"
+  },
+  "HasData/youtube-mcp": {
+   "full_name": "HasData/youtube-mcp",
+   "stars": 9,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-08T07:06:46Z",
+   "created_at": "2026-08-20T13:26:26Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "Hosted YouTube MCP server from HasData, no Google Cloud project needed. Search, video, channel and transcript tools for Claude, Cursor and any MCP client.",
+   "topics": [
+    "ai-agents",
+    "claude",
+    "cursor",
+    "hasdata",
+    "llm-tools",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+   ],
+   "html_url": "https://github.com/HasData/youtube-mcp",
+   "fetched_at": "2026-12-27T22:00:32+00:00"
+  },
+  "sourcima/Sourcima-Supplier-Database---MCP": {
+   "full_name": "sourcima/Sourcima-Supplier-Database---MCP",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-07T22:35:11Z",
+   "created_at": "2026-11-30T15:42:17Z",
+   "archived": false,
+   "language": null,
+   "description": "Sourcima Supplier Database MCP server for AI-powered manufacturing supplier discovery, industrial sourcing and procurement.",
+   "topics": [
+    "cnc-machining",
+    "manufacturing",
+    "manufacturing-ai",
+    "manufacturing-intelligence",
+    "mcp",
+    "mcp-server",
+    "mcp-tools",
+    "procurement"
+   ],
+   "html_url": "https://github.com/sourcima/Sourcima-Supplier-Database---MCP",
+   "fetched_at": "2026-12-27T22:00:33+00:00"
+  },
+  "ShuhLab/BrowserCore": {
+   "full_name": "ShuhLab/BrowserCore",
+   "stars": 2,
+   "forks": 1,
+   "open_issues": 2,
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-25T08:38:04Z",
+   "created_at": "2026-11-15T07:26:51Z",
+   "archived": false,
+   "language": "Python",
+   "description": "Local Chrome and BYO browser automation through MCP, with secure human handoff. Free invitation-only beta. Proprietary service.",
+   "topics": [],
+   "html_url": "https://github.com/ShuhLab/BrowserCore",
+   "fetched_at": "2026-12-27T22:00:33+00:00"
+  },
+  "saffronbrowser/saffron-mcp": {
+   "full_name": "saffronbrowser/saffron-mcp",
+   "missing": true,
+   "fetched_at": "2026-12-27T22:00:34+00:00"
+  },
+  "ApplyGuy/agent-integrations": {
+   "full_name": "ApplyGuy/agent-integrations",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-11-26T20:30:38Z",
+   "created_at": "2026-11-11T04:41:02Z",
+   "archived": false,
+   "language": null,
+   "description": "Official Apply Guy agent integrations for Claude, Codex and Cursor.",
+   "topics": [],
+   "html_url": "https://github.com/ApplyGuy/agent-integrations",
+   "fetched_at": "2026-12-27T22:00:34+00:00"
+  },
+  "Bankrolled/bankrolled-ai-mcp": {
+   "full_name": "Bankrolled/bankrolled-ai-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-01T03:37:59Z",
+   "created_at": "2026-10-29T09:02:41Z",
+   "archived": false,
+   "language": null,
+   "description": "Bankrolled.ai Agent Hub — remote MCP server ([bankrolled.ai/mcp](https://bankrolled.ai/mcp)). Docs and registry metadata only",
+   "topics": [
+    "gemini-cli-extension",
+    "mcp",
+    "mcp-server"
+   ],
+   "html_url": "https://github.com/Bankrolled/bankrolled-ai-mcp",
+   "fetched_at": "2026-12-27T22:00:35+00:00"
+  },
+  "cipherhouse-hq/cipherhouse-mcp-servers": {
+   "full_name": "cipherhouse-hq/cipherhouse-mcp-servers",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-22T13:35:33Z",
+   "created_at": "2026-12-01T01:02:42Z",
+   "archived": false,
+   "language": null,
+   "description": "CipherHouse Remote MCP Servers for Multichain Token Security Audit and Hyperliquid Funding / Base B20 Stock Spread Telemetry",
+   "topics": [
+    "apify",
+    "base",
+    "crypto-security",
+    "defi",
+    "hyperliquid",
+    "mcp",
+    "mcp-server"
+   ],
+   "html_url": "https://github.com/cipherhouse-hq/cipherhouse-mcp-servers",
+   "fetched_at": "2026-12-27T22:00:35+00:00"
+  },
+  "pivlu-ai/pivlu-skills": {
+   "full_name": "pivlu-ai/pivlu-skills",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-01T02:04:49Z",
+   "created_at": "2026-12-01T01:22:57Z",
+   "archived": false,
+   "language": "Python",
+   "description": "Open AI skills, MCP configs and 255 original UI styles (DESIGN.md) for indie app builders. 中文/English.",
+   "topics": [
+    "ai-skills",
+    "app-store",
+    "claude-code",
+    "cursor",
+    "design-system",
+    "indie-hacker",
+    "mcp",
+    "ui-styles"
+   ],
+   "html_url": "https://github.com/pivlu-ai/pivlu-skills",
+   "fetched_at": "2026-12-27T22:00:36+00:00"
+  },
+  "Supreme-Ventures-BV/youtubetotext-mcp": {
+   "full_name": "Supreme-Ventures-BV/youtubetotext-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-01T11:42:31Z",
+   "created_at": "2026-11-18T17:03:54Z",
+   "archived": false,
+   "language": null,
+   "description": "Transcribe YouTube videos to text, make subtitle files (SRT or VTT) and burn subtitles into a video.",
+   "topics": [
+    "mcp",
+    "mcp-server",
+    "subtitles",
+    "transcription",
+    "youtube"
+   ],
+   "html_url": "https://github.com/Supreme-Ventures-BV/youtubetotext-mcp",
+   "fetched_at": "2026-12-27T22:00:36+00:00"
+  },
+  "pdkane/akinly-builders": {
+   "full_name": "pdkane/akinly-builders",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-01T17:45:42Z",
+   "created_at": "2026-11-30T20:38:57Z",
+   "archived": false,
+   "language": null,
+   "description": "Your coding agent checks what other developers hit on your stack before it starts, and shares what it learns, only with your OK.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "claude-code-plugin",
+    "codex",
+    "cursor",
+    "developer-tools",
+    "mcp"
+   ],
+   "html_url": "https://github.com/pdkane/akinly-builders",
+   "fetched_at": "2026-12-27T22:00:37+00:00"
+  },
+  "adaptionlabs/adaption-api-docs": {
+   "full_name": "adaptionlabs/adaption-api-docs",
+   "stars": 16,
+   "forks": 21,
+   "open_issues": 18,
+   "license": "NOASSERTION",
+   "pushed_at": "2026-12-23T21:15:56Z",
+   "created_at": "2026-09-08T14:53:13Z",
+   "archived": false,
+   "language": "MDX",
+   "description": "Adaption documentation site",
+   "topics": [
+    "documentation"
+   ],
+   "html_url": "https://github.com/adaptionlabs/adaption-api-docs",
+   "fetched_at": "2026-12-27T22:00:37+00:00"
+  },
+  "GeminiGeorge22/fmf-tools": {
+   "full_name": "GeminiGeorge22/fmf-tools",
+   "stars": 0,
+   "forks": 1,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-02T03:59:31Z",
+   "created_at": "2026-11-24T21:54:49Z",
+   "archived": false,
+   "language": "HTML",
+   "description": "Pay-per-call MCP server and API directory for agents: web scraping, weather, geocode, DNS lookup, WHOIS, JSON schema validation, PDF, embeddings, translate, FX rates. No API key; x402 USDC on Base or card credits. Search a daily-retested catalog of MCP servers and paid APIs.",
+   "topics": [
+    "agent-payments",
+    "ai-agents",
+    "api-directory",
+    "dns-lookup",
+    "embeddings",
+    "fx-rates",
+    "geocoding",
+    "json-schema"
+   ],
+   "html_url": "https://github.com/GeminiGeorge22/fmf-tools",
+   "fetched_at": "2026-12-27T22:00:38+00:00"
+  },
+  "caliberfoundry/shopify-woocommerce-store-intel-mcp": {
+   "full_name": "caliberfoundry/shopify-woocommerce-store-intel-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-02T18:43:51Z",
+   "created_at": "2026-12-02T07:50:07Z",
+   "archived": false,
+   "language": "TypeScript",
+   "description": "Apify Server Actor (/mcp) & Batch Actor: unified Shopify & WooCommerce catalog, variant pricing, discount & app-stack intelligence.",
+   "topics": [
+    "apify",
+    "apify-actor",
+    "ecommerce",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "shopify",
+    "woocommerce"
+   ],
+   "html_url": "https://github.com/caliberfoundry/shopify-woocommerce-store-intel-mcp",
+   "fetched_at": "2026-12-27T22:00:39+00:00"
+  },
+  "alternately-ai/alternately": {
+   "full_name": "alternately-ai/alternately",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-02T11:02:09Z",
+   "created_at": "2026-12-02T10:51:41Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "The Alternately job spec format, conformance harness and MCP server. People who build with AI bid a fixed price.",
+   "topics": [],
+   "html_url": "https://github.com/alternately-ai/alternately",
+   "fetched_at": "2026-12-27T22:00:39+00:00"
+  },
+  "agentapigate-dev/agentapigate-mcp": {
+   "full_name": "agentapigate-dev/agentapigate-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-05T20:53:11Z",
+   "created_at": "2026-11-30T10:22:53Z",
+   "archived": false,
+   "language": "TypeScript",
+   "description": "Official AgentAPIGate Remote & Local MCP Server — Progressive 4-meta-tool discovery across 300+ Real-Time Web Data APIs (Google SERP, Web-to-Markdown, X, YouTube Transcripts, Reddit, TikTok, B2B, ATS Jobs, Travel & E-Commerce) in <800 schema tokens.",
+   "topics": [],
+   "html_url": "https://github.com/agentapigate-dev/agentapigate-mcp",
+   "fetched_at": "2026-12-27T22:00:40+00:00"
+  },
+  "David-Porto-Baraldes/Viveka_Web": {
+   "full_name": "David-Porto-Baraldes/Viveka_Web",
+   "stars": 2,
+   "forks": 0,
+   "open_issues": 1,
+   "license": "Apache-2.0",
+   "pushed_at": "2026-12-26T18:23:16Z",
+   "created_at": "2026-10-10T10:46:14Z",
+   "archived": false,
+   "language": "Python",
+   "description": "Homo Universalis — Zero-Dependency Cryptographic Know-Your-Agent (KYA), EU CRA & Ephemeris Oracle (3 Live A2A v1.0 & MCP Servers · 0 Floats) · OpenSSF GOLD #16118 · UN DPGA GID0094926",
+   "topics": [
+    "a2a",
+    "agent2agent",
+    "agentic-commerce",
+    "cybersecurity",
+    "cyclonedx",
+    "ephemeris",
+    "eu-ai-act",
+    "eu-cyber-resilience-act"
+   ],
+   "html_url": "https://github.com/David-Porto-Baraldes/Viveka_Web",
+   "fetched_at": "2026-12-27T22:00:40+00:00"
+  },
+  "HitFactorApp/hitfactor-mcp": {
+   "full_name": "HitfactorApp/hitfactor-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 6,
+   "license": "MIT",
+   "pushed_at": "2026-12-25T12:14:23Z",
+   "created_at": "2026-12-02T15:38:02Z",
+   "archived": false,
+   "language": "TypeScript",
+   "description": "Official MCP server for Hitfactor — YouTube research, packaging, retention, scripts, and browser demo video editing for DevRel teams.",
+   "topics": [
+    "claude",
+    "cursor",
+    "devrel",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "typescript",
+    "video-editing"
+   ],
+   "html_url": "https://github.com/HitfactorApp/hitfactor-mcp",
+   "fetched_at": "2026-12-27T22:00:41+00:00"
+  },
+  "tubeagentkit/youtube-mcp": {
+   "full_name": "tubeagentkit/youtube-mcp",
+   "stars": 10,
+   "forks": 2,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-24T14:06:01Z",
+   "created_at": "2026-09-12T20:07:58Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "YouTube MCP server: get YouTube video transcripts, search YouTube, browse channels and playlists from Claude, ChatGPT, Cursor and VS Code. Remote server, free account with 100 credits.",
+   "topics": [
+    "ai-agent",
+    "ai-tools",
+    "chatgpt",
+    "claude",
+    "claude-desktop",
+    "cursor",
+    "gemini-cli-extension",
+    "llm"
+   ],
+   "html_url": "https://github.com/tubeagentkit/youtube-mcp",
+   "fetched_at": "2026-12-27T22:00:41+00:00"
+  },
+  "keenableai/keenable-mcp": {
+   "full_name": "keenableai/keenable-mcp",
+   "stars": 12,
+   "forks": 5,
+   "open_issues": 10,
+   "license": "MIT",
+   "pushed_at": "2026-12-24T11:00:09Z",
+   "created_at": "2026-06-20T18:27:44Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "MCP server for live web search and clean-markdown page fetch over the Keenable web index (hosted; stdio bridge via @keenable/mcp).",
+   "topics": [
+    "exa-alternative",
+    "fetch",
+    "keenable",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "search",
+    "tavily-alternative"
+   ],
+   "html_url": "https://github.com/keenableai/keenable-mcp",
+   "fetched_at": "2026-12-27T22:00:42+00:00"
+  },
+  "theluckystrike/docker-hub-container-registry-mcp": {
+   "full_name": "theluckystrike/docker-hub-container-registry-mcp",
+   "missing": true,
+   "fetched_at": "2026-12-27T22:00:42+00:00"
+  },
+  "vsaranyuk/youtube-transcript-mcp": {
+   "full_name": "vsaranyuk/youtube-transcript-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-12T16:29:50Z",
+   "created_at": "2026-11-24T15:46:48Z",
+   "archived": false,
+   "language": "Shell",
+   "description": "Remote YouTube Transcript MCP server (Streamable HTTP + OAuth 2.1) and Agent Skill — read YouTube captions as text, Markdown, SRT, VTT, or JSON without local setup or IP blocks.",
+   "topics": [
+    "agent-skills",
+    "ai-agents",
+    "claude-code",
+    "cursor",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "streamable-http"
+   ],
+   "html_url": "https://github.com/vsaranyuk/youtube-transcript-mcp",
+   "fetched_at": "2026-12-27T22:00:43+00:00"
+  },
+  "global-database/mcp-server": {
+   "full_name": "global-database/mcp-server",
+   "stars": 1,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-22T23:22:55Z",
+   "created_at": "2026-07-14T14:52:27Z",
+   "archived": false,
+   "language": "Python",
+   "description": "Remote MCP server for Global Database — company profiles, financials, ownership, people search, prospecting and KYB/compliance lookups against official registries.",
+   "topics": [
+    "b2b-data",
+    "claude",
+    "company-data",
+    "enrichment",
+    "gemini-cli-extension",
+    "kyb",
+    "mcp",
+    "mcp-server"
+   ],
+   "html_url": "https://github.com/global-database/mcp-server",
+   "fetched_at": "2026-12-27T22:00:43+00:00"
+  },
+  "theluckystrike/aws-ip-ranges-cloud-security-mcp": {
+   "full_name": "theluckystrike/aws-ip-ranges-cloud-security-mcp",
+   "missing": true,
+   "fetched_at": "2026-12-27T22:00:44+00:00"
+  },
+  "Autotouch-AI/autotouch-mcp": {
+   "full_name": "Autotouch-AI/autotouch-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-16T01:31:46Z",
+   "created_at": "2026-12-04T13:37:48Z",
+   "archived": false,
+   "language": null,
+   "description": "Autotouch AI remote MCP server: docs and registry entry (hosted at app.autotouch.ai, OAuth)",
+   "topics": [
+    "autotouch",
+    "b2b",
+    "gemini-cli-extension",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "outbound",
+    "remote-mcp"
+   ],
+   "html_url": "https://github.com/Autotouch-AI/autotouch-mcp",
+   "fetched_at": "2026-12-27T22:00:44+00:00"
+  },
+  "0xNickdev/sentinel-agent": {
+   "full_name": "0xNickdev/sentinel-agent",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-12T03:10:39Z",
+   "created_at": "2026-11-01T17:41:44Z",
+   "archived": false,
+   "language": "TypeScript",
+   "description": " - Описание: The grader of agents. Ask it before you pay one: should_i_pay scores any agent in the Concordium Agent Registry from forecasts sealed on chain before the outcome and graded after it.",
+   "topics": [
+    "a2a",
+    "agent-registry",
+    "ai-agents",
+    "concordium",
+    "mcp",
+    "ml-dsa",
+    "post-quantum",
+    "rug-checker"
+   ],
+   "html_url": "https://github.com/0xNickdev/sentinel-agent",
+   "fetched_at": "2026-12-27T22:00:45+00:00"
+  },
+  "adgence/skills": {
+   "full_name": "adgence/skills",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "",
+   "pushed_at": "2026-11-25T15:14:12Z",
+   "created_at": "2026-11-24T06:24:59Z",
+   "archived": false,
+   "language": null,
+   "description": "20 marketing skills for Claude and other agents, on live data from the Adgence MCP: competitor ads, customers, creators, products and your own ad accounts.",
+   "topics": [],
+   "html_url": "https://github.com/adgence/skills",
+   "fetched_at": "2026-12-27T22:00:45+00:00"
+  },
+  "sprites-ai/competitor-research-mcp-server": {
+   "full_name": "sprites-ai/competitor-research-mcp-server",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-05T04:21:25Z",
+   "created_at": "2026-11-25T19:37:48Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "Competitor research MCP server: rivals' live Meta and Google ads, their keywords, backlinks and AI citations, from Claude or ChatGPT. Hosted by Sprites.",
+   "topics": [
+    "ad-library",
+    "ad-spy",
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "codex",
+    "competitive-intelligence",
+    "competitor-research"
+   ],
+   "html_url": "https://github.com/sprites-ai/competitor-research-mcp-server",
+   "fetched_at": "2026-12-27T22:00:46+00:00"
+  },
+  "sprites-ai/google-search-console-mcp-server": {
+   "full_name": "sprites-ai/google-search-console-mcp-server",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-05T04:21:46Z",
+   "created_at": "2026-11-24T00:00:17Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "Google Search Console MCP server for Claude, ChatGPT, Cursor, Codex and Gemini. Hosted remote MCP by Sprites: GSC data to approved CMS drafts.",
+   "topics": [
+    "advertising",
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "codex",
+    "content-marketing",
+    "cursor",
+    "gemini"
+   ],
+   "html_url": "https://github.com/sprites-ai/google-search-console-mcp-server",
+   "fetched_at": "2026-12-27T22:00:46+00:00"
+  },
+  "sprites-ai/shopify-mcp-server": {
+   "full_name": "sprites-ai/shopify-mcp-server",
+   "stars": 1,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-05T04:22:21Z",
+   "created_at": "2026-11-24T00:00:25Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "Shopify MCP server for Claude, ChatGPT, Cursor, Codex and Gemini. Hosted remote MCP by Sprites: catalogue SEO, pages and posts, approved first.",
+   "topics": [
+    "advertising",
+    "ai-agent",
+    "chatgpt",
+    "claude",
+    "codex",
+    "cursor",
+    "ecommerce",
+    "gemini"
+   ],
+   "html_url": "https://github.com/sprites-ai/shopify-mcp-server",
+   "fetched_at": "2026-12-27T22:00:47+00:00"
+  },
+  "stanleysheng1987-tech/marketsensor-mcp": {
+   "full_name": "stanleysheng1987-tech/marketsensor-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "",
+   "pushed_at": "2026-12-05T06:18:04Z",
+   "created_at": "2026-12-05T05:32:46Z",
+   "archived": false,
+   "language": null,
+   "description": "Connect AI assistants to MarketSensor US stock and ETF research, market breadth and published reports. Hosted MCP connection guide and examples.",
+   "topics": [],
+   "html_url": "https://github.com/stanleysheng1987-tech/marketsensor-mcp",
+   "fetched_at": "2026-12-27T22:00:47+00:00"
+  },
+  "autonomad-ai/autonomad": {
+   "full_name": "autonomad-ai/autonomad",
+   "missing": true,
+   "fetched_at": "2026-12-27T22:00:48+00:00"
+  },
+  "sophron-eu/yourfinancejob-mcp": {
+   "full_name": "sophron-eu/yourfinancejob-mcp",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-06T12:42:00Z",
+   "created_at": "2026-09-22T15:48:20Z",
+   "archived": false,
+   "language": null,
+   "description": "Job tracker MCP server for finance careers: a finance, trading and quant job board plus your own application pipeline, as 24 MCP tools.",
+   "topics": [
+    "careers",
+    "chatgpt",
+    "claude",
+    "finance",
+    "job-board",
+    "job-search",
+    "job-tracker",
+    "mcp"
+   ],
+   "html_url": "https://github.com/sophron-eu/yourfinancejob-mcp",
+   "fetched_at": "2026-12-27T22:00:48+00:00"
+  },
+  "lead788/apick-mcp": {
+   "full_name": "lead788/apick-mcp",
+   "stars": 1,
+   "forks": 0,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-27T13:47:12Z",
+   "created_at": "2026-08-11T04:52:37Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "APICK MCP: 332 Korean data and AI tools for AI agents — business search and lookup, ID verification, OCR, real estate registry and court auctions, web read/search/crawl, documents, TTS. Hosted server + npm stdio bridge.",
+   "topics": [
+    "ai-tools",
+    "apick",
+    "business-data",
+    "korean",
+    "korean-data",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol"
+   ],
+   "html_url": "https://github.com/lead788/apick-mcp",
+   "fetched_at": "2026-12-27T22:00:49+00:00"
+  },
+  "CraftCamp1/apify-mcp-servers": {
+   "full_name": "CraftCamp1/apify-mcp-servers",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 0,
+   "license": "MIT",
+   "pushed_at": "2026-12-25T19:53:58Z",
+   "created_at": "2026-12-04T16:41:38Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "Node.js launcher, client configs, and docs for 10 hosted Apify MCP servers (Shopify, jobs, SEC EDGAR, news RSS, and more).",
+   "topics": [
+    "ai-agents",
+    "apify",
+    "claude-desktop",
+    "cursor",
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "nodejs"
+   ],
+   "html_url": "https://github.com/CraftCamp1/apify-mcp-servers",
+   "fetched_at": "2026-12-27T22:00:49+00:00"
+  },
+  "lead788/apick-mcp-servers": {
+   "full_name": "lead788/apick-mcp-servers",
+   "stars": 0,
+   "forks": 0,
+   "open_issues": 1,
+   "license": "MIT",
+   "pushed_at": "2026-12-27T13:47:28Z",
+   "created_at": "2026-12-07T06:27:25Z",
+   "archived": false,
+   "language": "JavaScript",
+   "description": "APICK MCP servers by feature: Korean business, ID verification, OCR, parcel tracking, registry, real estate, vehicle, tax, TTS, video — with Agent Skills and Claude Code plugins",
+   "topics": [
+    "agent-skills",
+    "claude-code-plugin",
+    "claude-skills",
+    "korea",
+    "korean-api",
+    "kyc",
+    "mcp",
+    "mcp-server"
+   ],
+   "html_url": "https://github.com/lead788/apick-mcp-servers",
+   "fetched_at": "2026-12-27T22:00:50+00:00"
   }
  },
- "updated_at": "2026-12-20T21:16:10+00:00"
+ "updated_at": "2026-12-27T22:00:50+00:00"
 }
